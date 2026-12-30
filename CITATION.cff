@@ -3,8 +3,11 @@ message: "If you use this dataset or companion models, please cite Dan Anderson 
 title: "U.S. Private School Tuition Dataset (2026–27) and Five-Study Replication Package"
 version: "1.0.1"
 date-released: "2026-12-30"
-doi: "10.5281/zenodo.25777403"
+doi: "10.5281/zenodo.25779835"
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25779835"
+    description: "Version 1.0.1 archived 2026-27 snapshot on Zenodo"
   - type: doi
     value: "10.5281/zenodo.25777403"
     description: "Concept DOI resolving to the latest archived release on Zenodo"

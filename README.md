@@ -100,19 +100,19 @@ Rather than burning cloud API tokens on repetitive extraction, verification, and
 
 ## 4. Citation & License
 
-- **Permanent Archival DOI (Zenodo):** [`10.5281/zenodo.25777404`](https://doi.org/10.5281/zenodo.25777404) (`v1.0.0` snapshot) · Concept DOI (always latest): [`10.5281/zenodo.25777403`](https://doi.org/10.5281/zenodo.25777403)
-- **Data (`data/*.csv`):** [CC BY 4.0](LICENSE-DATA-CC-BY-4.0.txt) — Attribution to **PrivateSchool.org** (`https://privateschool.org/reports/private-school-tuition-2026-27`).
+- **Permanent Archival DOI (Zenodo):** [`10.5281/zenodo.25779835`](https://doi.org/10.5281/zenodo.25779835) (`v1.0.1` snapshot) · Concept DOI (always latest): [`10.5281/zenodo.25777403`](https://doi.org/10.5281/zenodo.25777403)
+- **Data (`data/*.csv`):** [CC BY 4.0](LICENSE-DATA-CC-BY-4.0.txt) — Attribution to **Dan Anderson / PrivateSchool.org** (`https://privateschool.org/reports`).
 - **Code & Examples:** [MIT License](LICENSE-CODE-MIT.txt).
 - **Models:** Apache-2.0 (`Qwen3-4B` derivatives) / MIT (`SigLIP 2` linear head).
 
 ```bibtex
-@dataset{privateschool_tuition_2026_27,
-  author       = {PrivateSchool.org},
+@dataset{anderson_privateschool_tuition_2026_27,
+  author       = {Anderson, Dan},
   title        = {U.S. Private School Tuition Dataset (2026-27)},
   year         = {2026},
-  version      = {1.0.0},
+  version      = {1.0.1},
   publisher    = {Zenodo / PrivateSchool.org},
-  doi          = {10.5281/zenodo.25777404},
-  url          = {https://privateschool.org/reports/private-school-tuition-2026-27}
+  doi          = {10.5281/zenodo.25779835},
+  url          = {https://privateschool.org/reports}
 }
 ```
