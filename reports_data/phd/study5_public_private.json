@@ -903,100 +903,174 @@
         "pct_of_apparent_below_that_flip_above_on_990": 19.6,
         "n_flipped_below_on_990": 15
       }
-    ]
+    ],
+    "three_way_tuition_year_split": {
+      "2026-27": 1780,
+      "2025-26": 65
+    }
   },
   "panel3_metro_charter_competition": {
     "n_metros_total": 144,
-    "n_metros_ols": 140,
+    "n_metros_ols": 137,
     "spearman_charter_vs_private_share": {
-      "rho": -0.0666,
-      "p": 0.4278
+      "rho": -0.0694,
+      "p": 0.4083
     },
     "spearman_public_spend_vs_private_share": {
-      "rho": 0.1745,
-      "p": 0.0365
+      "rho": 0.177,
+      "p": 0.03377
     },
     "spearman_public_ratio_vs_private_share": {
-      "rho": -0.0556,
-      "p": 0.5142
+      "rho": -0.0356,
+      "p": 0.6798
     },
     "metro_hc3_ols": {
-      "n": 140,
-      "k": 9,
-      "r2": 0.1422,
-      "adj_r2": 0.0898,
+      "n": 137,
+      "n_state_clusters": 40,
+      "n_universal_esa_states": 13,
+      "dropped_metros": [
+        "new-mexico/albuquerque",
+        "new-mexico/santa-fe",
+        "tennessee/chattanooga",
+        "tennessee/clarksville",
+        "tennessee/knoxville",
+        "tennessee/memphis",
+        "tennessee/nashville"
+      ],
+      "r2": 0.1339,
+      "adj_r2": 0.0798,
       "coefs": {
         "intercept": {
-          "beta": -102.19849,
-          "se_hc3": 30.06434,
-          "t": -3.399,
-          "p": 0.0009,
-          "ci_lo": -161.67293,
-          "ci_hi": -42.72405
+          "beta": -99.76596,
+          "se_hc3": 30.24313,
+          "t_hc3": -3.299,
+          "p_hc3": 0.0013,
+          "p": 0.0013,
+          "ci_lo": -159.60717,
+          "ci_hi": -39.92476,
+          "se_cr1_state": 33.81851,
+          "t_cr1_state": -2.95,
+          "p_cr1_state": 0.0053,
+          "ci_cr1_lo": -168.17035,
+          "ci_cr1_hi": -31.36157
         },
         "charter_share_10pp": {
-          "beta": -0.20815,
-          "se_hc3": 0.61389,
-          "t": -0.339,
-          "p": 0.7351,
-          "ci_lo": -1.42256,
-          "ci_hi": 1.00627
+          "beta": -0.28816,
+          "se_hc3": 0.64997,
+          "t_hc3": -0.443,
+          "p_hc3": 0.6583,
+          "p": 0.6583,
+          "ci_lo": -1.57424,
+          "ci_hi": 0.99791,
+          "se_cr1_state": 0.5376,
+          "t_cr1_state": -0.536,
+          "p_cr1_state": 0.595,
+          "ci_cr1_lo": -1.37557,
+          "ci_cr1_hi": 0.79924,
+          "p_wcb_rademacher": 0.628,
+          "p_wcb_webb": 0.6319
         },
         "log_public_spending": {
-          "beta": 8.47057,
-          "se_hc3": 2.7249,
-          "t": 3.109,
-          "p": 0.0023,
-          "ci_lo": 3.08007,
-          "ci_hi": 13.86107
+          "beta": 7.91116,
+          "se_hc3": 2.79914,
+          "t_hc3": 2.826,
+          "p_hc3": 0.0055,
+          "p": 0.0055,
+          "ci_lo": 2.37258,
+          "ci_hi": 13.44974,
+          "se_cr1_state": 3.35059,
+          "t_cr1_state": 2.361,
+          "p_cr1_state": 0.0233,
+          "ci_cr1_lo": 1.13396,
+          "ci_cr1_hi": 14.68837,
+          "p_wcb_rademacher": 0.0437,
+          "p_wcb_webb": 0.0437
         },
         "public_median_ratio": {
-          "beta": -0.0151,
-          "se_hc3": 0.22316,
-          "t": -0.068,
-          "p": 0.9461,
-          "ci_lo": -0.45657,
-          "ci_hi": 0.42636
+          "beta": 0.03509,
+          "se_hc3": 0.23033,
+          "t_hc3": 0.152,
+          "p_hc3": 0.8792,
+          "p": 0.8792,
+          "ci_lo": -0.42065,
+          "ci_hi": 0.49083,
+          "se_cr1_state": 0.26382,
+          "t_cr1_state": 0.133,
+          "p_cr1_state": 0.8949,
+          "ci_cr1_lo": -0.49855,
+          "ci_cr1_hi": 0.56872
         },
         "log_acs_income": {
-          "beta": 2.74628,
-          "se_hc3": 2.79968,
-          "t": 0.981,
-          "p": 0.3284,
-          "ci_lo": -2.79216,
-          "ci_hi": 8.28471
+          "beta": 2.95539,
+          "se_hc3": 2.87518,
+          "t_hc3": 1.028,
+          "p_hc3": 0.3059,
+          "p": 0.3059,
+          "ci_lo": -2.73365,
+          "ci_hi": 8.64443,
+          "se_cr1_state": 3.34764,
+          "t_cr1_state": 0.883,
+          "p_cr1_state": 0.3827,
+          "ci_cr1_lo": -3.81586,
+          "ci_cr1_hi": 9.72664
         },
         "universal_esa_state": {
-          "beta": 2.83668,
-          "se_hc3": 1.13945,
-          "t": 2.49,
-          "p": 0.014,
-          "ci_lo": 0.58257,
-          "ci_hi": 5.09079
+          "beta": 2.73305,
+          "se_hc3": 1.16186,
+          "t_hc3": 2.352,
+          "p_hc3": 0.0202,
+          "p": 0.0202,
+          "ci_lo": 0.43412,
+          "ci_hi": 5.03198,
+          "se_cr1_state": 1.28388,
+          "t_cr1_state": 2.129,
+          "p_cr1_state": 0.0396,
+          "ci_cr1_lo": 0.13616,
+          "ci_cr1_hi": 5.32995,
+          "p_wcb_rademacher": 0.0663,
+          "p_wcb_webb": 0.0661
         },
         "region_northeast": {
-          "beta": -2.87385,
-          "se_hc3": 1.74869,
-          "t": -1.643,
-          "p": 0.1027,
-          "ci_lo": -6.33317,
-          "ci_hi": 0.58547
+          "beta": -2.57015,
+          "se_hc3": 1.77739,
+          "t_hc3": -1.446,
+          "p_hc3": 0.1506,
+          "p": 0.1506,
+          "ci_lo": -6.08703,
+          "ci_hi": 0.94673,
+          "se_cr1_state": 2.81969,
+          "t_cr1_state": -0.912,
+          "p_cr1_state": 0.3676,
+          "ci_cr1_lo": -8.27352,
+          "ci_cr1_hi": 3.13322
         },
         "region_midwest": {
-          "beta": 1.17495,
-          "se_hc3": 0.97684,
-          "t": 1.203,
-          "p": 0.2312,
-          "ci_lo": -0.75747,
-          "ci_hi": 3.10738
+          "beta": 1.17902,
+          "se_hc3": 0.9824,
+          "t_hc3": 1.2,
+          "p_hc3": 0.2323,
+          "p": 0.2323,
+          "ci_lo": -0.76483,
+          "ci_hi": 3.12286,
+          "se_cr1_state": 1.20483,
+          "t_cr1_state": 0.979,
+          "p_cr1_state": 0.3338,
+          "ci_cr1_lo": -1.25799,
+          "ci_cr1_hi": 3.61602
         },
         "region_west": {
-          "beta": -1.82677,
-          "se_hc3": 1.35397,
-          "t": -1.349,
-          "p": 0.1796,
-          "ci_lo": -4.50525,
-          "ci_hi": 0.85171
+          "beta": -1.9745,
+          "se_hc3": 1.38547,
+          "t_hc3": -1.425,
+          "p_hc3": 0.1565,
+          "p": 0.1565,
+          "ci_lo": -4.71588,
+          "ci_hi": 0.76688,
+          "se_cr1_state": 1.75275,
+          "t_cr1_state": -1.127,
+          "p_cr1_state": 0.2668,
+          "ci_cr1_lo": -5.51976,
+          "ci_cr1_hi": 1.57076
         }
       }
     },
@@ -2535,7 +2609,11 @@
           21.5
         ]
       }
-    }
+    },
+    "excluded_states_missing_ccd_fte": [
+      "NM",
+      "TN"
+    ]
   },
   "panel5_geocode_qa": {
     "total_active_schools": 25501,
@@ -2544,6 +2622,8 @@
     "reasons": {
       "missing_coordinates": 118
     },
-    "qa_csv_path": "C:\\Users\\Dan\\Documents\\PrivateSchool-ML-Arsenal\\public_context_2025_26\\unmatched_119_geocode_qa.csv"
+    "qa_csv_path": "C:\\Users\\Dan\\Documents\\PrivateSchool-ML-Arsenal\\public_context_2025_26\\unmatched_119_geocode_qa.csv",
+    "matched_deduplicated_schools": 25383,
+    "coverage_pct": 99.54
   }
 }

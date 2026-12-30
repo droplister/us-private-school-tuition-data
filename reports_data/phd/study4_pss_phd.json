@@ -558,5 +558,69 @@
     "catholic_student_share_2023_pct": 34.0,
     "ratio_1989": 14.6,
     "ratio_2023": 10.0
+  },
+  "federal_origin_audit_v101": {
+    "audited_profiled_universe_n": 17098,
+    "audited_schools_in_pss2324_n": 14576,
+    "unique_pss2324_schools_with_federal_drift_n": 5220,
+    "pct_of_pss2324_schools_with_drift": 35.81,
+    "pct_drift_ci95": [
+      35.04,
+      36.59
+    ],
+    "total_matched_pss2324_fields": 6411,
+    "total_six_field_profile_corrections": 7875,
+    "enrollment_drift_n": 1354,
+    "enrollment_median_abs_pct_change": 25.9,
+    "by_field": [
+      {
+        "field": "grades",
+        "label": "Grades",
+        "matched_pss2324": 1623,
+        "differs_from_pss2324": 207,
+        "not_in_pss2324": 370,
+        "all_profile_corrections": 2200
+      },
+      {
+        "field": "size",
+        "label": "Enrollment",
+        "matched_pss2324": 1406,
+        "differs_from_pss2324": 6,
+        "not_in_pss2324": 218,
+        "all_profile_corrections": 1630
+      },
+      {
+        "field": "phone",
+        "label": "Phone",
+        "matched_pss2324": 1032,
+        "differs_from_pss2324": 33,
+        "not_in_pss2324": 213,
+        "all_profile_corrections": 1278
+      },
+      {
+        "field": "place",
+        "label": "Address",
+        "matched_pss2324": 951,
+        "differs_from_pss2324": 10,
+        "not_in_pss2324": 185,
+        "all_profile_corrections": 1146
+      },
+      {
+        "field": "ratio",
+        "label": "Students per teacher",
+        "matched_pss2324": 766,
+        "differs_from_pss2324": 1,
+        "not_in_pss2324": 77,
+        "all_profile_corrections": 844
+      },
+      {
+        "field": "name",
+        "label": "Name",
+        "matched_pss2324": 633,
+        "differs_from_pss2324": 32,
+        "not_in_pss2324": 112,
+        "all_profile_corrections": 777
+      }
+    ]
   }
 }

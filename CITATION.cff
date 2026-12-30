@@ -1,24 +1,25 @@
 cff-version: 1.2.0
-message: "If you use this dataset or companion models, please cite PrivateSchool.org."
-title: "U.S. Private School Tuition Dataset (2026–27) and Local Verification Models"
-version: "1.0.0"
-date-released: "2026-12-29"
-doi: "10.5281/zenodo.25777404"
+message: "If you use this dataset or companion models, please cite Dan Anderson / PrivateSchool.org."
+title: "U.S. Private School Tuition Dataset (2026–27) and Five-Study Replication Package"
+version: "1.0.1"
+date-released: "2026-12-30"
+doi: "10.5281/zenodo.25777403"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25777404"
-    description: "Version 1.0.0 archived 2026-27 snapshot on Zenodo"
-  - type: doi
     value: "10.5281/zenodo.25777403"
-    description: "Concept DOI resolving to latest archived release on Zenodo"
+    description: "Concept DOI resolving to the latest archived release on Zenodo"
 license: CC-BY-4.0
 repository-code: "https://github.com/droplister/us-private-school-tuition-data"
-url: "https://privateschool.org/reports/private-school-tuition-2026-27"
+url: "https://privateschool.org/reports"
 authors:
-  - name: "PrivateSchool.org"
+  - family-names: "Anderson"
+    given-names: "Dan"
+    affiliation: "PrivateSchool.org"
 keywords:
   - private-school-tuition
   - education-data
   - nces-pss
-  - qlora
+  - nces-ccd
+  - school-finance
+  - education-savings-accounts
   - fact-verification

@@ -25,7 +25,7 @@
 | `locale` | enum | NCES urbanicity category (`city`, `suburb`, `town`, `rural`). |
 | `school_type` | enum | `day`, `boarding_and_day`, or `boarding_only`. |
 | `is_boarding`, `is_day`, `is_learning_diff` | int (`0`/`1`) | Binary indicators for boarding, day, and specialized learning-differences schools. |
-| `religious_affiliation` | string | Faith/denomination or `Nonsectarian`. |
+| `religious_affiliation` | string | Faith/denomination or `nonsectarian` (normalized lowercase codes). |
 | `gender_policy` | string | Co-ed, Boys, or Girls. |
 | `grade_low`, `grade_high`, `grade_band` | string | Lowest/highest grades offered and normalized grade band (`Elementary / K-8`, `High School / Upper`, `K-12 / PreK-12`, `Other / Specialized`). |
 | `enrollment` | int | Total K–12 enrollment (from verified school reporting, 2024–27 state registries, or NCES PSS). |

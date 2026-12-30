@@ -45,17 +45,17 @@
         9200
       ],
       "enr_weighted_median_usd": 11000,
-      "award_pct_school_median": 100.0,
-      "award_pct_enr_median": 76.4,
-      "pct_fully_covered": 50.17,
+      "award_pct_school_median": null,
+      "award_pct_enr_median": null,
+      "pct_fully_covered": 13.4,
       "pct_fully_covered_ci95": [
-        44.46,
-        55.88
+        9.96,
+        17.8
       ],
       "k8_n": 167,
       "k8_median_usd": 7100,
-      "k8_coverage_pct": 118.4,
-      "k8_pct_full": 77.2,
+      "k8_coverage_pct": 86.8,
+      "k8_pct_full": 13.2,
       "hs_n": 56,
       "hs_median_usd": 14628,
       "hs_coverage_pct": 57.5,
@@ -260,7 +260,7 @@
       "state_code": "TX",
       "state_name": "Texas",
       "program_name": "Texas Education Freedom Accounts (TEFA)",
-      "max_award_usd": 10673,
+      "max_award_usd": 10474,
       "disability_award_usd": 30000,
       "n_schools": 397,
       "school_median_usd": 13320,
@@ -269,24 +269,24 @@
         14560
       ],
       "enr_weighted_median_usd": 18911,
-      "award_pct_school_median": 80.1,
-      "award_pct_enr_median": 56.4,
-      "pct_fully_covered": 36.27,
+      "award_pct_school_median": 78.6,
+      "award_pct_enr_median": 55.4,
+      "pct_fully_covered": 34.76,
       "pct_fully_covered_ci95": [
-        31.7,
-        41.11
+        30.24,
+        39.57
       ],
       "k8_n": 160,
       "k8_median_usd": 10950,
-      "k8_coverage_pct": 97.5,
-      "k8_pct_full": 46.9,
+      "k8_coverage_pct": 95.7,
+      "k8_pct_full": 45.0,
       "hs_n": 39,
       "hs_median_usd": 19120,
-      "hs_coverage_pct": 55.8,
+      "hs_coverage_pct": 54.8,
       "hs_pct_full": 10.3,
       "k12_n": 195,
       "k12_median_usd": 14750,
-      "k12_coverage_pct": 72.4
+      "k12_coverage_pct": 71.0
     },
     {
       "state_code": "OK",
@@ -517,38 +517,41 @@
     {
       "grade_band": "K-8",
       "n": 1037,
-      "median_tuition_usd": 9350,
-      "median_award_usd": 8408,
-      "median_coverage_ratio_pct": 96.9,
-      "pct_fully_covered": 46.77,
+      "n_fully_covered": 375,
+      "pct_fully_covered": 36.16,
       "pct_fully_covered_ci95": [
-        43.75,
-        49.81
-      ]
+        33.29,
+        39.13
+      ],
+      "median_tuition_usd": 9350,
+      "median_award_usd": 8000,
+      "median_coverage_ratio_pct": 90.4
     },
     {
       "grade_band": "K-12",
       "n": 979,
+      "n_fully_covered": 362,
+      "pct_fully_covered": 36.98,
+      "pct_fully_covered_ci95": [
+        34.01,
+        40.05
+      ],
       "median_tuition_usd": 10590,
       "median_award_usd": 8408,
-      "median_coverage_ratio_pct": 84.3,
-      "pct_fully_covered": 37.28,
-      "pct_fully_covered_ci95": [
-        34.31,
-        40.36
-      ]
+      "median_coverage_ratio_pct": 84.3
     },
     {
       "grade_band": "HS",
       "n": 286,
-      "median_tuition_usd": 15425,
-      "median_award_usd": 8408,
-      "median_coverage_ratio_pct": 56.1,
+      "n_fully_covered": 17,
       "pct_fully_covered": 5.94,
       "pct_fully_covered_ci95": [
         3.74,
         9.31
-      ]
+      ],
+      "median_tuition_usd": 15425,
+      "median_award_usd": 8408,
+      "median_coverage_ratio_pct": 56.1
     }
   ],
   "metro_disparities": [
@@ -943,97 +946,6 @@
       ]
     },
     {
-      "state_code": "OH",
-      "metro_name": "Non-Metro / Small Market",
-      "n_schools": 96,
-      "max_award_usd": 8408,
-      "metro_median_usd": 8408,
-      "award_pct_of_metro_median": 100.0,
-      "pct_fully_covered": 53.12,
-      "pct_fully_covered_ci95": [
-        43.22,
-        62.79
-      ]
-    },
-    {
-      "state_code": "OH",
-      "metro_name": "Cleveland, OH",
-      "n_schools": 54,
-      "max_award_usd": 8408,
-      "metro_median_usd": 8938,
-      "award_pct_of_metro_median": 94.1,
-      "pct_fully_covered": 50.0,
-      "pct_fully_covered_ci95": [
-        37.11,
-        62.89
-      ]
-    },
-    {
-      "state_code": "OH",
-      "metro_name": "Cincinnati, OH",
-      "n_schools": 48,
-      "max_award_usd": 8408,
-      "metro_median_usd": 7800,
-      "award_pct_of_metro_median": 107.8,
-      "pct_fully_covered": 56.25,
-      "pct_fully_covered_ci95": [
-        42.28,
-        69.3
-      ]
-    },
-    {
-      "state_code": "OH",
-      "metro_name": "Columbus, OH",
-      "n_schools": 37,
-      "max_award_usd": 8408,
-      "metro_median_usd": 9750,
-      "award_pct_of_metro_median": 86.2,
-      "pct_fully_covered": 32.43,
-      "pct_fully_covered_ci95": [
-        19.63,
-        48.54
-      ]
-    },
-    {
-      "state_code": "OH",
-      "metro_name": "Akron, OH",
-      "n_schools": 26,
-      "max_award_usd": 8408,
-      "metro_median_usd": 7920,
-      "award_pct_of_metro_median": 106.2,
-      "pct_fully_covered": 57.69,
-      "pct_fully_covered_ci95": [
-        38.95,
-        74.46
-      ]
-    },
-    {
-      "state_code": "OH",
-      "metro_name": "Dayton, OH",
-      "n_schools": 18,
-      "max_award_usd": 8408,
-      "metro_median_usd": 8458,
-      "award_pct_of_metro_median": 99.4,
-      "pct_fully_covered": 50.0,
-      "pct_fully_covered_ci95": [
-        29.03,
-        70.97
-      ]
-    },
-    {
-      "state_code": "OH",
-      "metro_name": "Toledo, OH",
-      "n_schools": 12,
-      "max_award_usd": 8408,
-      "metro_median_usd": 10150,
-      "award_pct_of_metro_median": 82.8,
-      "pct_fully_covered": 41.67,
-      "pct_fully_covered_ci95": [
-        19.33,
-        68.05
-      ]
-    },
-    {
       "state_code": "TN",
       "metro_name": "Nashville, TN",
       "n_schools": 40,
@@ -1089,48 +1001,48 @@
       "state_code": "TX",
       "metro_name": "Non-Metro / Small Market",
       "n_schools": 129,
-      "max_award_usd": 10673,
+      "max_award_usd": 10474,
       "metro_median_usd": 9980,
-      "award_pct_of_metro_median": 106.9,
-      "pct_fully_covered": 57.36,
+      "award_pct_of_metro_median": 104.9,
+      "pct_fully_covered": 55.81,
       "pct_fully_covered_ci95": [
-        48.74,
-        65.56
+        47.2,
+        64.09
       ]
     },
     {
       "state_code": "TX",
       "metro_name": "Houston, TX",
       "n_schools": 76,
-      "max_award_usd": 10673,
+      "max_award_usd": 10474,
       "metro_median_usd": 20976,
-      "award_pct_of_metro_median": 50.9,
-      "pct_fully_covered": 22.37,
+      "award_pct_of_metro_median": 49.9,
+      "pct_fully_covered": 18.42,
       "pct_fully_covered_ci95": [
-        14.46,
-        32.93
+        11.3,
+        28.58
       ]
     },
     {
       "state_code": "TX",
       "metro_name": "Dallas, TX",
       "n_schools": 64,
-      "max_award_usd": 10673,
+      "max_award_usd": 10474,
       "metro_median_usd": 20092,
-      "award_pct_of_metro_median": 53.1,
-      "pct_fully_covered": 23.44,
+      "award_pct_of_metro_median": 52.1,
+      "pct_fully_covered": 21.88,
       "pct_fully_covered_ci95": [
-        14.75,
-        35.13
+        13.5,
+        33.43
       ]
     },
     {
       "state_code": "TX",
       "metro_name": "Austin, TX",
       "n_schools": 37,
-      "max_award_usd": 10673,
+      "max_award_usd": 10474,
       "metro_median_usd": 17375,
-      "award_pct_of_metro_median": 61.4,
+      "award_pct_of_metro_median": 60.3,
       "pct_fully_covered": 10.81,
       "pct_fully_covered_ci95": [
         4.29,
@@ -1141,12 +1053,12 @@
       "state_code": "TX",
       "metro_name": "Fort Worth, TX",
       "n_schools": 30,
-      "max_award_usd": 10673,
+      "max_award_usd": 10474,
       "metro_median_usd": 15508,
-      "award_pct_of_metro_median": 68.8,
+      "award_pct_of_metro_median": 67.5,
       "pct_fully_covered": 20.0,
       "pct_fully_covered_ci95": [
-        9.51,
+        9.5,
         37.31
       ]
     },
@@ -1154,9 +1066,9 @@
       "state_code": "TX",
       "metro_name": "San Antonio, TX",
       "n_schools": 30,
-      "max_award_usd": 10673,
+      "max_award_usd": 10474,
       "metro_median_usd": 12625,
-      "award_pct_of_metro_median": 84.5,
+      "award_pct_of_metro_median": 83.0,
       "pct_fully_covered": 36.67,
       "pct_fully_covered_ci95": [
         21.87,
@@ -1208,7 +1120,7 @@
         "state_code": "TX",
         "state_name": "Texas",
         "program_name": "Texas Education Freedom Accounts (TEFA)",
-        "general_award_usd": 10673,
+        "general_award_usd": 10474,
         "disability_award_usd": 30000,
         "in_state_ld_n": 23,
         "in_state_ld_median_usd": 28700,
@@ -1508,5 +1420,183 @@
         "mann_whitney_p": 0.69435
       }
     ]
+  },
+  "award_structure_v101": {
+    "flat_single_amount_states": [
+      "AL",
+      "AR",
+      "IA",
+      "ID",
+      "TN",
+      "TX",
+      "UT",
+      "WV",
+      "WY"
+    ],
+    "varying_award_states": {
+      "OH": {
+        "basis": "grade and income",
+        "rule": "By grade: $6,166 to grade 8, $8,408 after (income-scaled above 450% FPL)",
+        "k8_max": 6166,
+        "hs_max": 8408
+      },
+      "AZ": {
+        "basis": "grade",
+        "rule": "By grade: about $4,000 in kindergarten, ~$7,500 grades 1-12",
+        "k8_max": 7500,
+        "hs_max": 7500
+      },
+      "FL": {
+        "basis": "county and grade",
+        "rule": "By county and grade: $7,463 to $12,217",
+        "low": 7463,
+        "high": 12217
+      },
+      "IN": {
+        "basis": "district",
+        "rule": "By home district: $6,395 to $8,329",
+        "low": 6395,
+        "high": 8329
+      },
+      "NC": {
+        "basis": "income",
+        "rule": "By income: $3,574 to $7,942"
+      },
+      "LA": {
+        "basis": "income",
+        "rule": "By income: $5,243 to $7,626"
+      },
+      "OK": {
+        "basis": "income",
+        "rule": "By income: $5,000 to $7,500"
+      },
+      "NH": {
+        "basis": "income and need",
+        "rule": "By income and need: about $3,900 base"
+      }
+    },
+    "flat_9_states_coverage": {
+      "K-8": {
+        "grade_band": "K-8",
+        "n": 313,
+        "n_fully_covered": 102,
+        "pct_fully_covered": 32.59,
+        "pct_fully_covered_ci95": [
+          27.63,
+          37.96
+        ],
+        "median_tuition_usd": 9950,
+        "median_award_usd": 10474,
+        "median_coverage_ratio_pct": 84.2
+      },
+      "K-12": {
+        "grade_band": "K-12",
+        "n": 384,
+        "n_fully_covered": 110,
+        "pct_fully_covered": 28.65,
+        "pct_fully_covered_ci95": [
+          24.35,
+          33.36
+        ],
+        "median_tuition_usd": 11393,
+        "median_award_usd": 10474,
+        "median_coverage_ratio_pct": 73.3
+      },
+      "HS": {
+        "grade_band": "HS",
+        "n": 81,
+        "n_fully_covered": 6,
+        "pct_fully_covered": 7.41,
+        "pct_fully_covered_ci95": [
+          3.44,
+          15.23
+        ],
+        "median_tuition_usd": 15464,
+        "median_award_usd": 8148,
+        "median_coverage_ratio_pct": 47.2
+      }
+    },
+    "all_17_grade_corrected_upper_bound": {
+      "K-8": {
+        "grade_band": "K-8",
+        "n": 1037,
+        "n_fully_covered": 375,
+        "pct_fully_covered": 36.16,
+        "pct_fully_covered_ci95": [
+          33.29,
+          39.13
+        ],
+        "median_tuition_usd": 9350,
+        "median_award_usd": 8000,
+        "median_coverage_ratio_pct": 90.4
+      },
+      "K-12": {
+        "grade_band": "K-12",
+        "n": 979,
+        "n_fully_covered": 362,
+        "pct_fully_covered": 36.98,
+        "pct_fully_covered_ci95": [
+          34.01,
+          40.05
+        ],
+        "median_tuition_usd": 10590,
+        "median_award_usd": 8408,
+        "median_coverage_ratio_pct": 84.3
+      },
+      "HS": {
+        "grade_band": "HS",
+        "n": 286,
+        "n_fully_covered": 17,
+        "pct_fully_covered": 5.94,
+        "pct_fully_covered_ci95": [
+          3.74,
+          9.31
+        ],
+        "median_tuition_usd": 15425,
+        "median_award_usd": 8408,
+        "median_coverage_ratio_pct": 56.1
+      }
+    },
+    "all_17_fl_in_low_end_bound": {
+      "K-8": {
+        "grade_band": "K-8",
+        "n": 1037,
+        "n_fully_covered": 195,
+        "pct_fully_covered": 18.8,
+        "pct_fully_covered_ci95": [
+          16.54,
+          21.3
+        ],
+        "median_tuition_usd": 9350,
+        "median_award_usd": 7463,
+        "median_coverage_ratio_pct": 78.6
+      },
+      "K-12": {
+        "grade_band": "K-12",
+        "n": 979,
+        "n_fully_covered": 223,
+        "pct_fully_covered": 22.78,
+        "pct_fully_covered_ci95": [
+          20.26,
+          25.51
+        ],
+        "median_tuition_usd": 10590,
+        "median_award_usd": 7530,
+        "median_coverage_ratio_pct": 74.1
+      },
+      "HS": {
+        "grade_band": "HS",
+        "n": 286,
+        "n_fully_covered": 7,
+        "pct_fully_covered": 2.45,
+        "pct_fully_covered_ci95": [
+          1.19,
+          4.97
+        ],
+        "median_tuition_usd": 15425,
+        "median_award_usd": 7530,
+        "median_coverage_ratio_pct": 48.1
+      }
+    }
   }
 }

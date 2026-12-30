@@ -144,13 +144,13 @@
         "n": 7125,
         "unweighted_median": 11400.0,
         "unweighted_ci95": [
-          11089.0,
-          11600.0
+          11080.0,
+          11624.6
         ],
         "ipw_median": 10467.7,
         "ipw_ci95": [
-          10082.0,
-          10704.7
+          10133.5,
+          10735.2
         ],
         "enr_weighted_median": 14900.0,
         "ipw_shift_usd": -932.3

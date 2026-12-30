@@ -201,8 +201,8 @@ def main() -> int:
     expl = float((X_ob[is_ns].mean(axis=0) - X_ob[~is_ns].mean(axis=0)) @ b_ref)
     unexpl = raw_gap - expl
     print("\nKITAGAWA-OAXACA-BLINDER DECOMPOSITION (Nonsectarian vs. Catholic):")
-    print(f"  Raw gap: +{(math.exp(raw_gap)-1)*100:.1f}% (log {raw_gap:.4f}) | Explained: {100*expl/raw_gap:.1f}% | Unexplained Institutional: {100*unexpl/raw_gap:.1f}%")
-    print("\n[Note: Full IPW selection weights & Model (5) founding-age/990 specification use the full 17,054-school profiled universe; see reports_data/phd/study1_tuition_phd.json.]")
+    print(f"  Raw gap: +{(math.exp(raw_gap)-1)*100:.1f}% (log {raw_gap:.4f}) | Explained: {100*expl/raw_gap:.1f}% | Unexplained Share: {100*unexpl/raw_gap:.1f}%")
+    print("\n[Note: Full IPW selection weights & Model (5) founding-age/990 specification use the full 17,058-school profiled universe; see reports_data/phd/study1_tuition_phd.json.]")
     return 0
 
 

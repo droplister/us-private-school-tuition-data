@@ -1,0 +1,10 @@
+scenario,grade_band,n_schools,n_fully_covered,pct_fully_covered,ci95_lo,ci95_hi,median_tuition_usd,median_award_usd,median_coverage_ratio_pct
+Nine flat-award states,K-8,313,102,32.59,27.63,37.96,9950,10474,84.2
+Nine flat-award states,K-12,384,110,28.65,24.35,33.36,11393,10474,73.3
+Nine flat-award states,HS,81,6,7.41,3.44,15.23,15464,8148,47.2
+All 17 states (grade-corrected max award),K-8,1037,375,36.16,33.29,39.13,9350,8000,90.4
+All 17 states (grade-corrected max award),K-12,979,362,36.98,34.01,40.05,10590,8408,84.3
+All 17 states (grade-corrected max award),HS,286,17,5.94,3.74,9.31,15425,8408,56.1
+All 17 states (Ohio by grade; FL/IN low end),K-8,1037,195,18.8,16.54,21.3,9350,7463,78.6
+All 17 states (Ohio by grade; FL/IN low end),K-12,979,223,22.78,20.26,25.51,10590,7530,74.1
+All 17 states (Ohio by grade; FL/IN low end),HS,286,7,2.45,1.19,4.97,15425,7530,48.1
