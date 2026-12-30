@@ -1,0 +1,145 @@
+metro_slug,city_name,state_code,census_region,universal_esa_state,radius_miles,public_schools,charter_schools,charter_share_of_public_pct,public_districts,public_enrollment,public_median_ratio,primary_district_name,primary_district_spending_fy24,metro_weighted_spending_fy24,private_schools_in_radius,private_enrollment_in_radius,private_share_pct,acs_private_k12_share,acs_median_income,verified_2026_27_day_n,private_day_median_tuition_2026_27,private_median_ratio,ratio_gap_priv_minus_pub
+alabama/birmingham,Birmingham,AL,South,1,18.0,179,11,6.15,21,109540,16.4,Birmingham City School District,17894,14921,78,12264,10.1,12.9,71498,20,10232,8.1,-8.3
+alabama/huntsville,Huntsville,AL,South,1,18.0,90,0,0.0,5,61499,16.8,Huntsville City School District,14207,12613,34,8397,12.0,,85989,15,8604,8.3,-8.5
+alabama/mobile,Mobile,AL,South,1,16.0,95,4,4.21,8,60978,17.6,Mobile County School District,14984,14403,46,12306,16.8,19.8,58880,16,9398,9.5,-8.1
+arizona/phoenix,Phoenix,AZ,West,1,22.0,840,296,35.24,233,526564,16.5,Phoenix Union High School District,14043,12004,205,39690,7.0,9.4,85842,48,18775,10.6,-5.9
+arizona/tucson,Tucson,AZ,West,1,16.0,222,77,34.68,45,103802,14.4,Tucson Unified District,13666,12218,56,9773,8.6,12.2,70315,20,10875,10.6,-3.8
+arkansas/little-rock,Little Rock,AR,South,1,16.0,130,38,29.23,21,69036,15.3,Little Rock School District,17548,15302,39,11532,14.3,14.1,67154,14,11562,10.3,-5.0
+california/bakersfield,Bakersfield,CA,West,0,18.0,157,4,2.55,22,133286,21.1,Kern High School District,19073,18801,22,4208,3.1,,70210,5,8900,12.9,-8.2
+california/irvine,Irvine,CA,West,0,16.0,561,44,7.84,72,387577,23.0,Tustin Unified School District,16217,19292,263,55117,12.5,10.7,95958,54,14180,10.6,-12.4
+california/los-angeles,Los Angeles,CA,West,0,18.0,1420,271,19.08,304,807214,20.6,Los Angeles Unified School District,25643,22540,630,119976,12.9,13.8,90956,155,22790,10.5,-10.1
+california/riverside,Riverside,CA,West,0,18.0,520,42,8.08,63,407569,22.3,Riverside Unified School District,18390,19809,107,22186,5.2,7.0,89662,24,8677,13.0,-9.3
+california/sacramento,Sacramento,CA,West,0,18.0,399,61,15.29,61,277066,22.0,Sacramento City Unified School District,22776,18209,100,16455,5.6,9.8,97188,33,10650,12.6,-9.4
+california/san-diego,San Diego,CA,West,0,18.0,491,82,16.7,101,325797,22.6,San Diego City Unified School District,21281,19349,142,31178,8.7,10.1,106268,36,18625,10.0,-12.6
+california/san-francisco,San Francisco,CA,West,0,20.0,560,74,13.21,120,272326,21.0,San Francisco Unified School District,25173,22493,326,64092,19.1,17.8,131750,168,29790,8.0,-13.0
+california/san-jose,San Jose,CA,West,0,18.0,399,61,15.29,81,246500,21.2,San Jose Unified School District,19727,21095,214,43922,15.1,15.3,162111,80,28460,9.1,-12.1
+california/santa-barbara,Santa Barbara,CA,West,0,18.0,41,5,12.2,10,19847,19.0,Santa Barbara Unified School District,18639,20479,22,3351,14.4,,98161,9,40000,7.4,-11.6
+california/santa-rosa,Santa Rosa,CA,West,0,18.0,148,52,35.14,55,62319,21.0,Cotati-Rohnert Park Unified School District,17144,21858,44,5174,7.7,,104674,12,13210,9.3,-11.7
+california/ventura,Ventura,CA,West,0,18.0,124,8,6.45,23,77232,21.9,Ventura Unified School District,18861,19839,45,10114,11.6,,109797,11,8325,14.6,-7.3
+colorado/colorado-springs,Colorado Springs,CO,West,0,18.0,197,38,19.29,12,103275,15.2,Colorado Springs School District 11,17160,14257,21,2180,2.1,,90144,6,8943,9.4,-5.8
+colorado/denver,Denver,CO,West,0,20.0,672,129,19.2,19,395496,15.7,Denver County School District 1,17972,16577,154,29538,6.9,9.8,100350,50,13525,10.4,-5.3
+connecticut/hartford,Hartford,CT,Northeast,0,16.0,273,3,1.1,43,132795,11.9,Hartford School District,26602,24873,74,10294,7.2,7.7,95118,22,11090,7.0,-4.9
+connecticut/new-haven,New Haven,CT,Northeast,0,16.0,218,9,4.13,40,105672,12.3,New Haven School District,23235,23768,61,9947,8.6,9.1,88197,19,20800,6.8,-5.5
+connecticut/stamford,Stamford,CT,Northeast,0,15.0,201,3,1.49,39,116446,11.2,Stamford School District,25971,32011,85,20518,15.0,12.6,114565,37,46500,7.0,-4.2
+delaware/wilmington,Wilmington,DE,South,0,15.0,177,16,9.04,42,106107,12.2,Christina School District,34491,24352,86,13475,11.3,16.3,91289,24,16878,7.6,-4.6
+district-of-columbia/washington,Washington,DC,South,0,20.0,838,134,15.99,67,566840,12.7,District of Columbia Public Schools,31529,21877,410,88988,13.6,16.4,122246,156,23342,8.0,-4.7
+florida/daytona-beach,Daytona Beach,FL,South,1,18.0,34,3,8.82,1,27283,16.1,Volusia County School District,11204,11204,38,5242,16.1,,71277,12,9420,11.8,-4.3
+florida/fort-lauderdale,Fort Lauderdale,FL,South,1,16.0,338,94,27.81,3,237520,18.2,Broward County School District,13412,13530,283,58568,19.8,16.2,76527,45,12320,9.9,-8.3
+florida/fort-myers,Fort Myers,FL,South,1,18.0,93,19,20.43,2,94581,19.7,Lee County School District,12384,12413,38,7988,7.8,11.5,76107,14,11925,10.4,-9.3
+florida/gainesville,Gainesville,FL,South,1,18.0,57,16,28.07,5,28046,16.6,Alachua County School District,11908,11962,26,4536,13.9,,61468,8,11877,10.7,-5.9
+florida/jacksonville,Jacksonville,FL,South,1,18.0,215,49,22.79,7,158809,17.7,Duval County School District,12290,11885,147,29200,15.5,16.6,79643,37,11500,10.4,-7.3
+florida/lakeland,Lakeland,FL,South,1,18.0,118,23,19.49,3,91413,17.2,Polk County School District,12447,12227,48,9090,9.0,,65978,15,10045,10.8,-6.4
+florida/melbourne,Melbourne,FL,South,1,18.0,64,12,18.75,1,49344,14.8,Brevard County School District,11956,11956,43,5183,9.5,,78476,10,10755,8.1,-6.7
+florida/miami,Miami,FL,South,1,17.0,460,145,31.52,2,301136,17.4,Dade County School District,13931,13902,450,74975,19.9,14.9,71352,54,16895,10.3,-7.1
+florida/naples,Naples,FL,South,1,18.0,56,11,19.64,2,41905,14.9,Collier County School District,15064,14730,20,4700,10.1,,90045,7,16925,11.5,-3.4
+florida/ocala,Ocala,FL,South,1,18.0,51,4,7.84,1,40564,17.0,Marion County School District,11943,11943,33,5150,11.3,,61010,10,8925,11.3,-5.7
+florida/orlando,Orlando,FL,South,1,18.0,320,58,18.12,4,279288,16.0,Orange County School District,12678,12150,281,51448,15.6,16.3,78533,60,11934,10.4,-5.6
+florida/panama-city,Panama City,FL,South,1,18.0,41,13,31.71,2,26159,16.6,Bay County School District,11843,11843,13,1301,4.7,,71514,4,,7.8,-8.8
+florida/pensacola,Pensacola,FL,South,1,16.0,65,7,10.77,2,45312,16.1,Escambia County School District,12721,12135,44,10752,19.2,19.3,75967,16,9700,10.6,-5.5
+florida/sarasota,Sarasota,FL,South,1,16.0,93,21,22.58,2,68413,15.5,Sarasota County School District,15458,13422,58,11384,14.3,14.4,80859,21,11900,8.6,-6.9
+florida/tallahassee,Tallahassee,FL,South,1,18.0,56,7,12.5,6,36471,15.8,Leon County School District,11591,11709,35,5769,13.7,,65261,12,12711,10.2,-5.6
+florida/tampa,Tampa,FL,South,1,20.0,363,66,18.18,4,275651,15.8,Hillsborough County School District,11431,11776,213,44017,13.8,12.6,71790,66,14595,10.5,-5.3
+florida/west-palm-beach,West Palm Beach,FL,South,1,16.0,153,40,26.14,1,136682,15.3,Palm Beach County School District,15224,15224,78,16566,10.8,16.2,76527,15,23500,8.9,-6.4
+georgia/atlanta,Atlanta,GA,South,0,22.0,594,68,11.45,43,461341,13.1,Atlanta City School District,26117,17679,275,62886,12.0,11.8,86505,77,22881,8.2,-4.9
+georgia/augusta,Augusta,GA,South,0,18.0,110,5,4.55,8,74668,14.3,Richmond County School District,15571,14002,37,5927,7.4,,69344,10,9685,8.6,-5.7
+georgia/macon,Macon,GA,South,0,18.0,64,2,3.12,6,43005,13.7,Bibb County School District,15781,15149,25,3962,8.4,,59526,9,12000,10.0,-3.7
+georgia/savannah,Savannah,GA,South,0,18.0,78,7,8.97,6,55464,13.0,Chatham County School District,17758,16929,30,8717,13.6,,77180,12,15120,9.4,-3.6
+hawaii/honolulu,Honolulu,HI,West,0,15.0,154,15,9.74,1,90777,13.7,Hawaii Department of Education,23878,23878,63,22080,19.6,22.3,106195,29,14700,10.6,-3.1
+idaho/boise,Boise,ID,West,1,16.0,133,28,21.05,25,77103,16.6,Boise City Independent School District 1,14138,11074,38,6725,8.0,14.1,85987,11,9100,13.1,-3.5
+illinois/champaign,Champaign,IL,Midwest,0,18.0,60,0,0.0,17,26650,13.3,Champaign Community Unit School District 4,21532,18833,24,2494,8.6,,65528,8,11244,9.2,-4.1
+illinois/chicago,Chicago,IL,Midwest,0,22.0,1213,117,9.65,159,632043,12.6,Chicago Public School District 299,24330,24181,477,102737,14.0,14.1,87834,138,11604,10.7,-1.9
+illinois/peoria,Peoria,IL,Midwest,0,18.0,112,0,0.0,36,46025,14.0,Peoria School District 150,20070,16794,41,5338,10.4,,71857,13,6800,8.7,-5.3
+illinois/rockford,Rockford,IL,Midwest,0,18.0,114,4,3.51,18,60057,14.9,Rockford School District 205,20357,19545,28,5254,8.0,,68033,9,9750,10.0,-4.9
+illinois/springfield,Springfield,IL,Midwest,0,18.0,70,1,1.43,12,27240,13.4,Springfield School District 186,24521,18759,15,3491,11.4,,75895,5,6640,11.3,-2.1
+indiana/evansville,Evansville,IN,Midwest,1,18.0,75,4,5.33,10,40249,15.1,Evansville-Vanderburgh School Corporation,13945,13530,29,6434,13.8,,68232,11,7125,11.2,-3.9
+indiana/fort-wayne,Fort Wayne,IN,Midwest,1,16.0,95,4,4.21,12,56986,14.7,Fort Wayne Community Schools,14349,13134,63,13877,19.6,21.7,71213,12,8778,13.0,-1.7
+indiana/indianapolis,Indianapolis,IN,Midwest,1,18.0,367,74,20.16,99,255927,15.0,Indianapolis Public Schools,22943,14273,130,35600,12.2,12.1,76832,49,10600,11.7,-3.3
+indiana/south-bend,South Bend,IN,Midwest,1,16.0,112,10,8.93,24,54816,15.3,South Bend Community School Corporation,17729,14261,49,9767,15.1,22.1,67217,20,9075,12.0,-3.3
+iowa/des-moines,Des Moines,IA,Midwest,1,16.0,171,3,1.75,19,101411,14.2,Des Moines Independent Community School District,15990,13746,29,9459,8.5,9.8,85890,5,10600,13.1,-1.1
+kansas/wichita,Wichita,KS,Midwest,0,16.0,162,0,0.0,12,90900,13.8,Wichita Unified School District 259,16000,14146,45,12497,12.1,15.0,70655,4,,11.9,-1.9
+kentucky/lexington,Lexington,KY,South,0,16.0,97,0,0.0,6,62335,13.5,Fayette County School District,18742,16828,35,8691,12.2,15.9,71966,11,12900,9.5,-4.0
+kentucky/louisville,Louisville,KY,South,0,18.0,207,3,1.45,13,139323,15.3,Jefferson County School District,18739,16408,97,27011,16.2,19.0,73863,48,10956,11.4,-3.9
+louisiana/baton-rouge,Baton Rouge,LA,South,1,16.0,131,31,23.66,29,80571,12.6,East Baton Rouge Parish School District,17382,16656,47,15975,16.5,19.4,69599,18,8270,10.0,-2.6
+louisiana/lafayette,Lafayette,LA,South,1,18.0,87,6,6.9,10,55669,14.1,Lafayette Parish School District,14043,14113,31,10498,15.9,,60892,10,5895,12.4,-1.7
+louisiana/new-orleans,New Orleans,LA,South,1,18.0,158,78,49.37,70,103727,13.1,Orleans Parish School District,50343,16480,93,27687,21.1,23.5,62655,42,11825,10.6,-2.5
+louisiana/shreveport,Shreveport,LA,South,1,18.0,82,5,6.1,4,52397,14.0,Caddo Parish School District,14782,14479,20,6463,11.0,,55925,8,9820,8.0,-6.0
+maryland/baltimore,Baltimore,MD,South,0,18.0,437,33,7.55,6,277554,14.3,Baltimore City Public Schools,24053,20629,213,47312,14.6,16.1,99470,68,16625,8.8,-5.5
+massachusetts/boston,Boston,MA,Northeast,0,20.0,672,30,4.46,111,354579,11.3,Boston School District,39929,26332,272,53705,13.2,15.8,111042,114,31894,6.2,-5.1
+massachusetts/worcester,Worcester,MA,Northeast,0,15.0,156,4,2.56,33,79306,12.9,Worcester School District,24492,21832,43,6994,8.1,10.1,95939,16,17062,6.9,-6.0
+michigan/ann-arbor,Ann Arbor,MI,Midwest,0,18.0,172,24,13.95,43,97966,16.3,Ann Arbor Public Schools,19439,17315,51,10915,10.0,,89180,23,12716,10.4,-5.9
+michigan/detroit,Detroit,MI,Midwest,0,22.0,734,176,23.98,176,371609,16.3,Detroit Public Schools Community District,21406,18461,145,32756,8.1,11.0,76664,36,10452,11.6,-4.7
+michigan/grand-rapids,Grand Rapids,MI,Midwest,0,16.0,217,26,11.98,44,103786,16.1,Grand Rapids Public Schools,19531,15774,68,19955,16.1,17.0,82874,27,9240,13.8,-2.3
+michigan/lansing,Lansing,MI,Midwest,0,18.0,109,12,11.01,24,53882,16.0,Lansing Public School District,20420,15528,25,3322,5.8,,72550,11,8000,10.4,-5.6
+michigan/saginaw,Saginaw,MI,Midwest,0,18.0,82,8,9.76,22,34584,17.4,Saginaw City School District,18812,14677,35,3804,9.9,,60622,7,3800,10.1,-7.3
+minnesota/minneapolis,Minneapolis,MN,Midwest,0,20.0,746,213,28.55,154,407247,14.7,Minneapolis Public School District,24469,17688,181,43638,9.7,11.4,99833,71,9015,11.4,-3.3
+minnesota/saint-cloud,St. Cloud,MN,Midwest,0,18.0,43,7,16.28,10,26025,14.8,St. Cloud Public School District,17140,15180,21,2484,8.7,,76497,10,6950,10.2,-4.6
+missouri/kansas-city,Kansas City,MO,Midwest,0,18.0,415,44,10.6,42,211326,13.5,Kansas City 33 School District,19265,15361,104,24854,10.5,12.4,83460,30,10418,10.9,-2.6
+missouri/springfield,Springfield,MO,Midwest,0,18.0,119,0,0.0,15,57434,13.2,Springfield R-XII School District,14340,12854,24,4474,7.2,,65071,3,,11.3,-1.9
+missouri/st-louis,St. Louis,MO,Midwest,0,18.0,446,37,8.3,72,198631,13.5,St. Louis City School District,23121,16575,206,43042,17.8,17.1,80196,69,13600,10.2,-3.3
+montana/bozeman,Bozeman,MT,West,0,18.0,31,0,0.0,12,11857,15.2,Bozeman High School District,13483,12056,18,1532,11.4,,93528,6,11882,8.5,-6.7
+nebraska/lincoln,Lincoln,NE,Midwest,0,18.0,89,0,0.0,8,50152,13.5,Lincoln Public Schools,14781,14628,27,6192,11.0,,75049,10,7850,12.9,-0.6
+nebraska/omaha,Omaha,NE,Midwest,0,16.0,262,0,0.0,16,138904,14.9,Omaha Public Schools,17744,15000,64,18232,11.6,14.5,84829,18,5825,11.7,-3.2
+nevada/las-vegas,Las Vegas,NV,West,0,18.0,381,75,19.69,2,325579,17.1,Clark County School District,14774,14774,69,16939,4.9,11.2,76472,13,13660,12.2,-4.9
+nevada/reno,Reno,NV,West,0,18.0,114,18,15.79,4,64672,17.9,Washoe County School District,13902,13986,25,3367,4.9,,87485,4,,9.2,-8.7
+new-jersey/princeton,Princeton,NJ,Northeast,0,18.0,312,15,4.81,68,188547,11.0,Princeton Public Schools,30489,25189,130,19212,9.2,,100645,26,16525,7.4,-3.6
+new-mexico/albuquerque,Albuquerque,NM,West,0,16.0,204,55,26.96,28,93987,,Albuquerque Public Schools,17449,17132,59,10096,9.7,12.3,70783,13,8250,9.3,
+new-mexico/santa-fe,Santa Fe,NM,West,0,18.0,45,9,20.0,12,16581,,Santa Fe Public Schools,15788,16268,18,1458,8.1,,79071,7,17643,6.3,
+new-york/albany,Albany,NY,Northeast,0,16.0,144,9,6.25,36,81706,11.8,Albany City School District,29416,24856,49,6680,7.6,8.3,88074,16,10952,6.3,-5.5
+new-york/buffalo,Buffalo,NY,Northeast,0,16.0,197,21,10.66,49,116489,10.8,Buffalo City School District,31111,25012,65,11395,8.9,12.3,72237,30,7794,8.2,-2.6
+new-york/new-york,New York,NY,Northeast,0,18.0,2628,328,12.48,450,1407474,11.3,New York City Department of Education,35796,32496,932,242701,14.7,19.2,95220,226,15125,8.3,-3.0
+new-york/rochester,Rochester,NY,Northeast,0,16.0,173,17,9.83,37,101364,10.8,Rochester City School District,35718,27354,50,7870,7.2,10.7,76284,14,9400,6.9,-3.9
+new-york/syracuse,Syracuse,NY,Northeast,0,18.0,135,4,2.96,26,73080,11.5,Syracuse City School District,28865,25989,22,3525,4.6,,75492,7,7565,9.2,-2.3
+north-carolina/asheville,Asheville,NC,South,1,18.0,75,8,10.67,13,38175,14.1,Asheville City Schools,17958,13995,39,5076,11.7,,71838,9,12669,8.0,-6.1
+north-carolina/charlotte,Charlotte,NC,South,1,18.0,314,42,13.38,45,252038,15.6,Charlotte-Mecklenburg Schools,13065,12689,96,29135,10.4,11.0,81548,40,18092,8.5,-7.1
+north-carolina/fayetteville,Fayetteville,NC,South,1,18.0,101,3,2.97,8,61508,13.8,Cumberland County Schools,12145,12075,28,5580,8.3,,61763,14,8425,9.9,-3.9
+north-carolina/greensboro,Greensboro,NC,South,1,20.0,182,19,10.44,27,107904,15.5,Guilford County Schools,14307,13733,45,11053,9.3,14.1,65565,20,15225,9.3,-6.2
+north-carolina/raleigh,Raleigh,NC,South,1,18.0,254,34,13.39,36,213363,14.3,Wake County Schools,12279,12362,85,23737,10.0,14.9,100103,20,13048,9.6,-4.7
+north-carolina/wilmington,Wilmington,NC,South,1,18.0,61,8,13.11,12,37262,14.6,New Hanover County Schools,14042,13801,25,4019,9.7,,76471,12,11502,7.9,-6.7
+ohio/akron,Akron,OH,Midwest,1,15.0,177,19,10.73,46,85835,15.4,Akron City School District,22438,16833,55,13119,13.3,14.3,72371,25,7650,10.7,-4.7
+ohio/cincinnati,Cincinnati,OH,Midwest,1,18.0,326,25,7.67,67,190991,16.6,Cincinnati City School District,20236,15471,166,46413,19.6,18.7,81120,73,8295,12.0,-4.6
+ohio/cleveland,Cleveland,OH,Midwest,1,18.0,383,75,19.58,118,171472,16.0,Cleveland Municipal School District,24642,19925,129,42905,20.0,19.2,70678,52,7458,13.1,-2.9
+ohio/columbus,Columbus,OH,Midwest,1,18.0,460,88,19.13,113,259825,17.9,Columbus City School District,22456,16789,116,29133,10.1,11.2,76506,37,9750,12.2,-5.7
+ohio/dayton,Dayton,OH,Midwest,1,15.0,205,25,12.2,53,100371,17.5,Dayton City School District,20963,15859,57,12360,11.0,15.5,71739,18,8458,10.4,-7.1
+ohio/toledo,Toledo,OH,Midwest,1,15.0,160,30,18.75,44,85217,16.4,Toledo City School District,21943,17162,39,11016,11.4,16.1,65486,12,10150,11.4,-5.0
+oklahoma/oklahoma-city,Oklahoma City,OK,South,1,18.0,299,45,15.05,38,219474,15.9,Oklahoma City Public Schools,13968,11501,61,16510,7.0,13.4,72094,21,9250,10.0,-5.9
+oklahoma/tulsa,Tulsa,OK,South,1,16.0,197,18,9.14,30,117606,16.8,Tulsa Public Schools,12703,11477,48,13358,10.2,15.8,69359,14,11636,10.4,-6.4
+oregon/bend,Bend,OR,West,0,18.0,41,4,9.76,3,21401,19.2,Bend-La Pine Administrative School District 1,14753,14125,20,2523,10.5,,89788,7,13065,9.5,-9.7
+oregon/eugene,Eugene,OR,West,0,18.0,96,10,10.42,13,37472,17.2,Eugene School District 4J,17504,16456,29,2707,6.7,,71544,8,10244,8.2,-9.0
+oregon/portland,Portland,OR,West,0,18.0,468,32,6.84,35,248981,17.5,Portland School District 1J,21557,18112,180,31578,11.3,13.2,97436,78,12872,10.7,-6.8
+oregon/salem,Salem,OR,West,0,18.0,118,10,8.47,14,58223,19.1,Salem-Keizer School District 24J,17915,17575,31,4775,7.6,,78900,13,8300,11.2,-7.9
+pennsylvania/allentown,Allentown,PA,Northeast,0,16.0,150,12,8.0,32,99078,13.1,Allentown City School District,19222,19331,65,14174,12.5,9.4,84587,20,7870,9.8,-3.3
+pennsylvania/harrisburg,Harrisburg,PA,Northeast,0,18.0,144,6,4.17,27,122052,13.4,Harrisburg City School District,19721,17140,73,10230,7.7,15.1,80919,13,8691,9.8,-3.6
+pennsylvania/lancaster,Lancaster,PA,Northeast,0,18.0,118,1,0.85,21,65407,12.9,Lancaster School District,24706,19034,291,15317,19.0,,86959,17,9100,14.4,1.5
+pennsylvania/philadelphia,Philadelphia,PA,Northeast,0,20.0,833,94,11.28,220,512618,12.2,Philadelphia City School District,19525,22527,480,97896,16.0,16.3,91289,128,11678,9.4,-2.8
+pennsylvania/pittsburgh,Pittsburgh,PA,Northeast,0,18.0,315,25,7.94,79,168821,13.0,Pittsburgh School District,25747,19949,157,26121,13.4,12.4,75762,35,14500,8.5,-4.5
+pennsylvania/scranton,Scranton,PA,Northeast,0,18.0,82,3,3.66,21,50197,13.7,Scranton School District,18109,16933,56,8685,14.7,,65158,15,8435,8.6,-5.1
+rhode-island/providence,Providence,RI,Northeast,0,15.0,281,39,13.88,53,126391,13.2,Providence School District,27473,21216,91,15384,10.9,11.5,87040,25,8925,8.4,-4.8
+south-carolina/charleston,Charleston,SC,South,0,16.0,101,17,16.83,5,66530,14.0,Charleston County School District,18199,16924,49,9791,12.8,14.3,85254,20,13010,8.3,-5.7
+south-carolina/columbia,Columbia,SC,South,0,18.0,146,14,9.59,10,108869,12.9,Richland School District 1,20012,16333,43,6258,5.4,,68359,11,11033,7.5,-5.4
+south-carolina/greenville,Greenville,SC,South,0,16.0,129,15,11.63,8,109170,15.5,Greenville County School District,13376,13177,51,10260,8.6,15.4,71240,15,16000,9.8,-5.7
+tennessee/chattanooga,Chattanooga,TN,South,1,16.0,105,9,8.57,5,58567,12.1,Hamilton County School District,16443,16022,42,12895,18.0,20.3,72161,11,16610,10.7,-1.4
+tennessee/clarksville,Clarksville,TN,South,1,18.0,47,0,0.0,3,40830,16.2,Clarksville-Montgomery County School System,11570,11605,17,2032,4.7,,68967,2,,8.9,-7.3
+tennessee/knoxville,Knoxville,TN,South,1,16.0,128,2,1.56,9,79609,,Knox County School District,12234,12328,51,11528,12.6,16.3,72422,7,11850,8.5,
+tennessee/memphis,Memphis,TN,South,1,18.0,267,65,24.34,10,150883,15.8,Shelby County School District,14576,13722,77,19141,11.3,14.3,66401,17,17880,8.1,-7.7
+tennessee/nashville,Nashville,TN,South,1,20.0,272,42,15.44,9,156662,,Metropolitan Nashville Public School District,17314,14826,112,33254,17.5,17.7,85447,39,18375,8.4,
+texas/amarillo,Amarillo,TX,South,1,18.0,82,6,7.32,6,43485,14.7,Amarillo Independent School District,12005,11684,11,1481,3.3,,69611,5,13235,6.7,-8.0
+texas/austin,Austin,TX,South,1,18.0,326,79,24.23,31,232006,14.2,Austin Independent School District,14133,12843,112,20110,8.0,10.6,99068,36,17330,7.9,-6.3
+texas/corpus-christi,Corpus Christi,TX,South,1,18.0,120,16,13.33,20,65916,15.0,Corpus Christi Independent School District,12440,12786,23,2940,4.3,,67453,7,8050,9.6,-5.4
+texas/dallas,Dallas,TX,South,1,20.0,845,158,18.7,59,560216,14.7,Dallas Independent School District,15160,13264,225,47319,7.8,9.9,86614,64,20092,8.4,-6.3
+texas/el-paso,El Paso,TX,South,1,16.0,188,27,14.36,12,136317,14.9,El Paso Independent School District,13564,13266,36,5323,3.8,6.0,59751,9,9000,7.5,-7.4
+texas/fort-worth,Fort Worth,TX,South,1,18.0,553,94,17.0,39,375304,14.5,Fort Worth Independent School District,13777,12224,101,19527,4.9,9.9,90275,30,15508,9.1,-5.4
+texas/houston,Houston,TX,South,1,22.0,1031,200,19.4,69,802169,14.8,Houston Independent School District,13950,12676,278,57274,6.7,9.7,79858,75,20753,8.3,-6.5
+texas/midland,Midland,TX,South,1,18.0,57,21,36.84,8,42466,19.7,Midland Independent School District,12465,12402,17,3245,7.1,,92952,6,13695,8.5,-11.2
+texas/san-antonio,San Antonio,TX,South,1,18.0,507,156,30.77,43,344612,14.7,San Antonio Independent School District,15140,13251,95,19052,5.2,10.5,76213,29,12280,8.9,-5.8
+texas/tyler,Tyler,TX,South,1,18.0,69,10,14.49,13,41252,14.7,Tyler Independent School District,11967,12149,17,3275,7.4,,74192,4,,7.0,-7.7
+utah/salt-lake-city,Salt Lake City,UT,West,1,18.0,304,54,17.76,50,207885,20.9,Salt Lake City School District,14955,11915,71,9512,4.4,8.8,98083,12,13696,8.2,-12.7
+virginia/charlottesville,Charlottesville,VA,South,0,18.0,39,1,2.56,6,22117,13.3,Charlottesville City Public Schools,21655,19514,32,3824,14.7,,93598,6,25665,6.8,-6.5
+virginia/richmond,Richmond,VA,South,0,18.0,197,2,1.02,6,145583,13.9,Richmond City Public Schools,23712,15554,87,15166,9.4,12.5,86679,27,22865,8.4,-5.5
+virginia/roanoke,Roanoke,VA,South,0,18.0,78,0,0.0,8,40498,12.8,Roanoke City Public Schools,19439,16194,20,2558,5.9,,68761,2,,7.4,-5.4
+virginia/virginia-beach,Virginia Beach,VA,South,0,18.0,210,1,0.48,8,154414,14.1,Virginia Beach City Public Schools,15699,16118,101,12838,7.7,12.2,82330,21,13600,8.1,-6.0
+washington/bellingham,Bellingham,WA,West,0,18.0,54,1,1.85,11,24125,17.4,Bellingham School District,18143,18227,25,3937,14.0,,81784,12,12575,10.6,-6.8
+washington/seattle,Seattle,WA,West,0,18.0,435,6,1.38,32,254057,16.4,Seattle Public Schools,22227,19591,267,46720,15.5,14.3,110680,111,25465,9.2,-7.2
+washington/spokane,Spokane,WA,West,0,18.0,141,3,2.13,16,68449,15.8,Spokane Public Schools,19051,17280,44,11313,14.2,,77488,11,9467,11.0,-4.8
+wisconsin/green-bay,Green Bay,WI,Midwest,0,18.0,87,5,5.75,12,45750,13.3,Green Bay Area School District,17389,15282,38,10997,19.4,,79267,19,5875,9.9,-3.4
+wisconsin/madison,Madison,WI,Midwest,0,16.0,132,14,10.61,12,71705,11.8,Madison Metropolitan School District,18827,16661,49,7169,9.1,9.9,88804,17,8943,10.8,-1.0
+wisconsin/milwaukee,Milwaukee,WI,Midwest,0,18.0,325,48,14.77,46,159557,14.9,Milwaukee School District,20815,17361,182,52235,24.7,20.3,78218,41,7875,13.4,-1.5

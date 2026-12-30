@@ -1,0 +1,562 @@
+{
+  "audited_universe_n": 17098,
+  "schools_with_at_least_one_correction": 9379,
+  "pct_schools_needing_correction": 54.85,
+  "pct_schools_needing_correction_ci95": [
+    54.11,
+    55.6
+  ],
+  "frame_nonresponse_series": [
+    {
+      "cycle": "2017-18",
+      "interviewed_isr1": 22895,
+      "active_nonrespondent_isr2": 5217,
+      "out_of_scope_isr3": 15272,
+      "unit_response_rate_pct": 81.44,
+      "unit_nonresponse_rate_pct": 18.56,
+      "oos_closed_code2": 3637,
+      "oos_duplicate_code8": 437,
+      "oos_prek_only_code5": 5649,
+      "oos_not_a_school_code3": 4219
+    },
+    {
+      "cycle": "2019-20",
+      "interviewed_isr1": 21572,
+      "active_nonrespondent_isr2": 7369,
+      "out_of_scope_isr3": 13895,
+      "unit_response_rate_pct": 74.54,
+      "unit_nonresponse_rate_pct": 25.46,
+      "oos_closed_code2": 2080,
+      "oos_duplicate_code8": 1095,
+      "oos_prek_only_code5": 5647,
+      "oos_not_a_school_code3": 4222
+    },
+    {
+      "cycle": "2021-22",
+      "interviewed_isr1": 22345,
+      "active_nonrespondent_isr2": 6681,
+      "out_of_scope_isr3": 22371,
+      "unit_response_rate_pct": 76.98,
+      "unit_nonresponse_rate_pct": 23.02,
+      "oos_closed_code2": 4862,
+      "oos_duplicate_code8": 3126,
+      "oos_prek_only_code5": 6398,
+      "oos_not_a_school_code3": 6330
+    },
+    {
+      "cycle": "2023-24",
+      "interviewed_isr1": 22510,
+      "active_nonrespondent_isr2": 6809,
+      "out_of_scope_isr3": 27946,
+      "unit_response_rate_pct": 76.78,
+      "unit_nonresponse_rate_pct": 23.22,
+      "oos_closed_code2": 6898,
+      "oos_duplicate_code8": 4462,
+      "oos_prek_only_code5": 6543,
+      "oos_not_a_school_code3": 7528
+    }
+  ],
+  "item_imputation_series_2013_2024": [
+    {
+      "cycle": "2013-14",
+      "traditional_records": 20705,
+      "enrollment_imputed_pct": 0.48,
+      "religion_imputed_pct": 0.34,
+      "coed_imputed_pct": 0.13
+    },
+    {
+      "cycle": "2015-16",
+      "traditional_records": 19392,
+      "enrollment_imputed_pct": 0.46,
+      "religion_imputed_pct": 0.1,
+      "coed_imputed_pct": 0.1
+    },
+    {
+      "cycle": "2017-18",
+      "traditional_records": 20055,
+      "enrollment_imputed_pct": 0.57,
+      "religion_imputed_pct": 0.0,
+      "coed_imputed_pct": 0.1
+    },
+    {
+      "cycle": "2019-20",
+      "traditional_records": 18918,
+      "enrollment_imputed_pct": 0.35,
+      "religion_imputed_pct": 0.23,
+      "coed_imputed_pct": 0.07
+    },
+    {
+      "cycle": "2021-22",
+      "traditional_records": 19688,
+      "enrollment_imputed_pct": 0.29,
+      "religion_imputed_pct": 0.32,
+      "coed_imputed_pct": 0.09
+    },
+    {
+      "cycle": "2023-24",
+      "traditional_records": 20089,
+      "enrollment_imputed_pct": 0.61,
+      "religion_imputed_pct": 0.31,
+      "coed_imputed_pct": 0.25
+    }
+  ],
+  "ten_year_frame_linked_survival_2013_to_2024": [
+    {
+      "group": "All Traditional K\u201312 Schools",
+      "cohort_2013_14_n": 20705,
+      "interviewed_2023_24": 12508,
+      "active_nonrespondent_isr2": 2066,
+      "rekeyed_new_ppin": 1322,
+      "confirmed_closed_oos2": 2546,
+      "reclassified_prek_oos5": 173,
+      "duplicate_oos8": 141,
+      "other_oos_scope_change": 762,
+      "pre_2017_unframed_exit": 1187,
+      "naive_public_csv_survival_pct": 60.41,
+      "naive_ci95": [
+        59.74,
+        61.07
+      ],
+      "adjusted_open_survival_pct": 76.77,
+      "adjusted_ci95": [
+        76.19,
+        77.34
+      ],
+      "false_attrition_bias_pp": 16.36,
+      "confirmed_closure_rate_pct": 12.3,
+      "closure_ci95": [
+        11.86,
+        12.75
+      ]
+    },
+    {
+      "group": "Catholic",
+      "cohort_2013_14_n": 5663,
+      "interviewed_2023_24": 3914,
+      "active_nonrespondent_isr2": 465,
+      "rekeyed_new_ppin": 338,
+      "confirmed_closed_oos2": 591,
+      "reclassified_prek_oos5": 18,
+      "duplicate_oos8": 45,
+      "other_oos_scope_change": 131,
+      "pre_2017_unframed_exit": 161,
+      "naive_public_csv_survival_pct": 69.12,
+      "naive_ci95": [
+        67.9,
+        70.31
+      ],
+      "adjusted_open_survival_pct": 83.3,
+      "adjusted_ci95": [
+        82.3,
+        84.24
+      ],
+      "false_attrition_bias_pp": 14.18,
+      "confirmed_closure_rate_pct": 10.44,
+      "closure_ci95": [
+        9.67,
+        11.26
+      ]
+    },
+    {
+      "group": "Other Religious",
+      "cohort_2013_14_n": 9902,
+      "interviewed_2023_24": 5695,
+      "active_nonrespondent_isr2": 1126,
+      "rekeyed_new_ppin": 613,
+      "confirmed_closed_oos2": 1316,
+      "reclassified_prek_oos5": 74,
+      "duplicate_oos8": 69,
+      "other_oos_scope_change": 327,
+      "pre_2017_unframed_exit": 682,
+      "naive_public_csv_survival_pct": 57.51,
+      "naive_ci95": [
+        56.54,
+        58.48
+      ],
+      "adjusted_open_survival_pct": 75.08,
+      "adjusted_ci95": [
+        74.21,
+        75.92
+      ],
+      "false_attrition_bias_pp": 17.57,
+      "confirmed_closure_rate_pct": 13.29,
+      "closure_ci95": [
+        12.64,
+        13.97
+      ]
+    },
+    {
+      "group": "Nonsectarian",
+      "cohort_2013_14_n": 5140,
+      "interviewed_2023_24": 2899,
+      "active_nonrespondent_isr2": 475,
+      "rekeyed_new_ppin": 371,
+      "confirmed_closed_oos2": 639,
+      "reclassified_prek_oos5": 81,
+      "duplicate_oos8": 27,
+      "other_oos_scope_change": 304,
+      "pre_2017_unframed_exit": 344,
+      "naive_public_csv_survival_pct": 56.4,
+      "naive_ci95": [
+        55.04,
+        57.75
+      ],
+      "adjusted_open_survival_pct": 72.86,
+      "adjusted_ci95": [
+        71.63,
+        74.06
+      ],
+      "false_attrition_bias_pp": 16.46,
+      "confirmed_closure_rate_pct": 12.43,
+      "closure_ci95": [
+        11.56,
+        13.36
+      ]
+    },
+    {
+      "group": "Size <50 students",
+      "cohort_2013_14_n": 6500,
+      "interviewed_2023_24": 2882,
+      "active_nonrespondent_isr2": 642,
+      "rekeyed_new_ppin": 433,
+      "confirmed_closed_oos2": 1286,
+      "reclassified_prek_oos5": 106,
+      "duplicate_oos8": 45,
+      "other_oos_scope_change": 355,
+      "pre_2017_unframed_exit": 751,
+      "naive_public_csv_survival_pct": 44.34,
+      "naive_ci95": [
+        43.13,
+        45.55
+      ],
+      "adjusted_open_survival_pct": 60.88,
+      "adjusted_ci95": [
+        59.68,
+        62.06
+      ],
+      "false_attrition_bias_pp": 16.54,
+      "confirmed_closure_rate_pct": 19.78,
+      "closure_ci95": [
+        18.83,
+        20.77
+      ]
+    },
+    {
+      "group": "Size 50\u2013149 students",
+      "cohort_2013_14_n": 6210,
+      "interviewed_2023_24": 4002,
+      "active_nonrespondent_isr2": 505,
+      "rekeyed_new_ppin": 349,
+      "confirmed_closed_oos2": 766,
+      "reclassified_prek_oos5": 41,
+      "duplicate_oos8": 31,
+      "other_oos_scope_change": 228,
+      "pre_2017_unframed_exit": 288,
+      "naive_public_csv_survival_pct": 64.44,
+      "naive_ci95": [
+        63.25,
+        65.63
+      ],
+      "adjusted_open_survival_pct": 78.2,
+      "adjusted_ci95": [
+        77.15,
+        79.21
+      ],
+      "false_attrition_bias_pp": 13.76,
+      "confirmed_closure_rate_pct": 12.33,
+      "closure_ci95": [
+        11.54,
+        13.18
+      ]
+    },
+    {
+      "group": "Size 150\u2013399 students",
+      "cohort_2013_14_n": 5682,
+      "interviewed_2023_24": 3970,
+      "active_nonrespondent_isr2": 582,
+      "rekeyed_new_ppin": 369,
+      "confirmed_closed_oos2": 449,
+      "reclassified_prek_oos5": 21,
+      "duplicate_oos8": 49,
+      "other_oos_scope_change": 134,
+      "pre_2017_unframed_exit": 108,
+      "naive_public_csv_survival_pct": 69.87,
+      "naive_ci95": [
+        68.66,
+        71.05
+      ],
+      "adjusted_open_survival_pct": 86.61,
+      "adjusted_ci95": [
+        85.7,
+        87.47
+      ],
+      "false_attrition_bias_pp": 16.74,
+      "confirmed_closure_rate_pct": 7.9,
+      "closure_ci95": [
+        7.23,
+        8.63
+      ]
+    },
+    {
+      "group": "Size 400+ students",
+      "cohort_2013_14_n": 2313,
+      "interviewed_2023_24": 1654,
+      "active_nonrespondent_isr2": 337,
+      "rekeyed_new_ppin": 171,
+      "confirmed_closed_oos2": 45,
+      "reclassified_prek_oos5": 5,
+      "duplicate_oos8": 16,
+      "other_oos_scope_change": 45,
+      "pre_2017_unframed_exit": 40,
+      "naive_public_csv_survival_pct": 71.51,
+      "naive_ci95": [
+        69.63,
+        73.31
+      ],
+      "adjusted_open_survival_pct": 93.47,
+      "adjusted_ci95": [
+        92.39,
+        94.41
+      ],
+      "false_attrition_bias_pp": 21.96,
+      "confirmed_closure_rate_pct": 1.95,
+      "closure_ci95": [
+        1.46,
+        2.59
+      ]
+    }
+  ],
+  "field_error_rates_wilson_ci": [
+    {
+      "field": "grades",
+      "total_corrections": 2200,
+      "unique_schools_affected": 2200,
+      "replaced_count": 2200,
+      "removed_count": 0,
+      "pct_of_profiled_universe": 12.87,
+      "universe_rate_ci95": [
+        12.37,
+        13.38
+      ],
+      "removal_share_of_corrections_pct": 0.0
+    },
+    {
+      "field": "sports",
+      "total_corrections": 1960,
+      "unique_schools_affected": 1615,
+      "replaced_count": 160,
+      "removed_count": 1800,
+      "pct_of_profiled_universe": 9.45,
+      "universe_rate_ci95": [
+        9.02,
+        9.89
+      ],
+      "removal_share_of_corrections_pct": 91.84
+    },
+    {
+      "field": "size",
+      "total_corrections": 1630,
+      "unique_schools_affected": 1630,
+      "replaced_count": 1570,
+      "removed_count": 60,
+      "pct_of_profiled_universe": 9.53,
+      "universe_rate_ci95": [
+        9.1,
+        9.98
+      ],
+      "removal_share_of_corrections_pct": 3.68
+    },
+    {
+      "field": "phone",
+      "total_corrections": 1278,
+      "unique_schools_affected": 1278,
+      "replaced_count": 1278,
+      "removed_count": 0,
+      "pct_of_profiled_universe": 7.47,
+      "universe_rate_ci95": [
+        7.09,
+        7.88
+      ],
+      "removal_share_of_corrections_pct": 0.0
+    },
+    {
+      "field": "place",
+      "total_corrections": 1146,
+      "unique_schools_affected": 1146,
+      "replaced_count": 1146,
+      "removed_count": 0,
+      "pct_of_profiled_universe": 6.7,
+      "universe_rate_ci95": [
+        6.34,
+        7.09
+      ],
+      "removal_share_of_corrections_pct": 0.0
+    },
+    {
+      "field": "accredited_by",
+      "total_corrections": 1050,
+      "unique_schools_affected": 1050,
+      "replaced_count": 977,
+      "removed_count": 73,
+      "pct_of_profiled_universe": 6.14,
+      "universe_rate_ci95": [
+        5.79,
+        6.51
+      ],
+      "removal_share_of_corrections_pct": 6.95
+    },
+    {
+      "field": "ratio",
+      "total_corrections": 844,
+      "unique_schools_affected": 844,
+      "replaced_count": 799,
+      "removed_count": 45,
+      "pct_of_profiled_universe": 4.94,
+      "universe_rate_ci95": [
+        4.62,
+        5.27
+      ],
+      "removal_share_of_corrections_pct": 5.33
+    },
+    {
+      "field": "name",
+      "total_corrections": 777,
+      "unique_schools_affected": 777,
+      "replaced_count": 777,
+      "removed_count": 0,
+      "pct_of_profiled_universe": 4.54,
+      "universe_rate_ci95": [
+        4.24,
+        4.87
+      ],
+      "removal_share_of_corrections_pct": 0.0
+    },
+    {
+      "field": "admissions",
+      "total_corrections": 757,
+      "unique_schools_affected": 693,
+      "replaced_count": 341,
+      "removed_count": 416,
+      "pct_of_profiled_universe": 4.05,
+      "universe_rate_ci95": [
+        3.77,
+        4.36
+      ],
+      "removal_share_of_corrections_pct": 54.95
+    },
+    {
+      "field": "academics",
+      "total_corrections": 718,
+      "unique_schools_affected": 685,
+      "replaced_count": 207,
+      "removed_count": 511,
+      "pct_of_profiled_universe": 4.01,
+      "universe_rate_ci95": [
+        3.72,
+        4.31
+      ],
+      "removal_share_of_corrections_pct": 71.17
+    },
+    {
+      "field": "cost_line",
+      "total_corrections": 553,
+      "unique_schools_affected": 553,
+      "replaced_count": 465,
+      "removed_count": 88,
+      "pct_of_profiled_universe": 3.23,
+      "universe_rate_ci95": [
+        2.98,
+        3.51
+      ],
+      "removal_share_of_corrections_pct": 15.91
+    },
+    {
+      "field": "founded",
+      "total_corrections": 500,
+      "unique_schools_affected": 500,
+      "replaced_count": 304,
+      "removed_count": 196,
+      "pct_of_profiled_universe": 2.92,
+      "universe_rate_ci95": [
+        2.68,
+        3.19
+      ],
+      "removal_share_of_corrections_pct": 39.2
+    },
+    {
+      "field": "religion",
+      "total_corrections": 263,
+      "unique_schools_affected": 263,
+      "replaced_count": 263,
+      "removed_count": 0,
+      "pct_of_profiled_universe": 1.54,
+      "universe_rate_ci95": [
+        1.36,
+        1.73
+      ],
+      "removal_share_of_corrections_pct": 0.0
+    },
+    {
+      "field": "website",
+      "total_corrections": 228,
+      "unique_schools_affected": 228,
+      "replaced_count": 228,
+      "removed_count": 0,
+      "pct_of_profiled_universe": 1.33,
+      "universe_rate_ci95": [
+        1.17,
+        1.52
+      ],
+      "removal_share_of_corrections_pct": 0.0
+    }
+  ],
+  "structural_id_integrity": {
+    "ppin_recycled_to_different_school": 12,
+    "corrupt_single_cycle_rows_caught": 6,
+    "same_file_likely_duplicate_pairs": 545,
+    "same_file_campus_or_dupe_pairs": 251,
+    "dropped_ppins_continuing_under_new_id_total": 2472,
+    "multi_cycle_unsettled_grades_current": 10960,
+    "multi_cycle_unsettled_religion_current": 2029,
+    "multi_cycle_enrollment_trend_breaks_current": 209,
+    "nonrespondents_2023_24_in_current_directory": 2074
+  },
+  "national_34yr_macro_series_summary": {
+    "first_cycle": {
+      "cycle": "1989-90",
+      "schools": "26589",
+      "students": "4826419",
+      "teachers": "330499",
+      "students_per_teacher": "14.6",
+      "avg_school_size": "182",
+      "catholic_schools_pct": "34.0",
+      "other_religious_schools_pct": "48.2",
+      "nonsectarian_schools_pct": "17.8",
+      "catholic_students_pct": "54.6",
+      "single_sex_schools_pct": "",
+      "records": "20701",
+      "all_schools": "26712",
+      "all_students": "4838497"
+    },
+    "latest_cycle": {
+      "cycle": "2023-24",
+      "schools": "27198",
+      "students": "5041376",
+      "teachers": "505846",
+      "students_per_teacher": "10.0",
+      "avg_school_size": "185",
+      "catholic_schools_pct": "22.6",
+      "other_religious_schools_pct": "48.7",
+      "nonsectarian_schools_pct": "28.7",
+      "catholic_students_pct": "34.0",
+      "single_sex_schools_pct": "6.7",
+      "records": "20089",
+      "all_schools": "30553",
+      "all_students": "5096365"
+    },
+    "catholic_student_share_1989_pct": 54.6,
+    "catholic_student_share_2023_pct": 34.0,
+    "ratio_1989": 14.6,
+    "ratio_2023": 10.0
+  }
+}

@@ -1,0 +1,14 @@
+dimension,category,schools_open_1993_94,still_open_30yr_later,survival_rate_pct
+broad_sector,Other Religious,15473,4167,26.9
+broad_sector,Catholic,8397,4245,50.6
+broad_sector,Nonsectarian,6912,1993,28.8
+broad_sector,Unknown,5851,51,0.9
+tradition,Other Religious,23816,4953,20.8
+tradition,Catholic,8397,4245,50.6
+tradition,Mennonite,1018,408,40.1
+tradition,Jewish,915,53,5.8
+tradition,Episcopal,800,235,29.4
+tradition,Seventh-day Adventist,662,210,31.7
+tradition,Amish,493,104,21.1
+tradition,Lutheran,386,224,58.0
+tradition,Conservative Christian / Baptist,146,24,16.4

@@ -1,0 +1,1512 @@
+{
+  "universal_states_detail": [
+    {
+      "state_code": "FL",
+      "state_name": "Florida",
+      "program_name": "Florida Family Empowerment Scholarship (FES-EO & FES-UA)",
+      "max_award_usd": 12217,
+      "disability_award_usd": 39091,
+      "n_schools": 543,
+      "school_median_usd": 11650,
+      "school_median_ci95": [
+        11000,
+        12010
+      ],
+      "enr_weighted_median_usd": 13810,
+      "award_pct_school_median": 104.9,
+      "award_pct_enr_median": 88.5,
+      "pct_fully_covered": 55.06,
+      "pct_fully_covered_ci95": [
+        50.86,
+        59.2
+      ],
+      "k8_n": 231,
+      "k8_median_usd": 11400,
+      "k8_coverage_pct": 107.2,
+      "k8_pct_full": 58.4,
+      "hs_n": 49,
+      "hs_median_usd": 17495,
+      "hs_coverage_pct": 69.8,
+      "hs_pct_full": 20.4,
+      "k12_n": 260,
+      "k12_median_usd": 10800,
+      "k12_coverage_pct": 113.1
+    },
+    {
+      "state_code": "OH",
+      "state_name": "Ohio",
+      "program_name": "Ohio EdChoice Expansion Scholarship",
+      "max_award_usd": 8408,
+      "disability_award_usd": 34000,
+      "n_schools": 291,
+      "school_median_usd": 8408,
+      "school_median_ci95": [
+        7999,
+        9200
+      ],
+      "enr_weighted_median_usd": 11000,
+      "award_pct_school_median": 100.0,
+      "award_pct_enr_median": 76.4,
+      "pct_fully_covered": 50.17,
+      "pct_fully_covered_ci95": [
+        44.46,
+        55.88
+      ],
+      "k8_n": 167,
+      "k8_median_usd": 7100,
+      "k8_coverage_pct": 118.4,
+      "k8_pct_full": 77.2,
+      "hs_n": 56,
+      "hs_median_usd": 14628,
+      "hs_coverage_pct": 57.5,
+      "hs_pct_full": 0.0,
+      "k12_n": 67,
+      "k12_median_usd": 10375,
+      "k12_coverage_pct": 81.0
+    },
+    {
+      "state_code": "LA",
+      "state_name": "Louisiana",
+      "program_name": "LA GATOR Scholarship Program",
+      "max_award_usd": 7626,
+      "disability_award_usd": 15253,
+      "n_schools": 127,
+      "school_median_usd": 7900,
+      "school_median_ci95": [
+        7350,
+        8294
+      ],
+      "enr_weighted_median_usd": 8594,
+      "award_pct_school_median": 96.5,
+      "award_pct_enr_median": 88.7,
+      "pct_fully_covered": 44.88,
+      "pct_fully_covered_ci95": [
+        36.51,
+        53.56
+      ],
+      "k8_n": 65,
+      "k8_median_usd": 7400,
+      "k8_coverage_pct": 103.1,
+      "k8_pct_full": 52.3,
+      "hs_n": 20,
+      "hs_median_usd": 12155,
+      "hs_coverage_pct": 62.7,
+      "hs_pct_full": 5.0,
+      "k12_n": 42,
+      "k12_median_usd": 7338,
+      "k12_coverage_pct": 103.9
+    },
+    {
+      "state_code": "IN",
+      "state_name": "Indiana",
+      "program_name": "Indiana Choice Scholarship Program",
+      "max_award_usd": 8329,
+      "disability_award_usd": null,
+      "n_schools": 153,
+      "school_median_usd": 8900,
+      "school_median_ci95": [
+        8500,
+        9500
+      ],
+      "enr_weighted_median_usd": 10172,
+      "award_pct_school_median": 93.6,
+      "award_pct_enr_median": 81.9,
+      "pct_fully_covered": 39.87,
+      "pct_fully_covered_ci95": [
+        32.45,
+        47.78
+      ],
+      "k8_n": 94,
+      "k8_median_usd": 7925,
+      "k8_coverage_pct": 105.1,
+      "k8_pct_full": 60.6,
+      "hs_n": 27,
+      "hs_median_usd": 13000,
+      "hs_coverage_pct": 64.1,
+      "hs_pct_full": 0.0,
+      "k12_n": 32,
+      "k12_median_usd": 11275,
+      "k12_coverage_pct": 73.9
+    },
+    {
+      "state_code": "AL",
+      "state_name": "Alabama",
+      "program_name": "CHOOSE Act Education Savings Account",
+      "max_award_usd": 7000,
+      "disability_award_usd": 7000,
+      "n_schools": 98,
+      "school_median_usd": 8247,
+      "school_median_ci95": [
+        7603,
+        8961
+      ],
+      "enr_weighted_median_usd": 9592,
+      "award_pct_school_median": 84.9,
+      "award_pct_enr_median": 73.0,
+      "pct_fully_covered": 34.69,
+      "pct_fully_covered_ci95": [
+        26.01,
+        44.53
+      ],
+      "k8_n": 23,
+      "k8_median_usd": 8085,
+      "k8_coverage_pct": 86.6,
+      "k8_pct_full": 34.8,
+      "hs_n": 6,
+      "hs_median_usd": 13614,
+      "hs_coverage_pct": 51.4,
+      "hs_pct_full": 16.7,
+      "k12_n": 69,
+      "k12_median_usd": 8244,
+      "k12_coverage_pct": 84.9
+    },
+    {
+      "state_code": "UT",
+      "state_name": "Utah",
+      "program_name": "Utah Fits All Scholarship",
+      "max_award_usd": 8000,
+      "disability_award_usd": null,
+      "n_schools": 25,
+      "school_median_usd": 9500,
+      "school_median_ci95": [
+        8975,
+        13960
+      ],
+      "enr_weighted_median_usd": 13509,
+      "award_pct_school_median": 84.2,
+      "award_pct_enr_median": 59.2,
+      "pct_fully_covered": 28.0,
+      "pct_fully_covered_ci95": [
+        14.28,
+        47.58
+      ],
+      "k8_n": 16,
+      "k8_median_usd": 9500,
+      "k8_coverage_pct": 84.2,
+      "k8_pct_full": 31.2,
+      "hs_n": 2,
+      "hs_median_usd": null,
+      "hs_coverage_pct": null,
+      "hs_pct_full": null,
+      "k12_n": 6,
+      "k12_median_usd": 11262,
+      "k12_coverage_pct": 71.0
+    },
+    {
+      "state_code": "WV",
+      "state_name": "West Virginia",
+      "program_name": "West Virginia Hope Scholarship",
+      "max_award_usd": 5435,
+      "disability_award_usd": null,
+      "n_schools": 27,
+      "school_median_usd": 6600,
+      "school_median_ci95": [
+        6100,
+        8370
+      ],
+      "enr_weighted_median_usd": 8070,
+      "award_pct_school_median": 82.3,
+      "award_pct_enr_median": 67.4,
+      "pct_fully_covered": 7.41,
+      "pct_fully_covered_ci95": [
+        2.06,
+        23.37
+      ],
+      "k8_n": 13,
+      "k8_median_usd": 6150,
+      "k8_coverage_pct": 88.4,
+      "k8_pct_full": 7.7,
+      "hs_n": 3,
+      "hs_median_usd": null,
+      "hs_coverage_pct": null,
+      "hs_pct_full": null,
+      "k12_n": 11,
+      "k12_median_usd": 7960,
+      "k12_coverage_pct": 68.3
+    },
+    {
+      "state_code": "IA",
+      "state_name": "Iowa",
+      "program_name": "Iowa Students First Education Savings Account",
+      "max_award_usd": 8148,
+      "disability_award_usd": null,
+      "n_schools": 36,
+      "school_median_usd": 10114,
+      "school_median_ci95": [
+        9153,
+        10627
+      ],
+      "enr_weighted_median_usd": 10604,
+      "award_pct_school_median": 80.6,
+      "award_pct_enr_median": 76.8,
+      "pct_fully_covered": 2.78,
+      "pct_fully_covered_ci95": [
+        0.49,
+        14.17
+      ],
+      "k8_n": 20,
+      "k8_median_usd": 9392,
+      "k8_coverage_pct": 86.8,
+      "k8_pct_full": 0.0,
+      "hs_n": 8,
+      "hs_median_usd": 11420,
+      "hs_coverage_pct": 71.3,
+      "hs_pct_full": 0.0,
+      "k12_n": 8,
+      "k12_median_usd": 10525,
+      "k12_coverage_pct": 77.4
+    },
+    {
+      "state_code": "TX",
+      "state_name": "Texas",
+      "program_name": "Texas Education Freedom Accounts (TEFA)",
+      "max_award_usd": 10673,
+      "disability_award_usd": 30000,
+      "n_schools": 397,
+      "school_median_usd": 13320,
+      "school_median_ci95": [
+        12300,
+        14560
+      ],
+      "enr_weighted_median_usd": 18911,
+      "award_pct_school_median": 80.1,
+      "award_pct_enr_median": 56.4,
+      "pct_fully_covered": 36.27,
+      "pct_fully_covered_ci95": [
+        31.7,
+        41.11
+      ],
+      "k8_n": 160,
+      "k8_median_usd": 10950,
+      "k8_coverage_pct": 97.5,
+      "k8_pct_full": 46.9,
+      "hs_n": 39,
+      "hs_median_usd": 19120,
+      "hs_coverage_pct": 55.8,
+      "hs_pct_full": 10.3,
+      "k12_n": 195,
+      "k12_median_usd": 14750,
+      "k12_coverage_pct": 72.4
+    },
+    {
+      "state_code": "OK",
+      "state_name": "Oklahoma",
+      "program_name": "Oklahoma Parental Choice Tax Credit",
+      "max_award_usd": 7500,
+      "disability_award_usd": null,
+      "n_schools": 45,
+      "school_median_usd": 9860,
+      "school_median_ci95": [
+        8965,
+        12075
+      ],
+      "enr_weighted_median_usd": 12877,
+      "award_pct_school_median": 76.1,
+      "award_pct_enr_median": 58.2,
+      "pct_fully_covered": 15.56,
+      "pct_fully_covered_ci95": [
+        7.75,
+        28.78
+      ],
+      "k8_n": 18,
+      "k8_median_usd": 9172,
+      "k8_coverage_pct": 81.8,
+      "k8_pct_full": 5.6,
+      "hs_n": 4,
+      "hs_median_usd": null,
+      "hs_coverage_pct": null,
+      "hs_pct_full": null,
+      "k12_n": 23,
+      "k12_median_usd": 10540,
+      "k12_coverage_pct": 71.2
+    },
+    {
+      "state_code": "AR",
+      "state_name": "Arkansas",
+      "program_name": "Arkansas Education Freedom Account (EFA)",
+      "max_award_usd": 7208,
+      "disability_award_usd": 7208,
+      "n_schools": 35,
+      "school_median_usd": 9994,
+      "school_median_ci95": [
+        8460,
+        11190
+      ],
+      "enr_weighted_median_usd": 11282,
+      "award_pct_school_median": 72.1,
+      "award_pct_enr_median": 63.9,
+      "pct_fully_covered": 11.43,
+      "pct_fully_covered_ci95": [
+        4.54,
+        25.95
+      ],
+      "k8_n": 11,
+      "k8_median_usd": 9608,
+      "k8_coverage_pct": 75.0,
+      "k8_pct_full": 9.1,
+      "hs_n": 4,
+      "hs_median_usd": null,
+      "hs_coverage_pct": null,
+      "hs_pct_full": null,
+      "k12_n": 20,
+      "k12_median_usd": 9847,
+      "k12_coverage_pct": 73.2
+    },
+    {
+      "state_code": "NC",
+      "state_name": "North Carolina",
+      "program_name": "North Carolina Opportunity Scholarship",
+      "max_award_usd": 7942,
+      "disability_award_usd": 17000,
+      "n_schools": 238,
+      "school_median_usd": 11072,
+      "school_median_ci95": [
+        9950,
+        12575
+      ],
+      "enr_weighted_median_usd": 14756,
+      "award_pct_school_median": 71.7,
+      "award_pct_enr_median": 53.8,
+      "pct_fully_covered": 25.21,
+      "pct_fully_covered_ci95": [
+        20.12,
+        31.09
+      ],
+      "k8_n": 85,
+      "k8_median_usd": 12650,
+      "k8_coverage_pct": 62.8,
+      "k8_pct_full": 14.1,
+      "hs_n": 15,
+      "hs_median_usd": 17814,
+      "hs_coverage_pct": 44.6,
+      "hs_pct_full": 0.0,
+      "k12_n": 137,
+      "k12_median_usd": 9200,
+      "k12_coverage_pct": 86.3
+    },
+    {
+      "state_code": "ID",
+      "state_name": "Idaho",
+      "program_name": "Idaho Parental Choice Tax Credit",
+      "max_award_usd": 5000,
+      "disability_award_usd": 7500,
+      "n_schools": 41,
+      "school_median_usd": 7425,
+      "school_median_ci95": [
+        6000,
+        8250
+      ],
+      "enr_weighted_median_usd": 8500,
+      "award_pct_school_median": 67.3,
+      "award_pct_enr_median": 58.8,
+      "pct_fully_covered": 14.63,
+      "pct_fully_covered_ci95": [
+        6.88,
+        28.44
+      ],
+      "k8_n": 23,
+      "k8_median_usd": 6200,
+      "k8_coverage_pct": 80.6,
+      "k8_pct_full": 17.4,
+      "hs_n": 1,
+      "hs_median_usd": null,
+      "hs_coverage_pct": null,
+      "hs_pct_full": null,
+      "k12_n": 17,
+      "k12_median_usd": 7800,
+      "k12_coverage_pct": 64.1
+    },
+    {
+      "state_code": "TN",
+      "state_name": "Tennessee",
+      "program_name": "Tennessee Education Freedom Scholarship (EFS)",
+      "max_award_usd": 7530,
+      "disability_award_usd": null,
+      "n_schools": 115,
+      "school_median_usd": 13625,
+      "school_median_ci95": [
+        12300,
+        16201
+      ],
+      "enr_weighted_median_usd": 19253,
+      "award_pct_school_median": 55.3,
+      "award_pct_enr_median": 39.1,
+      "pct_fully_covered": 18.26,
+      "pct_fully_covered_ci95": [
+        12.27,
+        26.31
+      ],
+      "k8_n": 40,
+      "k8_median_usd": 12590,
+      "k8_coverage_pct": 59.8,
+      "k8_pct_full": 15.0,
+      "hs_n": 18,
+      "hs_median_usd": 27000,
+      "hs_coverage_pct": 27.9,
+      "hs_pct_full": 0.0,
+      "k12_n": 56,
+      "k12_median_usd": 12500,
+      "k12_coverage_pct": 60.2
+    },
+    {
+      "state_code": "AZ",
+      "state_name": "Arizona",
+      "program_name": "Arizona Empowerment Scholarship Account (ESA)",
+      "max_award_usd": 7500,
+      "disability_award_usd": 30000,
+      "n_schools": 87,
+      "school_median_usd": 13728,
+      "school_median_ci95": [
+        10940,
+        15451
+      ],
+      "enr_weighted_median_usd": 15409,
+      "award_pct_school_median": 54.6,
+      "award_pct_enr_median": 48.7,
+      "pct_fully_covered": 13.79,
+      "pct_fully_covered_ci95": [
+        8.07,
+        22.58
+      ],
+      "k8_n": 43,
+      "k8_median_usd": 9500,
+      "k8_coverage_pct": 78.9,
+      "k8_pct_full": 27.9,
+      "hs_n": 17,
+      "hs_median_usd": 18650,
+      "hs_coverage_pct": 40.2,
+      "hs_pct_full": 0.0,
+      "k12_n": 25,
+      "k12_median_usd": 20000,
+      "k12_coverage_pct": 37.5
+    },
+    {
+      "state_code": "NH",
+      "state_name": "New Hampshire",
+      "program_name": "New Hampshire Education Freedom Account (EFA)",
+      "max_award_usd": 3900,
+      "disability_award_usd": 5900,
+      "n_schools": 47,
+      "school_median_usd": 14250,
+      "school_median_ci95": [
+        9120,
+        19793
+      ],
+      "enr_weighted_median_usd": 18146,
+      "award_pct_school_median": 27.4,
+      "award_pct_enr_median": 21.5,
+      "pct_fully_covered": 2.13,
+      "pct_fully_covered_ci95": [
+        0.38,
+        11.11
+      ],
+      "k8_n": 21,
+      "k8_median_usd": 8500,
+      "k8_coverage_pct": 45.9,
+      "k8_pct_full": 0.0,
+      "hs_n": 17,
+      "hs_median_usd": 46350,
+      "hs_coverage_pct": 8.4,
+      "hs_pct_full": 0.0,
+      "k12_n": 9,
+      "k12_median_usd": 9120,
+      "k12_coverage_pct": 42.8
+    }
+  ],
+  "pooled_grade_band_coverage": [
+    {
+      "grade_band": "K-8",
+      "n": 1037,
+      "median_tuition_usd": 9350,
+      "median_award_usd": 8408,
+      "median_coverage_ratio_pct": 96.9,
+      "pct_fully_covered": 46.77,
+      "pct_fully_covered_ci95": [
+        43.75,
+        49.81
+      ]
+    },
+    {
+      "grade_band": "K-12",
+      "n": 979,
+      "median_tuition_usd": 10590,
+      "median_award_usd": 8408,
+      "median_coverage_ratio_pct": 84.3,
+      "pct_fully_covered": 37.28,
+      "pct_fully_covered_ci95": [
+        34.31,
+        40.36
+      ]
+    },
+    {
+      "grade_band": "HS",
+      "n": 286,
+      "median_tuition_usd": 15425,
+      "median_award_usd": 8408,
+      "median_coverage_ratio_pct": 56.1,
+      "pct_fully_covered": 5.94,
+      "pct_fully_covered_ci95": [
+        3.74,
+        9.31
+      ]
+    }
+  ],
+  "metro_disparities": [
+    {
+      "state_code": "AZ",
+      "metro_name": "Phoenix, AZ",
+      "n_schools": 51,
+      "max_award_usd": 7500,
+      "metro_median_usd": 18650,
+      "award_pct_of_metro_median": 40.2,
+      "pct_fully_covered": 11.76,
+      "pct_fully_covered_ci95": [
+        5.51,
+        23.38
+      ]
+    },
+    {
+      "state_code": "AZ",
+      "metro_name": "Tucson, AZ",
+      "n_schools": 20,
+      "max_award_usd": 7500,
+      "metro_median_usd": 10875,
+      "award_pct_of_metro_median": 69.0,
+      "pct_fully_covered": 10.0,
+      "pct_fully_covered_ci95": [
+        2.79,
+        30.1
+      ]
+    },
+    {
+      "state_code": "AZ",
+      "metro_name": "Non-Metro / Small Market",
+      "n_schools": 16,
+      "max_award_usd": 7500,
+      "metro_median_usd": 8125,
+      "award_pct_of_metro_median": 92.3,
+      "pct_fully_covered": 25.0,
+      "pct_fully_covered_ci95": [
+        10.18,
+        49.5
+      ]
+    },
+    {
+      "state_code": "FL",
+      "metro_name": "Non-Metro / Small Market",
+      "n_schools": 135,
+      "max_award_usd": 12217,
+      "metro_median_usd": 10000,
+      "award_pct_of_metro_median": 122.2,
+      "pct_fully_covered": 71.85,
+      "pct_fully_covered_ci95": [
+        63.74,
+        78.75
+      ]
+    },
+    {
+      "state_code": "FL",
+      "metro_name": "Tampa, FL",
+      "n_schools": 66,
+      "max_award_usd": 12217,
+      "metro_median_usd": 14595,
+      "award_pct_of_metro_median": 83.7,
+      "pct_fully_covered": 36.36,
+      "pct_fully_covered_ci95": [
+        25.81,
+        48.42
+      ]
+    },
+    {
+      "state_code": "FL",
+      "metro_name": "Orlando, FL",
+      "n_schools": 60,
+      "max_award_usd": 12217,
+      "metro_median_usd": 11934,
+      "award_pct_of_metro_median": 102.4,
+      "pct_fully_covered": 53.33,
+      "pct_fully_covered_ci95": [
+        40.89,
+        65.37
+      ]
+    },
+    {
+      "state_code": "FL",
+      "metro_name": "Miami, FL",
+      "n_schools": 55,
+      "max_award_usd": 12217,
+      "metro_median_usd": 17250,
+      "award_pct_of_metro_median": 70.8,
+      "pct_fully_covered": 30.91,
+      "pct_fully_covered_ci95": [
+        20.28,
+        44.03
+      ]
+    },
+    {
+      "state_code": "FL",
+      "metro_name": "Fort Lauderdale, FL",
+      "n_schools": 45,
+      "max_award_usd": 12217,
+      "metro_median_usd": 12320,
+      "award_pct_of_metro_median": 99.2,
+      "pct_fully_covered": 48.89,
+      "pct_fully_covered_ci95": [
+        34.96,
+        63.0
+      ]
+    },
+    {
+      "state_code": "FL",
+      "metro_name": "Jacksonville, FL",
+      "n_schools": 37,
+      "max_award_usd": 12217,
+      "metro_median_usd": 11500,
+      "award_pct_of_metro_median": 106.2,
+      "pct_fully_covered": 56.76,
+      "pct_fully_covered_ci95": [
+        40.91,
+        71.33
+      ]
+    },
+    {
+      "state_code": "FL",
+      "metro_name": "Sarasota, FL",
+      "n_schools": 21,
+      "max_award_usd": 12217,
+      "metro_median_usd": 11900,
+      "award_pct_of_metro_median": 102.7,
+      "pct_fully_covered": 57.14,
+      "pct_fully_covered_ci95": [
+        36.55,
+        75.53
+      ]
+    },
+    {
+      "state_code": "FL",
+      "metro_name": "Pensacola, FL",
+      "n_schools": 16,
+      "max_award_usd": 12217,
+      "metro_median_usd": 9700,
+      "award_pct_of_metro_median": 125.9,
+      "pct_fully_covered": 68.75,
+      "pct_fully_covered_ci95": [
+        44.4,
+        85.84
+      ]
+    },
+    {
+      "state_code": "FL",
+      "metro_name": "West Palm Beach, FL",
+      "n_schools": 16,
+      "max_award_usd": 12217,
+      "metro_median_usd": 23582,
+      "award_pct_of_metro_median": 51.8,
+      "pct_fully_covered": 6.25,
+      "pct_fully_covered_ci95": [
+        1.11,
+        28.33
+      ]
+    },
+    {
+      "state_code": "FL",
+      "metro_name": "Lakeland, FL",
+      "n_schools": 15,
+      "max_award_usd": 12217,
+      "metro_median_usd": 10045,
+      "award_pct_of_metro_median": 121.6,
+      "pct_fully_covered": 73.33,
+      "pct_fully_covered_ci95": [
+        48.05,
+        89.1
+      ]
+    },
+    {
+      "state_code": "FL",
+      "metro_name": "Fort Myers, FL",
+      "n_schools": 14,
+      "max_award_usd": 12217,
+      "metro_median_usd": 11925,
+      "award_pct_of_metro_median": 102.4,
+      "pct_fully_covered": 64.29,
+      "pct_fully_covered_ci95": [
+        38.76,
+        83.66
+      ]
+    },
+    {
+      "state_code": "FL",
+      "metro_name": "Daytona Beach, FL",
+      "n_schools": 12,
+      "max_award_usd": 12217,
+      "metro_median_usd": 9420,
+      "award_pct_of_metro_median": 129.7,
+      "pct_fully_covered": 91.67,
+      "pct_fully_covered_ci95": [
+        64.61,
+        98.51
+      ]
+    },
+    {
+      "state_code": "FL",
+      "metro_name": "Tallahassee, FL",
+      "n_schools": 12,
+      "max_award_usd": 12217,
+      "metro_median_usd": 12711,
+      "award_pct_of_metro_median": 96.1,
+      "pct_fully_covered": 41.67,
+      "pct_fully_covered_ci95": [
+        19.33,
+        68.05
+      ]
+    },
+    {
+      "state_code": "IN",
+      "metro_name": "Non-Metro / Small Market",
+      "n_schools": 54,
+      "max_award_usd": 8329,
+      "metro_median_usd": 8392,
+      "award_pct_of_metro_median": 99.2,
+      "pct_fully_covered": 48.15,
+      "pct_fully_covered_ci95": [
+        35.39,
+        61.15
+      ]
+    },
+    {
+      "state_code": "IN",
+      "metro_name": "Indianapolis, IN",
+      "n_schools": 49,
+      "max_award_usd": 8329,
+      "metro_median_usd": 10600,
+      "award_pct_of_metro_median": 78.6,
+      "pct_fully_covered": 20.41,
+      "pct_fully_covered_ci95": [
+        11.48,
+        33.64
+      ]
+    },
+    {
+      "state_code": "IN",
+      "metro_name": "South Bend, IN",
+      "n_schools": 18,
+      "max_award_usd": 8329,
+      "metro_median_usd": 9790,
+      "award_pct_of_metro_median": 85.1,
+      "pct_fully_covered": 38.89,
+      "pct_fully_covered_ci95": [
+        20.31,
+        61.38
+      ]
+    },
+    {
+      "state_code": "IN",
+      "metro_name": "Fort Wayne, IN",
+      "n_schools": 12,
+      "max_award_usd": 8329,
+      "metro_median_usd": 8778,
+      "award_pct_of_metro_median": 94.9,
+      "pct_fully_covered": 41.67,
+      "pct_fully_covered_ci95": [
+        19.33,
+        68.05
+      ]
+    },
+    {
+      "state_code": "LA",
+      "metro_name": "Non-Metro / Small Market",
+      "n_schools": 50,
+      "max_award_usd": 7626,
+      "metro_median_usd": 6692,
+      "award_pct_of_metro_median": 114.0,
+      "pct_fully_covered": 64.0,
+      "pct_fully_covered_ci95": [
+        50.14,
+        75.86
+      ]
+    },
+    {
+      "state_code": "LA",
+      "metro_name": "New Orleans, LA",
+      "n_schools": 41,
+      "max_award_usd": 7626,
+      "metro_median_usd": 11950,
+      "award_pct_of_metro_median": 63.8,
+      "pct_fully_covered": 26.83,
+      "pct_fully_covered_ci95": [
+        15.69,
+        41.93
+      ]
+    },
+    {
+      "state_code": "LA",
+      "metro_name": "Baton Rouge, LA",
+      "n_schools": 18,
+      "max_award_usd": 7626,
+      "metro_median_usd": 8270,
+      "award_pct_of_metro_median": 92.2,
+      "pct_fully_covered": 22.22,
+      "pct_fully_covered_ci95": [
+        9.0,
+        45.21
+      ]
+    },
+    {
+      "state_code": "NC",
+      "metro_name": "Non-Metro / Small Market",
+      "n_schools": 119,
+      "max_award_usd": 7942,
+      "metro_median_usd": 8250,
+      "award_pct_of_metro_median": 96.3,
+      "pct_fully_covered": 41.18,
+      "pct_fully_covered_ci95": [
+        32.74,
+        50.16
+      ]
+    },
+    {
+      "state_code": "NC",
+      "metro_name": "Charlotte, NC",
+      "n_schools": 40,
+      "max_award_usd": 7942,
+      "metro_median_usd": 18092,
+      "award_pct_of_metro_median": 43.9,
+      "pct_fully_covered": 5.0,
+      "pct_fully_covered_ci95": [
+        1.38,
+        16.5
+      ]
+    },
+    {
+      "state_code": "NC",
+      "metro_name": "Raleigh, NC",
+      "n_schools": 21,
+      "max_award_usd": 7942,
+      "metro_median_usd": 13225,
+      "award_pct_of_metro_median": 60.1,
+      "pct_fully_covered": 0.0,
+      "pct_fully_covered_ci95": [
+        0.0,
+        15.46
+      ]
+    },
+    {
+      "state_code": "NC",
+      "metro_name": "Greensboro, NC",
+      "n_schools": 20,
+      "max_award_usd": 7942,
+      "metro_median_usd": 15225,
+      "award_pct_of_metro_median": 52.2,
+      "pct_fully_covered": 10.0,
+      "pct_fully_covered_ci95": [
+        2.79,
+        30.1
+      ]
+    },
+    {
+      "state_code": "NC",
+      "metro_name": "Fayetteville, NC",
+      "n_schools": 14,
+      "max_award_usd": 7942,
+      "metro_median_usd": 8425,
+      "award_pct_of_metro_median": 94.3,
+      "pct_fully_covered": 35.71,
+      "pct_fully_covered_ci95": [
+        16.34,
+        61.24
+      ]
+    },
+    {
+      "state_code": "NC",
+      "metro_name": "Asheville, NC",
+      "n_schools": 12,
+      "max_award_usd": 7942,
+      "metro_median_usd": 13720,
+      "award_pct_of_metro_median": 57.9,
+      "pct_fully_covered": 8.33,
+      "pct_fully_covered_ci95": [
+        1.49,
+        35.39
+      ]
+    },
+    {
+      "state_code": "NC",
+      "metro_name": "Wilmington, NC",
+      "n_schools": 12,
+      "max_award_usd": 7942,
+      "metro_median_usd": 11502,
+      "award_pct_of_metro_median": 69.0,
+      "pct_fully_covered": 8.33,
+      "pct_fully_covered_ci95": [
+        1.49,
+        35.39
+      ]
+    },
+    {
+      "state_code": "OH",
+      "metro_name": "Non-Metro / Small Market",
+      "n_schools": 96,
+      "max_award_usd": 8408,
+      "metro_median_usd": 8408,
+      "award_pct_of_metro_median": 100.0,
+      "pct_fully_covered": 53.12,
+      "pct_fully_covered_ci95": [
+        43.22,
+        62.79
+      ]
+    },
+    {
+      "state_code": "OH",
+      "metro_name": "Cleveland, OH",
+      "n_schools": 54,
+      "max_award_usd": 8408,
+      "metro_median_usd": 8938,
+      "award_pct_of_metro_median": 94.1,
+      "pct_fully_covered": 50.0,
+      "pct_fully_covered_ci95": [
+        37.11,
+        62.89
+      ]
+    },
+    {
+      "state_code": "OH",
+      "metro_name": "Cincinnati, OH",
+      "n_schools": 48,
+      "max_award_usd": 8408,
+      "metro_median_usd": 7800,
+      "award_pct_of_metro_median": 107.8,
+      "pct_fully_covered": 56.25,
+      "pct_fully_covered_ci95": [
+        42.28,
+        69.3
+      ]
+    },
+    {
+      "state_code": "OH",
+      "metro_name": "Columbus, OH",
+      "n_schools": 37,
+      "max_award_usd": 8408,
+      "metro_median_usd": 9750,
+      "award_pct_of_metro_median": 86.2,
+      "pct_fully_covered": 32.43,
+      "pct_fully_covered_ci95": [
+        19.63,
+        48.54
+      ]
+    },
+    {
+      "state_code": "OH",
+      "metro_name": "Akron, OH",
+      "n_schools": 26,
+      "max_award_usd": 8408,
+      "metro_median_usd": 7920,
+      "award_pct_of_metro_median": 106.2,
+      "pct_fully_covered": 57.69,
+      "pct_fully_covered_ci95": [
+        38.95,
+        74.46
+      ]
+    },
+    {
+      "state_code": "OH",
+      "metro_name": "Dayton, OH",
+      "n_schools": 18,
+      "max_award_usd": 8408,
+      "metro_median_usd": 8458,
+      "award_pct_of_metro_median": 99.4,
+      "pct_fully_covered": 50.0,
+      "pct_fully_covered_ci95": [
+        29.03,
+        70.97
+      ]
+    },
+    {
+      "state_code": "OH",
+      "metro_name": "Toledo, OH",
+      "n_schools": 12,
+      "max_award_usd": 8408,
+      "metro_median_usd": 10150,
+      "award_pct_of_metro_median": 82.8,
+      "pct_fully_covered": 41.67,
+      "pct_fully_covered_ci95": [
+        19.33,
+        68.05
+      ]
+    },
+    {
+      "state_code": "TN",
+      "metro_name": "Nashville, TN",
+      "n_schools": 40,
+      "max_award_usd": 7530,
+      "metro_median_usd": 18957,
+      "award_pct_of_metro_median": 39.7,
+      "pct_fully_covered": 2.5,
+      "pct_fully_covered_ci95": [
+        0.44,
+        12.88
+      ]
+    },
+    {
+      "state_code": "TN",
+      "metro_name": "Non-Metro / Small Market",
+      "n_schools": 38,
+      "max_award_usd": 7530,
+      "metro_median_usd": 8933,
+      "award_pct_of_metro_median": 84.3,
+      "pct_fully_covered": 42.11,
+      "pct_fully_covered_ci95": [
+        27.85,
+        57.81
+      ]
+    },
+    {
+      "state_code": "TN",
+      "metro_name": "Memphis, TN",
+      "n_schools": 15,
+      "max_award_usd": 7530,
+      "metro_median_usd": 18900,
+      "award_pct_of_metro_median": 39.8,
+      "pct_fully_covered": 13.33,
+      "pct_fully_covered_ci95": [
+        3.74,
+        37.88
+      ]
+    },
+    {
+      "state_code": "TN",
+      "metro_name": "Chattanooga, TN",
+      "n_schools": 13,
+      "max_award_usd": 7530,
+      "metro_median_usd": 16990,
+      "award_pct_of_metro_median": 44.3,
+      "pct_fully_covered": 0.0,
+      "pct_fully_covered_ci95": [
+        0.0,
+        22.81
+      ]
+    },
+    {
+      "state_code": "TX",
+      "metro_name": "Non-Metro / Small Market",
+      "n_schools": 129,
+      "max_award_usd": 10673,
+      "metro_median_usd": 9980,
+      "award_pct_of_metro_median": 106.9,
+      "pct_fully_covered": 57.36,
+      "pct_fully_covered_ci95": [
+        48.74,
+        65.56
+      ]
+    },
+    {
+      "state_code": "TX",
+      "metro_name": "Houston, TX",
+      "n_schools": 76,
+      "max_award_usd": 10673,
+      "metro_median_usd": 20976,
+      "award_pct_of_metro_median": 50.9,
+      "pct_fully_covered": 22.37,
+      "pct_fully_covered_ci95": [
+        14.46,
+        32.93
+      ]
+    },
+    {
+      "state_code": "TX",
+      "metro_name": "Dallas, TX",
+      "n_schools": 64,
+      "max_award_usd": 10673,
+      "metro_median_usd": 20092,
+      "award_pct_of_metro_median": 53.1,
+      "pct_fully_covered": 23.44,
+      "pct_fully_covered_ci95": [
+        14.75,
+        35.13
+      ]
+    },
+    {
+      "state_code": "TX",
+      "metro_name": "Austin, TX",
+      "n_schools": 37,
+      "max_award_usd": 10673,
+      "metro_median_usd": 17375,
+      "award_pct_of_metro_median": 61.4,
+      "pct_fully_covered": 10.81,
+      "pct_fully_covered_ci95": [
+        4.29,
+        24.71
+      ]
+    },
+    {
+      "state_code": "TX",
+      "metro_name": "Fort Worth, TX",
+      "n_schools": 30,
+      "max_award_usd": 10673,
+      "metro_median_usd": 15508,
+      "award_pct_of_metro_median": 68.8,
+      "pct_fully_covered": 20.0,
+      "pct_fully_covered_ci95": [
+        9.51,
+        37.31
+      ]
+    },
+    {
+      "state_code": "TX",
+      "metro_name": "San Antonio, TX",
+      "n_schools": 30,
+      "max_award_usd": 10673,
+      "metro_median_usd": 12625,
+      "award_pct_of_metro_median": 84.5,
+      "pct_fully_covered": 36.67,
+      "pct_fully_covered_ci95": [
+        21.87,
+        54.49
+      ]
+    }
+  ],
+  "disability_tier_vs_ld_tuition": {
+    "national_ld_median_usd": 31400,
+    "national_ld_iqr_usd": [
+      20240,
+      42945
+    ],
+    "programs": [
+      {
+        "state_code": "FL",
+        "state_name": "Florida",
+        "program_name": "Florida Family Empowerment Scholarship (FES-EO & FES-UA)",
+        "general_award_usd": 12217,
+        "disability_award_usd": 39091,
+        "in_state_ld_n": 48,
+        "in_state_ld_median_usd": 16335,
+        "pct_of_in_state_ld_median": 239.3,
+        "pct_of_national_ld_median": 124.5
+      },
+      {
+        "state_code": "OH",
+        "state_name": "Ohio",
+        "program_name": "Ohio EdChoice Expansion Scholarship",
+        "general_award_usd": 8408,
+        "disability_award_usd": 34000,
+        "in_state_ld_n": 6,
+        "in_state_ld_median_usd": 37910,
+        "pct_of_in_state_ld_median": 89.7,
+        "pct_of_national_ld_median": 108.3
+      },
+      {
+        "state_code": "AZ",
+        "state_name": "Arizona",
+        "program_name": "Arizona Empowerment Scholarship Account (ESA)",
+        "general_award_usd": 7500,
+        "disability_award_usd": 30000,
+        "in_state_ld_n": 8,
+        "in_state_ld_median_usd": 33500,
+        "pct_of_in_state_ld_median": 89.6,
+        "pct_of_national_ld_median": 95.5
+      },
+      {
+        "state_code": "TX",
+        "state_name": "Texas",
+        "program_name": "Texas Education Freedom Accounts (TEFA)",
+        "general_award_usd": 10673,
+        "disability_award_usd": 30000,
+        "in_state_ld_n": 23,
+        "in_state_ld_median_usd": 28700,
+        "pct_of_in_state_ld_median": 104.5,
+        "pct_of_national_ld_median": 95.5
+      },
+      {
+        "state_code": "NC",
+        "state_name": "North Carolina",
+        "program_name": "North Carolina Opportunity Scholarship",
+        "general_award_usd": 7942,
+        "disability_award_usd": 17000,
+        "in_state_ld_n": 9,
+        "in_state_ld_median_usd": 27000,
+        "pct_of_in_state_ld_median": 63.0,
+        "pct_of_national_ld_median": 54.1
+      },
+      {
+        "state_code": "LA",
+        "state_name": "Louisiana",
+        "program_name": "LA GATOR Scholarship Program",
+        "general_award_usd": 7626,
+        "disability_award_usd": 15253,
+        "in_state_ld_n": 2,
+        "in_state_ld_median_usd": null,
+        "pct_of_in_state_ld_median": null,
+        "pct_of_national_ld_median": 48.6
+      },
+      {
+        "state_code": "ID",
+        "state_name": "Idaho",
+        "program_name": "Idaho Parental Choice Tax Credit",
+        "general_award_usd": 5000,
+        "disability_award_usd": 7500,
+        "in_state_ld_n": 1,
+        "in_state_ld_median_usd": null,
+        "pct_of_in_state_ld_median": null,
+        "pct_of_national_ld_median": 23.9
+      },
+      {
+        "state_code": "AR",
+        "state_name": "Arkansas",
+        "program_name": "Arkansas Education Freedom Account (EFA)",
+        "general_award_usd": 7208,
+        "disability_award_usd": 7208,
+        "in_state_ld_n": 2,
+        "in_state_ld_median_usd": null,
+        "pct_of_in_state_ld_median": null,
+        "pct_of_national_ld_median": 23.0
+      },
+      {
+        "state_code": "AL",
+        "state_name": "Alabama",
+        "program_name": "CHOOSE Act Education Savings Account",
+        "general_award_usd": 7000,
+        "disability_award_usd": 7000,
+        "in_state_ld_n": 1,
+        "in_state_ld_median_usd": null,
+        "pct_of_in_state_ld_median": null,
+        "pct_of_national_ld_median": 22.3
+      },
+      {
+        "state_code": "NH",
+        "state_name": "New Hampshire",
+        "program_name": "New Hampshire Education Freedom Account (EFA)",
+        "general_award_usd": 3900,
+        "disability_award_usd": 5900,
+        "in_state_ld_n": 0,
+        "in_state_ld_median_usd": null,
+        "pct_of_in_state_ld_median": null,
+        "pct_of_national_ld_median": 18.8
+      }
+    ]
+  },
+  "participating_selection_econometrics": {
+    "states_included": [
+      "AZ",
+      "FL",
+      "GA",
+      "IN",
+      "LA",
+      "MD",
+      "NC",
+      "OH",
+      "PA",
+      "SC",
+      "TN",
+      "TX",
+      "WI"
+    ],
+    "n_schools": 2818,
+    "m1_state_fe_raw": {
+      "n": 2818,
+      "r2": 0.1736,
+      "is_any_part": {
+        "beta": -0.1664,
+        "se_cr1": 0.0527,
+        "se_hc3": 0.0246,
+        "t_cr1": -3.16,
+        "p_cr1": 0.00826,
+        "stars": "**",
+        "ci95_beta": [
+          -0.2812,
+          -0.0516
+        ],
+        "pct_effect": -15.4,
+        "pct_ci95": [
+          -24.5,
+          -5.0
+        ]
+      }
+    },
+    "m2_metro_fe_raw": {
+      "n": 2818,
+      "r2": 0.339,
+      "is_any_part": {
+        "beta": -0.1434,
+        "se_cr1": 0.059,
+        "se_hc3": 0.0229,
+        "t_cr1": -2.43,
+        "p_cr1": 0.031704,
+        "stars": "*",
+        "ci95_beta": [
+          -0.2719,
+          -0.0148
+        ],
+        "pct_effect": -13.5,
+        "pct_ci95": [
+          -23.8,
+          -1.5
+        ]
+      }
+    },
+    "m3_metro_fe_full_controls": {
+      "n": 2818,
+      "r2": 0.7134,
+      "is_any_part": {
+        "beta": -0.0401,
+        "se_cr1": 0.0322,
+        "se_hc3": 0.0152,
+        "t_cr1": -1.25,
+        "p_cr1": 0.236437,
+        "stars": "",
+        "ci95_beta": [
+          -0.1103,
+          0.03
+        ],
+        "pct_effect": -4.0,
+        "pct_ci95": [
+          -10.4,
+          3.0
+        ]
+      }
+    },
+    "by_state_mann_whitney": [
+      {
+        "state_code": "FL",
+        "state_name": "Florida",
+        "n_participating": 349,
+        "n_non_participating": 194,
+        "med_participating_usd": 11650,
+        "med_non_participating_usd": 11700,
+        "diff_usd": -50,
+        "diff_pct": -0.4,
+        "mann_whitney_p": 0.1456
+      },
+      {
+        "state_code": "TX",
+        "state_name": "Texas",
+        "n_participating": 170,
+        "n_non_participating": 227,
+        "med_participating_usd": 13039,
+        "med_non_participating_usd": 13500,
+        "diff_usd": -461,
+        "diff_pct": -3.4,
+        "mann_whitney_p": 0.89662
+      },
+      {
+        "state_code": "PA",
+        "state_name": "Pennsylvania",
+        "n_participating": 229,
+        "n_non_participating": 91,
+        "med_participating_usd": 9740,
+        "med_non_participating_usd": 9950,
+        "diff_usd": -210,
+        "diff_pct": -2.1,
+        "mann_whitney_p": 0.45848
+      },
+      {
+        "state_code": "OH",
+        "state_name": "Ohio",
+        "n_participating": 216,
+        "n_non_participating": 75,
+        "med_participating_usd": 8404,
+        "med_non_participating_usd": 9975,
+        "diff_usd": -1572,
+        "diff_pct": -15.8,
+        "mann_whitney_p": 0.06963
+      },
+      {
+        "state_code": "NC",
+        "state_name": "North Carolina",
+        "n_participating": 162,
+        "n_non_participating": 76,
+        "med_participating_usd": 9908,
+        "med_non_participating_usd": 13782,
+        "diff_usd": -3874,
+        "diff_pct": -28.1,
+        "mann_whitney_p": 0.00026
+      },
+      {
+        "state_code": "MD",
+        "state_name": "Maryland",
+        "n_participating": 83,
+        "n_non_participating": 128,
+        "med_participating_usd": 11200,
+        "med_non_participating_usd": 24665,
+        "diff_usd": -13465,
+        "diff_pct": -54.6,
+        "mann_whitney_p": 0.0
+      },
+      {
+        "state_code": "GA",
+        "state_name": "Georgia",
+        "n_participating": 113,
+        "n_non_participating": 87,
+        "med_participating_usd": 13164,
+        "med_non_participating_usd": 16990,
+        "diff_usd": -3826,
+        "diff_pct": -22.5,
+        "mann_whitney_p": 0.00022
+      },
+      {
+        "state_code": "WI",
+        "state_name": "Wisconsin",
+        "n_participating": 145,
+        "n_non_participating": 55,
+        "med_participating_usd": 6100,
+        "med_non_participating_usd": 6200,
+        "diff_usd": -100,
+        "diff_pct": -1.6,
+        "mann_whitney_p": 0.46839
+      },
+      {
+        "state_code": "IN",
+        "state_name": "Indiana",
+        "n_participating": 138,
+        "n_non_participating": 15,
+        "med_participating_usd": 8800,
+        "med_non_participating_usd": 11958,
+        "diff_usd": -3158,
+        "diff_pct": -26.4,
+        "mann_whitney_p": 0.01699
+      },
+      {
+        "state_code": "LA",
+        "state_name": "Louisiana",
+        "n_participating": 95,
+        "n_non_participating": 32,
+        "med_participating_usd": 7875,
+        "med_non_participating_usd": 7975,
+        "diff_usd": -100,
+        "diff_pct": -1.3,
+        "mann_whitney_p": 0.07648
+      },
+      {
+        "state_code": "TN",
+        "state_name": "Tennessee",
+        "n_participating": 82,
+        "n_non_participating": 33,
+        "med_participating_usd": 15300,
+        "med_non_participating_usd": 12550,
+        "diff_usd": 2750,
+        "diff_pct": 21.9,
+        "mann_whitney_p": 0.34257
+      },
+      {
+        "state_code": "SC",
+        "state_name": "South Carolina",
+        "n_participating": 93,
+        "n_non_participating": 15,
+        "med_participating_usd": 9480,
+        "med_non_participating_usd": 11030,
+        "diff_usd": -1550,
+        "diff_pct": -14.1,
+        "mann_whitney_p": 0.46904
+      },
+      {
+        "state_code": "AZ",
+        "state_name": "Arizona",
+        "n_participating": 57,
+        "n_non_participating": 30,
+        "med_participating_usd": 14200,
+        "med_non_participating_usd": 12970,
+        "diff_usd": 1230,
+        "diff_pct": 9.5,
+        "mann_whitney_p": 0.69435
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+segment,n_schools,median_sticker_usd,median_aid_per_enrolled_student_usd,median_effective_discount_pct,implied_median_net_tuition_usd,median_pct_students_receiving_aid,median_award_per_recipient_usd
+All Nonprofit Day Schools (Schedule I Aid),855,30400,3840,12.6,25729,28.0,13478
+"Day: Under $15,000 sticker",127,11400,933,8.9,10007,22.9,4212
+"Day: $15,000–$29,999 sticker",292,22890,2598,11.4,19188,30.7,8738
+"Day: $30,000–$44,999 sticker",232,37152,4778,13.0,31625,30.5,16835
+"Day: $45,000+ sticker",204,53132,8142,14.8,45796,25.3,29601
+Nonprofit Boarding Schools (Schedule I Aid),133,79350,14917,19.2,62476,40.8,37818

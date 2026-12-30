@@ -1,0 +1,37 @@
+{
+  "title": "U.S. Private School Tuition Dataset (2026-27) — PrivateSchool.org",
+  "description": "<p>Primary-source verified 2026–27 (and 2025–26) U.S. private K–12 day and boarding tuition for 7,572 schools linked both to official federal NCES Private School Survey (PPIN) identifiers and — at 100.0% coverage — to each campus's exact polygon-zoned public school district (7-digit NCES LEAID, NCES CCD SY 2025–26 class-size ratios, and FY 2024 Census F-33 per-pupil spending), plus state-level (51), metro-level (115), and school-type benchmark summaries with Census ACS 2024 median household income ratios and standalone Python replication scripts.</p><p>Compiled and audited by <a href='https://privateschool.org'>PrivateSchool.org</a> using deterministic quote verification and open-weights local 4B QLoRA extraction/verification models trained on a single 8 GB GPU. Current-year tuition schedules, financial aid rules, and live school profiles are updated continuously at <a href='https://privateschool.org/reports/private-school-tuition-2026-27'>https://privateschool.org/reports/private-school-tuition-2026-27</a>.</p>",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "PrivateSchool.org",
+      "affiliation": "PrivateSchool.org"
+    }
+  ],
+  "license": {
+    "id": "CC-BY-4.0"
+  },
+  "keywords": [
+    "private school tuition",
+    "US K-12 education",
+    "boarding schools",
+    "NCES PSS",
+    "NCES CCD",
+    "school district finance",
+    "education economics",
+    "open dataset",
+    "applied machine learning"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://privateschool.org/reports/private-school-tuition-2026-27",
+      "relation": "isSupplementTo"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://huggingface.co/datasets/PrivateSchool/us-private-school-tuition",
+      "relation": "isIdenticalTo"
+    }
+  ]
+}

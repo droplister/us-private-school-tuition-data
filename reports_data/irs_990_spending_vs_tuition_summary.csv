@@ -1,0 +1,7 @@
+segment,n_schools,median_sticker_usd,median_990_tuition_rev_per_student_usd,median_990_total_spend_per_student_usd,median_philanthropic_subsidy_per_student_usd,pct_spending_more_than_collected_tuition,pct_spending_more_than_sticker
+All Nonprofit Day Schools,1865,17680,17144,20181,2514,88.8,59.7
+"Day: Under $15,000 sticker",786,9508,8501,10227,1356,84.6,58.9
+"Day: $15,000–$29,999 sticker",553,20980,19496,23236,2598,88.8,58.0
+"Day: $30,000–$44,999 sticker",298,36500,33672,39312,4975,96.3,62.1
+"Day: $45,000+ sticker",228,53132,49056,58039,7668,93.4,63.6
+All Nonprofit Boarding Schools (7-Day),154,77590,65666,85240,17275,98.1,60.4

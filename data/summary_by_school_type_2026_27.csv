@@ -1,0 +1,22 @@
+dimension,category,verified_2026_27_n,median_usd,p25_usd,p75_usd,mean_usd
+national,All Day Tuition (2026-27),7125,11400,7700,20555,17014
+national,All 7-Day Boarding Tuition (2026-27),228,75070,62555,81051,69152
+national,All 5-Day Boarding Tuition (2026-27),56,60700,50000,69119,58316
+specialty,Learning Differences Day Tuition (2026-27),232,31400,20240,42945,35038
+specialty,Learning Differences Boarding Tuition (2026-27),11,88900,88050,97796,91017
+grade_band_day,Elementary / K-8,3708,9500,7000,16000,13844
+grade_band_day,High School / Upper (6-12 or 9-12),1091,18550,13222,30884,24795
+grade_band_day,K-12 / PreK-12,2258,11574,8000,23940,18432
+grade_band_day,Other / Specialized,68,14171,9378,23402,17944
+affiliation_day,catholic,2599,9015,6880,13406,11407
+affiliation_day,nonsectarian,1831,27750,16500,42231,30793
+affiliation_day,other_christian,1370,9700,7500,13228,11198
+affiliation_day,lutheran,312,7620,5607,9678,8011
+affiliation_day,baptist,306,7500,5912,9400,8384
+affiliation_day,episcopal,164,27350,16162,39766,29443
+affiliation_day,jewish,157,27100,18200,33825,28399
+affiliation_day,adventist,133,8150,6500,10950,9023
+affiliation_day,islamic,81,8750,7500,10000,9480
+affiliation_day,quaker,48,33725,23794,50368,37181
+affiliation_day,presbyterian,43,12750,9910,18938,16067
+affiliation_day,other_religious,27,10700,7075,17888,13933

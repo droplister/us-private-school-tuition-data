@@ -1,0 +1,2249 @@
+{
+  "national_benchmarks": {
+    "day_unweighted": {
+      "n": 7125,
+      "median": 11400.0,
+      "ci_lo": 11080.0,
+      "ci_hi": 11624.6,
+      "p25": 7700.0,
+      "p75": 20555.0,
+      "mean": 17014.3
+    },
+    "day_enrollment_weighted": {
+      "n": 6893,
+      "median": 14900.0,
+      "ci_lo": 14350.0,
+      "ci_hi": 15328.9,
+      "p25": 9120.0,
+      "p75": 28000.0,
+      "mean": 20844.3
+    },
+    "day_ipw_selection_adjusted": {
+      "n": 7125,
+      "median": 10467.7,
+      "ci_lo": 10133.5,
+      "ci_hi": 10735.2,
+      "p25": 7200.0,
+      "p75": 18374.8,
+      "mean": 15615.6
+    },
+    "day_ipw_trimmed_sensitivity": {
+      "n": 7125,
+      "median": 10400.0,
+      "ci_lo": 10036.8,
+      "ci_hi": 10650.4,
+      "p25": 7200.0,
+      "p75": 18300.0,
+      "mean": 15597.1
+    },
+    "day_enrollment_and_ipw_adjusted": {
+      "n": 6893,
+      "median": 13150.0,
+      "ci_lo": 12750.0,
+      "ci_hi": 13600.0,
+      "p25": 8400.0,
+      "p75": 24744.6,
+      "mean": 19045.5
+    },
+    "day_gini": 0.4072,
+    "boarding_7day": {
+      "n": 228,
+      "median": 75070.0,
+      "ci_lo": 72243.8,
+      "ci_hi": 77340.0,
+      "p25": 62555.0,
+      "p75": 81051.2,
+      "mean": 69152.3
+    },
+    "boarding_5day": {
+      "n": 56,
+      "median": 60700.0,
+      "ci_lo": 55686.0,
+      "ci_hi": 65275.0,
+      "p25": 50000.0,
+      "p75": 69119.2,
+      "mean": 58316.0
+    }
+  },
+  "ipw_diagnostics": {
+    "day_eligible_universe_n": 17058,
+    "published_2026_27_day_n": 7125,
+    "oof_roc_auc": 0.7275,
+    "oof_brier_score": 0.2059,
+    "max_abs_smd_before": 0.382,
+    "max_abs_smd_after": 0.032,
+    "balance_table": [
+      {
+        "covariate": "Log Enrollment",
+        "universe_mean": 4.9233,
+        "published_unweighted_mean": 5.3282,
+        "published_ipw_mean": 4.8947,
+        "smd_before_ipw": 0.382,
+        "smd_after_ipw": -0.027
+      },
+      {
+        "covariate": "Learning-Differences Specialist",
+        "universe_mean": 0.078,
+        "published_unweighted_mean": 0.0326,
+        "published_ipw_mean": 0.0784,
+        "smd_before_ipw": -0.169,
+        "smd_after_ipw": 0.001
+      },
+      {
+        "covariate": "Offers Boarding Program",
+        "universe_mean": 0.0271,
+        "published_unweighted_mean": 0.0368,
+        "published_ipw_mean": 0.0265,
+        "smd_before_ipw": 0.059,
+        "smd_after_ipw": -0.004
+      },
+      {
+        "covariate": "IRS Form 990 Filer",
+        "universe_mean": 0.2309,
+        "published_unweighted_mean": 0.2961,
+        "published_ipw_mean": 0.2399,
+        "smd_before_ipw": 0.155,
+        "smd_after_ipw": 0.021
+      },
+      {
+        "covariate": "SEVP F-1 Certified",
+        "universe_mean": 0.1929,
+        "published_unweighted_mean": 0.2639,
+        "published_ipw_mean": 0.1899,
+        "smd_before_ipw": 0.18,
+        "smd_after_ipw": -0.007
+      },
+      {
+        "covariate": "Catholic School",
+        "universe_mean": 0.2987,
+        "published_unweighted_mean": 0.3648,
+        "published_ipw_mean": 0.2943,
+        "smd_before_ipw": 0.144,
+        "smd_after_ipw": -0.01
+      },
+      {
+        "covariate": "Nonsectarian School",
+        "universe_mean": 0.2766,
+        "published_unweighted_mean": 0.2581,
+        "published_ipw_mean": 0.2622,
+        "smd_before_ipw": -0.041,
+        "smd_after_ipw": -0.032
+      },
+      {
+        "covariate": "Urban / City Locale",
+        "universe_mean": 0.3551,
+        "published_unweighted_mean": 0.3805,
+        "published_ipw_mean": 0.3598,
+        "smd_before_ipw": 0.053,
+        "smd_after_ipw": 0.01
+      }
+    ],
+    "segments_ipw": [
+      {
+        "segment": "All 2026\u201327 Day Schools",
+        "n": 7125,
+        "unweighted_median": 11400.0,
+        "unweighted_ci95": [
+          11089.0,
+          11600.0
+        ],
+        "ipw_median": 10467.7,
+        "ipw_ci95": [
+          10082.0,
+          10704.7
+        ],
+        "enr_weighted_median": 14900.0,
+        "ipw_shift_usd": -932.3
+      },
+      {
+        "segment": "Nonsectarian Day",
+        "n": 1839,
+        "unweighted_median": 27700.0,
+        "unweighted_ci95": [
+          26525.0,
+          28660.0
+        ],
+        "ipw_median": 23569.2,
+        "ipw_ci95": [
+          22150.0,
+          25015.2
+        ],
+        "enr_weighted_median": 36469.1,
+        "ipw_shift_usd": -4130.8
+      },
+      {
+        "segment": "Catholic Day",
+        "n": 2599,
+        "unweighted_median": 9015.0,
+        "unweighted_ci95": [
+          8810.0,
+          9342.6
+        ],
+        "ipw_median": 8400.0,
+        "ipw_ci95": [
+          8227.8,
+          8620.3
+        ],
+        "enr_weighted_median": 11600.0,
+        "ipw_shift_usd": -615.0
+      },
+      {
+        "segment": "Other Religious Day",
+        "n": 2687,
+        "unweighted_median": 9626.0,
+        "unweighted_ci95": [
+          9470.0,
+          9800.0
+        ],
+        "ipw_median": 8700.4,
+        "ipw_ci95": [
+          8446.2,
+          8968.3
+        ],
+        "enr_weighted_median": 12559.7,
+        "ipw_shift_usd": -925.6
+      },
+      {
+        "segment": "Learning-Differences Specialist",
+        "n": 232,
+        "unweighted_median": 31400.0,
+        "unweighted_ci95": [
+          28700.0,
+          33500.0
+        ],
+        "ipw_median": 27500.0,
+        "ipw_ci95": [
+          23398.3,
+          31350.0
+        ],
+        "enr_weighted_median": 37446.7,
+        "ipw_shift_usd": -3900.0
+      },
+      {
+        "segment": "High School Only (6\u201312/9\u201312)",
+        "n": 1091,
+        "unweighted_median": 18550.0,
+        "unweighted_ci95": [
+          17900.0,
+          19300.0
+        ],
+        "ipw_median": 17900.0,
+        "ipw_ci95": [
+          16995.9,
+          18550.0
+        ],
+        "enr_weighted_median": 19448.1,
+        "ipw_shift_usd": -650.0
+      },
+      {
+        "segment": "Elementary / K\u20138",
+        "n": 3708,
+        "unweighted_median": 9500.0,
+        "unweighted_ci95": [
+          9300.0,
+          9740.5
+        ],
+        "ipw_median": 8930.0,
+        "ipw_ci95": [
+          8720.8,
+          9158.6
+        ],
+        "enr_weighted_median": 9914.3,
+        "ipw_shift_usd": -570.0
+      },
+      {
+        "segment": "K\u201312 / PreK\u201312",
+        "n": 2258,
+        "unweighted_median": 11574.5,
+        "unweighted_ci95": [
+          11000.8,
+          12122.9
+        ],
+        "ipw_median": 10647.4,
+        "ipw_ci95": [
+          10031.2,
+          11300.0
+        ],
+        "enr_weighted_median": 16825.4,
+        "ipw_shift_usd": -927.1
+      }
+    ]
+  },
+  "regression_models": {
+    "m1_no_fe": {
+      "n": 6687,
+      "k_params": 17,
+      "n_clusters": 51,
+      "r2": 0.6875,
+      "adj_r2": 0.6867,
+      "rmse": 0.3909,
+      "coefs": {
+        "nonsectarian": {
+          "beta": 0.7133,
+          "se_cr1": 0.0629,
+          "se_hc3": 0.0176,
+          "t_cr1": 11.34,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.5869,
+            0.8397
+          ],
+          "pct_effect": 103.7,
+          "pct_ci95": [
+            79.8,
+            131.6
+          ]
+        },
+        "catholic": {
+          "beta": -0.181,
+          "se_cr1": 0.0204,
+          "se_hc3": 0.0144,
+          "t_cr1": -8.87,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            -0.222,
+            -0.14
+          ],
+          "pct_effect": -16.6,
+          "pct_ci95": [
+            -19.9,
+            -13.1
+          ]
+        },
+        "jewish": {
+          "beta": 0.5924,
+          "se_cr1": 0.0576,
+          "se_hc3": 0.0368,
+          "t_cr1": 10.28,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.4766,
+            0.7082
+          ],
+          "pct_effect": 80.5,
+          "pct_ci95": [
+            61.1,
+            103.0
+          ]
+        },
+        "episcopal": {
+          "beta": 0.5203,
+          "se_cr1": 0.0685,
+          "se_hc3": 0.0386,
+          "t_cr1": 7.6,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.3827,
+            0.6579
+          ],
+          "pct_effect": 67.9,
+          "pct_ci95": [
+            46.6,
+            93.1
+          ]
+        },
+        "is_ld": {
+          "beta": 0.4978,
+          "se_cr1": 0.0732,
+          "se_hc3": 0.0392,
+          "t_cr1": 6.8,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.3507,
+            0.6448
+          ],
+          "pct_effect": 64.1,
+          "pct_ci95": [
+            42.0,
+            90.6
+          ]
+        },
+        "ratio_le_7": {
+          "beta": 0.4378,
+          "se_cr1": 0.0314,
+          "se_hc3": 0.0181,
+          "t_cr1": 13.94,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.3747,
+            0.5009
+          ],
+          "pct_effect": 54.9,
+          "pct_ci95": [
+            45.5,
+            65.0
+          ]
+        },
+        "ratio_7_10": {
+          "beta": 0.1901,
+          "se_cr1": 0.0201,
+          "se_hc3": 0.0133,
+          "t_cr1": 9.46,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.1497,
+            0.2304
+          ],
+          "pct_effect": 20.9,
+          "pct_ci95": [
+            16.2,
+            25.9
+          ]
+        },
+        "is_hs": {
+          "beta": 0.2968,
+          "se_cr1": 0.0254,
+          "se_hc3": 0.0164,
+          "t_cr1": 11.68,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.2458,
+            0.3478
+          ],
+          "pct_effect": 34.5,
+          "pct_ci95": [
+            27.9,
+            41.6
+          ]
+        },
+        "is_k12": {
+          "beta": -0.0648,
+          "se_cr1": 0.0314,
+          "se_hc3": 0.015,
+          "t_cr1": -2.06,
+          "p_cr1": 0.044392,
+          "stars": "*",
+          "ci95_beta": [
+            -0.128,
+            -0.0017
+          ],
+          "pct_effect": -6.3,
+          "pct_ci95": [
+            -12.0,
+            -0.2
+          ]
+        },
+        "all_girls": {
+          "beta": 0.3048,
+          "se_cr1": 0.0293,
+          "se_hc3": 0.0345,
+          "t_cr1": 10.4,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.2459,
+            0.3636
+          ],
+          "pct_effect": 35.6,
+          "pct_ci95": [
+            27.9,
+            43.9
+          ]
+        },
+        "all_boys": {
+          "beta": 0.2498,
+          "se_cr1": 0.0478,
+          "se_hc3": 0.0357,
+          "t_cr1": 5.22,
+          "p_cr1": 3e-06,
+          "stars": "***",
+          "ci95_beta": [
+            0.1537,
+            0.3458
+          ],
+          "pct_effect": 28.2,
+          "pct_ci95": [
+            16.6,
+            41.3
+          ]
+        },
+        "is_boarding": {
+          "beta": 0.2272,
+          "se_cr1": 0.0419,
+          "se_hc3": 0.0313,
+          "t_cr1": 5.43,
+          "p_cr1": 2e-06,
+          "stars": "***",
+          "ci95_beta": [
+            0.1431,
+            0.3113
+          ],
+          "pct_effect": 25.4,
+          "pct_ci95": [
+            15.4,
+            36.5
+          ]
+        },
+        "city": {
+          "beta": 0.2372,
+          "se_cr1": 0.0323,
+          "se_hc3": 0.0141,
+          "t_cr1": 7.35,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.1724,
+            0.302
+          ],
+          "pct_effect": 26.7,
+          "pct_ci95": [
+            18.8,
+            35.3
+          ]
+        },
+        "suburb": {
+          "beta": 0.2191,
+          "se_cr1": 0.029,
+          "se_hc3": 0.0134,
+          "t_cr1": 7.55,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.1609,
+            0.2774
+          ],
+          "pct_effect": 24.4,
+          "pct_ci95": [
+            17.5,
+            32.0
+          ]
+        },
+        "has_sevp": {
+          "beta": 0.106,
+          "se_cr1": 0.0171,
+          "se_hc3": 0.0117,
+          "t_cr1": 6.22,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.0718,
+            0.1403
+          ],
+          "pct_effect": 11.2,
+          "pct_ci95": [
+            7.4,
+            15.1
+          ]
+        },
+        "log_enr": {
+          "beta": 0.2901,
+          "se_cr1": 0.0118,
+          "se_hc3": 0.0071,
+          "t_cr1": 24.56,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.2664,
+            0.3138
+          ],
+          "pct_effect": 33.6,
+          "pct_ci95": [
+            30.5,
+            36.9
+          ]
+        }
+      }
+    },
+    "m2_state_fe": {
+      "n": 6687,
+      "k_params": 67,
+      "n_clusters": 51,
+      "r2": 0.7471,
+      "adj_r2": 0.7446,
+      "rmse": 0.3529,
+      "coefs": {
+        "nonsectarian": {
+          "beta": 0.6465,
+          "se_cr1": 0.0542,
+          "se_hc3": 0.016,
+          "t_cr1": 11.92,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.5376,
+            0.7554
+          ],
+          "pct_effect": 90.6,
+          "pct_ci95": [
+            71.2,
+            112.9
+          ]
+        },
+        "catholic": {
+          "beta": -0.1558,
+          "se_cr1": 0.0256,
+          "se_hc3": 0.0135,
+          "t_cr1": -6.09,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            -0.2072,
+            -0.1044
+          ],
+          "pct_effect": -14.5,
+          "pct_ci95": [
+            -18.7,
+            -9.9
+          ]
+        },
+        "jewish": {
+          "beta": 0.5506,
+          "se_cr1": 0.0546,
+          "se_hc3": 0.0339,
+          "t_cr1": 10.08,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.4409,
+            0.6603
+          ],
+          "pct_effect": 73.2,
+          "pct_ci95": [
+            55.4,
+            93.5
+          ]
+        },
+        "episcopal": {
+          "beta": 0.5027,
+          "se_cr1": 0.0585,
+          "se_hc3": 0.0345,
+          "t_cr1": 8.6,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.3852,
+            0.6201
+          ],
+          "pct_effect": 65.0,
+          "pct_ci95": [
+            47.0,
+            85.9
+          ]
+        },
+        "is_ld": {
+          "beta": 0.5166,
+          "se_cr1": 0.0751,
+          "se_hc3": 0.0362,
+          "t_cr1": 6.88,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.3658,
+            0.6675
+          ],
+          "pct_effect": 67.2,
+          "pct_ci95": [
+            44.2,
+            94.9
+          ]
+        },
+        "ratio_le_7": {
+          "beta": 0.4244,
+          "se_cr1": 0.0289,
+          "se_hc3": 0.0167,
+          "t_cr1": 14.69,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.3664,
+            0.4824
+          ],
+          "pct_effect": 52.8,
+          "pct_ci95": [
+            44.3,
+            62.0
+          ]
+        },
+        "ratio_7_10": {
+          "beta": 0.1942,
+          "se_cr1": 0.0249,
+          "se_hc3": 0.0121,
+          "t_cr1": 7.8,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.1442,
+            0.2442
+          ],
+          "pct_effect": 21.4,
+          "pct_ci95": [
+            15.5,
+            27.7
+          ]
+        },
+        "is_hs": {
+          "beta": 0.2978,
+          "se_cr1": 0.03,
+          "se_hc3": 0.015,
+          "t_cr1": 9.94,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.2376,
+            0.358
+          ],
+          "pct_effect": 34.6,
+          "pct_ci95": [
+            26.8,
+            43.0
+          ]
+        },
+        "is_k12": {
+          "beta": -0.0137,
+          "se_cr1": 0.0254,
+          "se_hc3": 0.0139,
+          "t_cr1": -0.54,
+          "p_cr1": 0.593377,
+          "stars": "",
+          "ci95_beta": [
+            -0.0647,
+            0.0374
+          ],
+          "pct_effect": -1.4,
+          "pct_ci95": [
+            -6.3,
+            3.8
+          ]
+        },
+        "all_girls": {
+          "beta": 0.2942,
+          "se_cr1": 0.0254,
+          "se_hc3": 0.0299,
+          "t_cr1": 11.56,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.2431,
+            0.3454
+          ],
+          "pct_effect": 34.2,
+          "pct_ci95": [
+            27.5,
+            41.2
+          ]
+        },
+        "all_boys": {
+          "beta": 0.2391,
+          "se_cr1": 0.0369,
+          "se_hc3": 0.0313,
+          "t_cr1": 6.49,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.1651,
+            0.3132
+          ],
+          "pct_effect": 26.9,
+          "pct_ci95": [
+            18.0,
+            36.8
+          ]
+        },
+        "is_boarding": {
+          "beta": 0.2043,
+          "se_cr1": 0.0372,
+          "se_hc3": 0.0298,
+          "t_cr1": 5.49,
+          "p_cr1": 1e-06,
+          "stars": "***",
+          "ci95_beta": [
+            0.1295,
+            0.2791
+          ],
+          "pct_effect": 22.6,
+          "pct_ci95": [
+            13.8,
+            32.2
+          ]
+        },
+        "city": {
+          "beta": 0.1955,
+          "se_cr1": 0.0219,
+          "se_hc3": 0.0129,
+          "t_cr1": 8.94,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.1516,
+            0.2394
+          ],
+          "pct_effect": 21.6,
+          "pct_ci95": [
+            16.4,
+            27.0
+          ]
+        },
+        "suburb": {
+          "beta": 0.1584,
+          "se_cr1": 0.0259,
+          "se_hc3": 0.0125,
+          "t_cr1": 6.12,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.1064,
+            0.2103
+          ],
+          "pct_effect": 17.1,
+          "pct_ci95": [
+            11.2,
+            23.4
+          ]
+        },
+        "has_sevp": {
+          "beta": 0.0642,
+          "se_cr1": 0.022,
+          "se_hc3": 0.0111,
+          "t_cr1": 2.92,
+          "p_cr1": 0.005209,
+          "stars": "**",
+          "ci95_beta": [
+            0.0201,
+            0.1083
+          ],
+          "pct_effect": 6.6,
+          "pct_ci95": [
+            2.0,
+            11.4
+          ]
+        },
+        "log_enr": {
+          "beta": 0.2882,
+          "se_cr1": 0.0109,
+          "se_hc3": 0.0066,
+          "t_cr1": 26.51,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.2663,
+            0.31
+          ],
+          "pct_effect": 33.4,
+          "pct_ci95": [
+            30.5,
+            36.3
+          ]
+        }
+      }
+    },
+    "m3_metro_fe": {
+      "n": 6687,
+      "k_params": 209,
+      "n_clusters": 51,
+      "r2": 0.7859,
+      "adj_r2": 0.779,
+      "rmse": 0.3283,
+      "coefs": {
+        "nonsectarian": {
+          "beta": 0.6144,
+          "se_cr1": 0.0491,
+          "se_hc3": 0.0152,
+          "t_cr1": 12.51,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.5158,
+            0.7131
+          ],
+          "pct_effect": 84.6,
+          "pct_ci95": [
+            67.5,
+            104.0
+          ]
+        },
+        "catholic": {
+          "beta": -0.1603,
+          "se_cr1": 0.0217,
+          "se_hc3": 0.0129,
+          "t_cr1": -7.4,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            -0.2039,
+            -0.1168
+          ],
+          "pct_effect": -14.8,
+          "pct_ci95": [
+            -18.4,
+            -11.0
+          ]
+        },
+        "jewish": {
+          "beta": 0.4824,
+          "se_cr1": 0.0511,
+          "se_hc3": 0.0322,
+          "t_cr1": 9.45,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.3798,
+            0.5849
+          ],
+          "pct_effect": 61.8,
+          "pct_ci95": [
+            46.2,
+            79.5
+          ]
+        },
+        "episcopal": {
+          "beta": 0.5072,
+          "se_cr1": 0.0496,
+          "se_hc3": 0.0318,
+          "t_cr1": 10.22,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.4075,
+            0.6069
+          ],
+          "pct_effect": 65.9,
+          "pct_ci95": [
+            50.3,
+            83.5
+          ]
+        },
+        "is_ld": {
+          "beta": 0.472,
+          "se_cr1": 0.0656,
+          "se_hc3": 0.0352,
+          "t_cr1": 7.2,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.3402,
+            0.6037
+          ],
+          "pct_effect": 60.0,
+          "pct_ci95": [
+            40.5,
+            82.9
+          ]
+        },
+        "ratio_le_7": {
+          "beta": 0.3809,
+          "se_cr1": 0.0302,
+          "se_hc3": 0.0157,
+          "t_cr1": 12.61,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.3202,
+            0.4415
+          ],
+          "pct_effect": 46.3,
+          "pct_ci95": [
+            37.7,
+            55.5
+          ]
+        },
+        "ratio_7_10": {
+          "beta": 0.1661,
+          "se_cr1": 0.0202,
+          "se_hc3": 0.0115,
+          "t_cr1": 8.23,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.1256,
+            0.2067
+          ],
+          "pct_effect": 18.0,
+          "pct_ci95": [
+            13.4,
+            23.0
+          ]
+        },
+        "is_hs": {
+          "beta": 0.3207,
+          "se_cr1": 0.0247,
+          "se_hc3": 0.0141,
+          "t_cr1": 13.01,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.2712,
+            0.3703
+          ],
+          "pct_effect": 37.8,
+          "pct_ci95": [
+            31.2,
+            44.8
+          ]
+        },
+        "is_k12": {
+          "beta": 0.0243,
+          "se_cr1": 0.0224,
+          "se_hc3": 0.0135,
+          "t_cr1": 1.09,
+          "p_cr1": 0.282629,
+          "stars": "",
+          "ci95_beta": [
+            -0.0206,
+            0.0692
+          ],
+          "pct_effect": 2.4,
+          "pct_ci95": [
+            -2.0,
+            7.2
+          ]
+        },
+        "all_girls": {
+          "beta": 0.2463,
+          "se_cr1": 0.0189,
+          "se_hc3": 0.0281,
+          "t_cr1": 13.06,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.2085,
+            0.2842
+          ],
+          "pct_effect": 27.9,
+          "pct_ci95": [
+            23.2,
+            32.9
+          ]
+        },
+        "all_boys": {
+          "beta": 0.1926,
+          "se_cr1": 0.0307,
+          "se_hc3": 0.03,
+          "t_cr1": 6.28,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.131,
+            0.2542
+          ],
+          "pct_effect": 21.2,
+          "pct_ci95": [
+            14.0,
+            28.9
+          ]
+        },
+        "is_boarding": {
+          "beta": 0.2529,
+          "se_cr1": 0.0297,
+          "se_hc3": 0.0292,
+          "t_cr1": 8.52,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.1933,
+            0.3125
+          ],
+          "pct_effect": 28.7,
+          "pct_ci95": [
+            21.3,
+            36.7
+          ]
+        },
+        "city": {
+          "beta": 0.1225,
+          "se_cr1": 0.0182,
+          "se_hc3": 0.0133,
+          "t_cr1": 6.72,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.0859,
+            0.1591
+          ],
+          "pct_effect": 13.0,
+          "pct_ci95": [
+            9.0,
+            17.2
+          ]
+        },
+        "suburb": {
+          "beta": 0.0764,
+          "se_cr1": 0.0232,
+          "se_hc3": 0.0132,
+          "t_cr1": 3.29,
+          "p_cr1": 0.001819,
+          "stars": "**",
+          "ci95_beta": [
+            0.0298,
+            0.123
+          ],
+          "pct_effect": 7.9,
+          "pct_ci95": [
+            3.0,
+            13.1
+          ]
+        },
+        "has_sevp": {
+          "beta": 0.0646,
+          "se_cr1": 0.0196,
+          "se_hc3": 0.0108,
+          "t_cr1": 3.3,
+          "p_cr1": 0.001793,
+          "stars": "**",
+          "ci95_beta": [
+            0.0253,
+            0.1039
+          ],
+          "pct_effect": 6.7,
+          "pct_ci95": [
+            2.6,
+            10.9
+          ]
+        },
+        "log_enr": {
+          "beta": 0.2651,
+          "se_cr1": 0.0093,
+          "se_hc3": 0.0064,
+          "t_cr1": 28.59,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.2465,
+            0.2837
+          ],
+          "pct_effect": 30.4,
+          "pct_ci95": [
+            28.0,
+            32.8
+          ]
+        }
+      }
+    },
+    "m4_wls_metro_fe": {
+      "n": 6687,
+      "k_params": 209,
+      "n_clusters": 51,
+      "r2": 0.808,
+      "adj_r2": 0.8018,
+      "rmse": 5.4351,
+      "coefs": {
+        "nonsectarian": {
+          "beta": 0.5762,
+          "se_cr1": 0.0525,
+          "se_hc3": 0.0214,
+          "t_cr1": 10.97,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.4707,
+            0.6816
+          ],
+          "pct_effect": 77.7,
+          "pct_ci95": [
+            60.1,
+            97.7
+          ]
+        },
+        "catholic": {
+          "beta": -0.1423,
+          "se_cr1": 0.0306,
+          "se_hc3": 0.0187,
+          "t_cr1": -4.65,
+          "p_cr1": 2.5e-05,
+          "stars": "***",
+          "ci95_beta": [
+            -0.2037,
+            -0.0808
+          ],
+          "pct_effect": -13.3,
+          "pct_ci95": [
+            -18.4,
+            -7.8
+          ]
+        },
+        "jewish": {
+          "beta": 0.3895,
+          "se_cr1": 0.0727,
+          "se_hc3": 0.0408,
+          "t_cr1": 5.36,
+          "p_cr1": 2e-06,
+          "stars": "***",
+          "ci95_beta": [
+            0.2434,
+            0.5355
+          ],
+          "pct_effect": 47.2,
+          "pct_ci95": [
+            27.6,
+            70.8
+          ]
+        },
+        "episcopal": {
+          "beta": 0.4832,
+          "se_cr1": 0.0498,
+          "se_hc3": 0.0359,
+          "t_cr1": 9.7,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.3831,
+            0.5832
+          ],
+          "pct_effect": 61.9,
+          "pct_ci95": [
+            46.7,
+            79.2
+          ]
+        },
+        "is_ld": {
+          "beta": 0.3668,
+          "se_cr1": 0.0551,
+          "se_hc3": 0.0492,
+          "t_cr1": 6.66,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.2562,
+            0.4774
+          ],
+          "pct_effect": 44.1,
+          "pct_ci95": [
+            29.2,
+            61.2
+          ]
+        },
+        "ratio_le_7": {
+          "beta": 0.4226,
+          "se_cr1": 0.0512,
+          "se_hc3": 0.0225,
+          "t_cr1": 8.26,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.3198,
+            0.5253
+          ],
+          "pct_effect": 52.4,
+          "pct_ci95": [
+            37.7,
+            69.1
+          ]
+        },
+        "ratio_7_10": {
+          "beta": 0.1985,
+          "se_cr1": 0.023,
+          "se_hc3": 0.0166,
+          "t_cr1": 8.63,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.1523,
+            0.2447
+          ],
+          "pct_effect": 21.9,
+          "pct_ci95": [
+            16.4,
+            27.7
+          ]
+        },
+        "is_hs": {
+          "beta": 0.307,
+          "se_cr1": 0.0295,
+          "se_hc3": 0.0169,
+          "t_cr1": 10.39,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.2477,
+            0.3664
+          ],
+          "pct_effect": 35.9,
+          "pct_ci95": [
+            28.1,
+            44.2
+          ]
+        },
+        "is_k12": {
+          "beta": 0.0912,
+          "se_cr1": 0.0304,
+          "se_hc3": 0.0184,
+          "t_cr1": 3.0,
+          "p_cr1": 0.004238,
+          "stars": "**",
+          "ci95_beta": [
+            0.0301,
+            0.1523
+          ],
+          "pct_effect": 9.5,
+          "pct_ci95": [
+            3.1,
+            16.4
+          ]
+        },
+        "all_girls": {
+          "beta": 0.2491,
+          "se_cr1": 0.0273,
+          "se_hc3": 0.029,
+          "t_cr1": 9.12,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.1943,
+            0.304
+          ],
+          "pct_effect": 28.2,
+          "pct_ci95": [
+            21.4,
+            35.5
+          ]
+        },
+        "all_boys": {
+          "beta": 0.1726,
+          "se_cr1": 0.0299,
+          "se_hc3": 0.0281,
+          "t_cr1": 5.77,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.1126,
+            0.2327
+          ],
+          "pct_effect": 18.8,
+          "pct_ci95": [
+            11.9,
+            26.2
+          ]
+        },
+        "is_boarding": {
+          "beta": 0.2634,
+          "se_cr1": 0.0372,
+          "se_hc3": 0.0433,
+          "t_cr1": 7.08,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.1887,
+            0.3381
+          ],
+          "pct_effect": 30.0,
+          "pct_ci95": [
+            20.8,
+            40.2
+          ]
+        },
+        "city": {
+          "beta": 0.11,
+          "se_cr1": 0.0223,
+          "se_hc3": 0.0179,
+          "t_cr1": 4.94,
+          "p_cr1": 9e-06,
+          "stars": "***",
+          "ci95_beta": [
+            0.0653,
+            0.1547
+          ],
+          "pct_effect": 11.6,
+          "pct_ci95": [
+            6.7,
+            16.7
+          ]
+        },
+        "suburb": {
+          "beta": 0.0538,
+          "se_cr1": 0.0252,
+          "se_hc3": 0.0186,
+          "t_cr1": 2.13,
+          "p_cr1": 0.03804,
+          "stars": "*",
+          "ci95_beta": [
+            0.0031,
+            0.1044
+          ],
+          "pct_effect": 5.5,
+          "pct_ci95": [
+            0.3,
+            11.0
+          ]
+        },
+        "has_sevp": {
+          "beta": 0.0542,
+          "se_cr1": 0.0165,
+          "se_hc3": 0.0136,
+          "t_cr1": 3.28,
+          "p_cr1": 0.001907,
+          "stars": "**",
+          "ci95_beta": [
+            0.021,
+            0.0874
+          ],
+          "pct_effect": 5.6,
+          "pct_ci95": [
+            2.1,
+            9.1
+          ]
+        },
+        "log_enr": {
+          "beta": 0.2805,
+          "se_cr1": 0.0141,
+          "se_hc3": 0.0108,
+          "t_cr1": 19.89,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.2522,
+            0.3088
+          ],
+          "pct_effect": 32.4,
+          "pct_ci95": [
+            28.7,
+            36.2
+          ]
+        }
+      }
+    },
+    "m5_age_990_metro_fe": {
+      "n": 3365,
+      "k_params": 195,
+      "n_clusters": 51,
+      "r2": 0.8023,
+      "adj_r2": 0.7902,
+      "rmse": 0.3259,
+      "coefs": {
+        "nonsectarian": {
+          "beta": 0.5786,
+          "se_cr1": 0.0568,
+          "se_hc3": 0.0226,
+          "t_cr1": 10.19,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.4646,
+            0.6927
+          ],
+          "pct_effect": 78.1,
+          "pct_ci95": [
+            59.1,
+            99.9
+          ]
+        },
+        "catholic": {
+          "beta": -0.0707,
+          "se_cr1": 0.0252,
+          "se_hc3": 0.0207,
+          "t_cr1": -2.8,
+          "p_cr1": 0.007272,
+          "stars": "**",
+          "ci95_beta": [
+            -0.1214,
+            -0.0199
+          ],
+          "pct_effect": -6.9,
+          "pct_ci95": [
+            -11.4,
+            -2.0
+          ]
+        },
+        "jewish": {
+          "beta": 0.44,
+          "se_cr1": 0.066,
+          "se_hc3": 0.0485,
+          "t_cr1": 6.67,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.3075,
+            0.5725
+          ],
+          "pct_effect": 54.9,
+          "pct_ci95": [
+            36.0,
+            77.3
+          ]
+        },
+        "episcopal": {
+          "beta": 0.498,
+          "se_cr1": 0.0676,
+          "se_hc3": 0.0405,
+          "t_cr1": 7.37,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.3622,
+            0.6337
+          ],
+          "pct_effect": 64.2,
+          "pct_ci95": [
+            43.6,
+            88.5
+          ]
+        },
+        "is_ld": {
+          "beta": 0.4551,
+          "se_cr1": 0.0491,
+          "se_hc3": 0.0461,
+          "t_cr1": 9.27,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.3565,
+            0.5537
+          ],
+          "pct_effect": 57.4,
+          "pct_ci95": [
+            42.8,
+            74.0
+          ]
+        },
+        "ratio_le_7": {
+          "beta": 0.3735,
+          "se_cr1": 0.0344,
+          "se_hc3": 0.0227,
+          "t_cr1": 10.87,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.3045,
+            0.4425
+          ],
+          "pct_effect": 45.2,
+          "pct_ci95": [
+            35.6,
+            55.7
+          ]
+        },
+        "ratio_7_10": {
+          "beta": 0.1671,
+          "se_cr1": 0.0219,
+          "se_hc3": 0.0179,
+          "t_cr1": 7.64,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.1231,
+            0.211
+          ],
+          "pct_effect": 18.2,
+          "pct_ci95": [
+            13.1,
+            23.5
+          ]
+        },
+        "is_hs": {
+          "beta": 0.2961,
+          "se_cr1": 0.0318,
+          "se_hc3": 0.019,
+          "t_cr1": 9.32,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.2323,
+            0.36
+          ],
+          "pct_effect": 34.4,
+          "pct_ci95": [
+            26.1,
+            43.3
+          ]
+        },
+        "is_k12": {
+          "beta": 0.0611,
+          "se_cr1": 0.0307,
+          "se_hc3": 0.0196,
+          "t_cr1": 1.99,
+          "p_cr1": 0.052015,
+          "stars": "",
+          "ci95_beta": [
+            -0.0006,
+            0.1228
+          ],
+          "pct_effect": 6.3,
+          "pct_ci95": [
+            -0.1,
+            13.1
+          ]
+        },
+        "all_girls": {
+          "beta": 0.2093,
+          "se_cr1": 0.0264,
+          "se_hc3": 0.0309,
+          "t_cr1": 7.94,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.1563,
+            0.2622
+          ],
+          "pct_effect": 23.2,
+          "pct_ci95": [
+            16.9,
+            30.0
+          ]
+        },
+        "all_boys": {
+          "beta": 0.1533,
+          "se_cr1": 0.0318,
+          "se_hc3": 0.032,
+          "t_cr1": 4.82,
+          "p_cr1": 1.4e-05,
+          "stars": "***",
+          "ci95_beta": [
+            0.0895,
+            0.2171
+          ],
+          "pct_effect": 16.5,
+          "pct_ci95": [
+            9.4,
+            24.3
+          ]
+        },
+        "is_boarding": {
+          "beta": 0.2332,
+          "se_cr1": 0.0349,
+          "se_hc3": 0.0346,
+          "t_cr1": 6.68,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.163,
+            0.3033
+          ],
+          "pct_effect": 26.2,
+          "pct_ci95": [
+            17.7,
+            35.4
+          ]
+        },
+        "city": {
+          "beta": 0.1279,
+          "se_cr1": 0.024,
+          "se_hc3": 0.0198,
+          "t_cr1": 5.32,
+          "p_cr1": 2e-06,
+          "stars": "***",
+          "ci95_beta": [
+            0.0796,
+            0.1762
+          ],
+          "pct_effect": 13.6,
+          "pct_ci95": [
+            8.3,
+            19.3
+          ]
+        },
+        "suburb": {
+          "beta": 0.0832,
+          "se_cr1": 0.0299,
+          "se_hc3": 0.0197,
+          "t_cr1": 2.78,
+          "p_cr1": 0.00756,
+          "stars": "**",
+          "ci95_beta": [
+            0.0232,
+            0.1433
+          ],
+          "pct_effect": 8.6,
+          "pct_ci95": [
+            2.3,
+            15.4
+          ]
+        },
+        "has_sevp": {
+          "beta": 0.0324,
+          "se_cr1": 0.0206,
+          "se_hc3": 0.0147,
+          "t_cr1": 1.57,
+          "p_cr1": 0.121972,
+          "stars": "",
+          "ci95_beta": [
+            -0.009,
+            0.0738
+          ],
+          "pct_effect": 3.3,
+          "pct_ci95": [
+            -0.9,
+            7.7
+          ]
+        },
+        "log_enr": {
+          "beta": 0.2624,
+          "se_cr1": 0.0096,
+          "se_hc3": 0.0098,
+          "t_cr1": 27.25,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            0.243,
+            0.2817
+          ],
+          "pct_effect": 30.0,
+          "pct_ci95": [
+            27.5,
+            32.5
+          ]
+        },
+        "log_age": {
+          "beta": 0.0005,
+          "se_cr1": 0.0183,
+          "se_hc3": 0.013,
+          "t_cr1": 0.03,
+          "p_cr1": 0.977327,
+          "stars": "",
+          "ci95_beta": [
+            -0.0362,
+            0.0372
+          ],
+          "pct_effect": 0.0,
+          "pct_ci95": [
+            -3.6,
+            3.8
+          ]
+        },
+        "has_990": {
+          "beta": 0.0579,
+          "se_cr1": 0.0182,
+          "se_hc3": 0.0187,
+          "t_cr1": 3.17,
+          "p_cr1": 0.002576,
+          "stars": "**",
+          "ci95_beta": [
+            0.0212,
+            0.0945
+          ],
+          "pct_effect": 5.9,
+          "pct_ci95": [
+            2.1,
+            9.9
+          ]
+        },
+        "has_endow": {
+          "beta": 0.1192,
+          "se_cr1": 0.0239,
+          "se_hc3": 0.0227,
+          "t_cr1": 4.99,
+          "p_cr1": 8e-06,
+          "stars": "***",
+          "ci95_beta": [
+            0.0712,
+            0.1672
+          ],
+          "pct_effect": 12.6,
+          "pct_ci95": [
+            7.4,
+            18.2
+          ]
+        }
+      }
+    },
+    "n_metro_fe_buckets": 193
+  },
+  "quantile_regressions_state_fe": {
+    "q25": {
+      "nonsectarian": {
+        "beta": 0.661,
+        "pct_effect": 93.7
+      },
+      "catholic": {
+        "beta": -0.1357,
+        "pct_effect": -12.7
+      },
+      "is_ld": {
+        "beta": 0.392,
+        "pct_effect": 48.0
+      },
+      "ratio_le_7": {
+        "beta": 0.3493,
+        "pct_effect": 41.8
+      },
+      "ratio_7_10": {
+        "beta": 0.162,
+        "pct_effect": 17.6
+      },
+      "is_hs": {
+        "beta": 0.328,
+        "pct_effect": 38.8
+      },
+      "all_girls": {
+        "beta": 0.2592,
+        "pct_effect": 29.6
+      },
+      "all_boys": {
+        "beta": 0.2396,
+        "pct_effect": 27.1
+      },
+      "city": {
+        "beta": 0.19,
+        "pct_effect": 20.9
+      },
+      "has_sevp": {
+        "beta": 0.072,
+        "pct_effect": 7.5
+      },
+      "log_enr": {
+        "beta": 0.2901,
+        "pct_effect": 33.7
+      }
+    },
+    "q50": {
+      "nonsectarian": {
+        "beta": 0.7266,
+        "pct_effect": 106.8
+      },
+      "catholic": {
+        "beta": -0.138,
+        "pct_effect": -12.9
+      },
+      "is_ld": {
+        "beta": 0.4669,
+        "pct_effect": 59.5
+      },
+      "ratio_le_7": {
+        "beta": 0.3845,
+        "pct_effect": 46.9
+      },
+      "ratio_7_10": {
+        "beta": 0.1866,
+        "pct_effect": 20.5
+      },
+      "is_hs": {
+        "beta": 0.3282,
+        "pct_effect": 38.8
+      },
+      "all_girls": {
+        "beta": 0.3017,
+        "pct_effect": 35.2
+      },
+      "all_boys": {
+        "beta": 0.2154,
+        "pct_effect": 24.0
+      },
+      "city": {
+        "beta": 0.1664,
+        "pct_effect": 18.1
+      },
+      "has_sevp": {
+        "beta": 0.0705,
+        "pct_effect": 7.3
+      },
+      "log_enr": {
+        "beta": 0.2793,
+        "pct_effect": 32.2
+      }
+    },
+    "q75": {
+      "nonsectarian": {
+        "beta": 0.7013,
+        "pct_effect": 101.6
+      },
+      "catholic": {
+        "beta": -0.1498,
+        "pct_effect": -13.9
+      },
+      "is_ld": {
+        "beta": 0.5856,
+        "pct_effect": 79.6
+      },
+      "ratio_le_7": {
+        "beta": 0.427,
+        "pct_effect": 53.3
+      },
+      "ratio_7_10": {
+        "beta": 0.1952,
+        "pct_effect": 21.6
+      },
+      "is_hs": {
+        "beta": 0.3289,
+        "pct_effect": 38.9
+      },
+      "all_girls": {
+        "beta": 0.2714,
+        "pct_effect": 31.2
+      },
+      "all_boys": {
+        "beta": 0.2467,
+        "pct_effect": 28.0
+      },
+      "city": {
+        "beta": 0.1754,
+        "pct_effect": 19.2
+      },
+      "has_sevp": {
+        "beta": 0.0446,
+        "pct_effect": 4.6
+      },
+      "log_enr": {
+        "beta": 0.2779,
+        "pct_effect": 32.0
+      }
+    },
+    "q90": {
+      "nonsectarian": {
+        "beta": 0.602,
+        "pct_effect": 82.6
+      },
+      "catholic": {
+        "beta": -0.1466,
+        "pct_effect": -13.6
+      },
+      "is_ld": {
+        "beta": 0.5881,
+        "pct_effect": 80.1
+      },
+      "ratio_le_7": {
+        "beta": 0.4908,
+        "pct_effect": 63.4
+      },
+      "ratio_7_10": {
+        "beta": 0.2383,
+        "pct_effect": 26.9
+      },
+      "is_hs": {
+        "beta": 0.2808,
+        "pct_effect": 32.4
+      },
+      "all_girls": {
+        "beta": 0.278,
+        "pct_effect": 32.1
+      },
+      "all_boys": {
+        "beta": 0.1924,
+        "pct_effect": 21.2
+      },
+      "city": {
+        "beta": 0.1691,
+        "pct_effect": 18.4
+      },
+      "has_sevp": {
+        "beta": 0.0517,
+        "pct_effect": 5.3
+      },
+      "log_enr": {
+        "beta": 0.2589,
+        "pct_effect": 29.6
+      }
+    }
+  },
+  "oaxaca_blinder_nonsectarian_vs_catholic": {
+    "n_nonsectarian": 1699,
+    "n_catholic": 2467,
+    "mean_log_nonsectarian": 10.1522,
+    "mean_log_catholic": 9.1885,
+    "geom_mean_nonsectarian_usd": 25648,
+    "geom_mean_catholic_usd": 9784,
+    "raw_log_gap": 0.9637,
+    "raw_pct_gap": 162.1,
+    "explained_log": 0.1929,
+    "explained_share_pct": 20.0,
+    "unexplained_log": 0.7708,
+    "unexplained_share_pct": 80.0,
+    "unexplained_pct_premium": 116.2,
+    "components_share_of_total_gap_pct": {
+      "geography_state_and_urbanicity": 7.3,
+      "class_size_staffing_ratio": 23.3,
+      "learning_differences_specialization": 4.5,
+      "grade_span_boarding_gender": -1.8,
+      "enrollment_size_and_sevp": -13.3,
+      "unexplained_institutional_subsidy_and_model": 80.0
+    }
+  },
+  "top_states_ci_ipw": [
+    {
+      "state_code": "DC",
+      "state_name": "District of Columbia",
+      "n": 31,
+      "median_usd": 44247,
+      "ci_lo_usd": 35460,
+      "ci_hi_usd": 49980,
+      "enr_weighted_median_usd": 48317,
+      "ipw_adjusted_median_usd": 42553,
+      "ipw_shift_usd": -1694,
+      "gini": 0.261
+    },
+    {
+      "state_code": "CT",
+      "state_name": "Connecticut",
+      "n": 107,
+      "median_usd": 25500,
+      "ci_lo_usd": 18882,
+      "ci_hi_usd": 38525,
+      "enr_weighted_median_usd": 44705,
+      "ipw_adjusted_median_usd": 22307,
+      "ipw_shift_usd": -3193,
+      "gini": 0.402
+    },
+    {
+      "state_code": "MA",
+      "state_name": "Massachusetts",
+      "n": 231,
+      "median_usd": 23170,
+      "ci_lo_usd": 20150,
+      "ci_hi_usd": 31185,
+      "enr_weighted_median_usd": 36688,
+      "ipw_adjusted_median_usd": 21366,
+      "ipw_shift_usd": -1804,
+      "gini": 0.4
+    },
+    {
+      "state_code": "VT",
+      "state_name": "Vermont",
+      "n": 39,
+      "median_usd": 21775,
+      "ci_lo_usd": 15600,
+      "ci_hi_usd": 24800,
+      "enr_weighted_median_usd": 24752,
+      "ipw_adjusted_median_usd": 20914,
+      "ipw_shift_usd": -861,
+      "gini": 0.368
+    },
+    {
+      "state_code": "RI",
+      "state_name": "Rhode Island",
+      "n": 31,
+      "median_usd": 17500,
+      "ci_lo_usd": 10100,
+      "ci_hi_usd": 25564,
+      "enr_weighted_median_usd": 19182,
+      "ipw_adjusted_median_usd": 17307,
+      "ipw_shift_usd": -193,
+      "gini": 0.426
+    },
+    {
+      "state_code": "MD",
+      "state_name": "Maryland",
+      "n": 211,
+      "median_usd": 16850,
+      "ci_lo_usd": 14222,
+      "ci_hi_usd": 18725,
+      "enr_weighted_median_usd": 22256,
+      "ipw_adjusted_median_usd": 16253,
+      "ipw_shift_usd": -597,
+      "gini": 0.346
+    },
+    {
+      "state_code": "HI",
+      "state_name": "Hawaii",
+      "n": 44,
+      "median_usd": 16800,
+      "ci_lo_usd": 12500,
+      "ci_hi_usd": 22333,
+      "enr_weighted_median_usd": 28433,
+      "ipw_adjusted_median_usd": 13015,
+      "ipw_shift_usd": -3785,
+      "gini": 0.274
+    },
+    {
+      "state_code": "CA",
+      "state_name": "California",
+      "n": 859,
+      "median_usd": 16358,
+      "ci_lo_usd": 15486,
+      "ci_hi_usd": 17700,
+      "enr_weighted_median_usd": 22169,
+      "ipw_adjusted_median_usd": 15968,
+      "ipw_shift_usd": -390,
+      "gini": 0.388
+    },
+    {
+      "state_code": "NJ",
+      "state_name": "New Jersey",
+      "n": 175,
+      "median_usd": 16300,
+      "ci_lo_usd": 13490,
+      "ci_hi_usd": 18950,
+      "enr_weighted_median_usd": 19529,
+      "ipw_adjusted_median_usd": 13964,
+      "ipw_shift_usd": -2336,
+      "gini": 0.402
+    },
+    {
+      "state_code": "ME",
+      "state_name": "Maine",
+      "n": 33,
+      "median_usd": 16000,
+      "ci_lo_usd": 12500,
+      "ci_hi_usd": 22754,
+      "enr_weighted_median_usd": 20774,
+      "ipw_adjusted_median_usd": 16042,
+      "ipw_shift_usd": 42,
+      "gini": 0.401
+    },
+    {
+      "state_code": "VA",
+      "state_name": "Virginia",
+      "n": 207,
+      "median_usd": 14900,
+      "ci_lo_usd": 13496,
+      "ci_hi_usd": 16610,
+      "enr_weighted_median_usd": 18122,
+      "ipw_adjusted_median_usd": 14039,
+      "ipw_shift_usd": -861,
+      "gini": 0.328
+    },
+    {
+      "state_code": "WA",
+      "state_name": "Washington",
+      "n": 242,
+      "median_usd": 14795,
+      "ci_lo_usd": 13495,
+      "ci_hi_usd": 15950,
+      "enr_weighted_median_usd": 17777,
+      "ipw_adjusted_median_usd": 14830,
+      "ipw_shift_usd": 35,
+      "gini": 0.343
+    },
+    {
+      "state_code": "NH",
+      "state_name": "New Hampshire",
+      "n": 47,
+      "median_usd": 14250,
+      "ci_lo_usd": 9120,
+      "ci_hi_usd": 18663,
+      "enr_weighted_median_usd": 18146,
+      "ipw_adjusted_median_usd": 9411,
+      "ipw_shift_usd": -4839,
+      "gini": 0.423
+    },
+    {
+      "state_code": "GA",
+      "state_name": "Georgia",
+      "n": 200,
+      "median_usd": 13988,
+      "ci_lo_usd": 13067,
+      "ci_hi_usd": 15917,
+      "enr_weighted_median_usd": 18689,
+      "ipw_adjusted_median_usd": 13709,
+      "ipw_shift_usd": -279,
+      "gini": 0.322
+    },
+    {
+      "state_code": "AZ",
+      "state_name": "Arizona",
+      "n": 87,
+      "median_usd": 13728,
+      "ci_lo_usd": 11280,
+      "ci_hi_usd": 15450,
+      "enr_weighted_median_usd": 15409,
+      "ipw_adjusted_median_usd": 13777,
+      "ipw_shift_usd": 49,
+      "gini": 0.295
+    }
+  ],
+  "bottom_states_ci_ipw": [
+    {
+      "state_code": "MI",
+      "state_name": "Michigan",
+      "n": 196,
+      "median_usd": 8200,
+      "ci_lo_usd": 7800,
+      "ci_hi_usd": 8708,
+      "enr_weighted_median_usd": 10101,
+      "ipw_adjusted_median_usd": 7796,
+      "ipw_shift_usd": -404,
+      "gini": 0.334
+    },
+    {
+      "state_code": "LA",
+      "state_name": "Louisiana",
+      "n": 127,
+      "median_usd": 7900,
+      "ci_lo_usd": 7200,
+      "ci_hi_usd": 8475,
+      "enr_weighted_median_usd": 8594,
+      "ipw_adjusted_median_usd": 7858,
+      "ipw_shift_usd": -42,
+      "gini": 0.266
+    },
+    {
+      "state_code": "ID",
+      "state_name": "Idaho",
+      "n": 41,
+      "median_usd": 7425,
+      "ci_lo_usd": 6000,
+      "ci_hi_usd": 8250,
+      "enr_weighted_median_usd": 8500,
+      "ipw_adjusted_median_usd": 7362,
+      "ipw_shift_usd": -63,
+      "gini": 0.311
+    },
+    {
+      "state_code": "MS",
+      "state_name": "Mississippi",
+      "n": 54,
+      "median_usd": 7126,
+      "ci_lo_usd": 6539,
+      "ci_hi_usd": 7595,
+      "enr_weighted_median_usd": 7668,
+      "ipw_adjusted_median_usd": 6766,
+      "ipw_shift_usd": -360,
+      "gini": 0.203
+    },
+    {
+      "state_code": "KS",
+      "state_name": "Kansas",
+      "n": 42,
+      "median_usd": 7108,
+      "ci_lo_usd": 6232,
+      "ci_hi_usd": 8499,
+      "enr_weighted_median_usd": 9120,
+      "ipw_adjusted_median_usd": 6795,
+      "ipw_shift_usd": -312,
+      "gini": 0.332
+    },
+    {
+      "state_code": "MN",
+      "state_name": "Minnesota",
+      "n": 155,
+      "median_usd": 6716,
+      "ci_lo_usd": 6350,
+      "ci_hi_usd": 7586,
+      "enr_weighted_median_usd": 8983,
+      "ipw_adjusted_median_usd": 6300,
+      "ipw_shift_usd": -416,
+      "gini": 0.412
+    },
+    {
+      "state_code": "SD",
+      "state_name": "South Dakota",
+      "n": 16,
+      "median_usd": 6675,
+      "ci_lo_usd": 5475,
+      "ci_hi_usd": 8168,
+      "enr_weighted_median_usd": 9755,
+      "ipw_adjusted_median_usd": 6184,
+      "ipw_shift_usd": -491,
+      "gini": 0.182
+    },
+    {
+      "state_code": "WV",
+      "state_name": "West Virginia",
+      "n": 27,
+      "median_usd": 6600,
+      "ci_lo_usd": 6100,
+      "ci_hi_usd": 8370,
+      "enr_weighted_median_usd": 8070,
+      "ipw_adjusted_median_usd": 6197,
+      "ipw_shift_usd": -403,
+      "gini": 0.17
+    },
+    {
+      "state_code": "WI",
+      "state_name": "Wisconsin",
+      "n": 200,
+      "median_usd": 6150,
+      "ci_lo_usd": 5830,
+      "ci_hi_usd": 6900,
+      "enr_weighted_median_usd": 8566,
+      "ipw_adjusted_median_usd": 5260,
+      "ipw_shift_usd": -890,
+      "gini": 0.309
+    },
+    {
+      "state_code": "NE",
+      "state_name": "Nebraska",
+      "n": 50,
+      "median_usd": 5750,
+      "ci_lo_usd": 4654,
+      "ci_hi_usd": 7164,
+      "enr_weighted_median_usd": 7612,
+      "ipw_adjusted_median_usd": 4830,
+      "ipw_shift_usd": -920,
+      "gini": 0.299
+    }
+  ]
+}

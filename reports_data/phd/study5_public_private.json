@@ -1,0 +1,2549 @@
+{
+  "generated_at": "2026-12-29 17:01:42",
+  "elapsed_sec": 15.66,
+  "sources": {
+    "ccd": "NCES Common Core of Data (CCD) SY 2025-26 (released 2026-07-29)",
+    "edge": "NCES EDGE SY 2025-26 School Locations & TIGER 2026 District Polygons (13,260 districts)",
+    "finance": "U.S. Census Bureau School System Finances (F-33) FY 2024 (elsec24t.txt)",
+    "irs_990": "IRS Form 990 nonprofit filings (2022-2024, CPI-U adjusted to constant 2024 USD)",
+    "tuition": "PrivateSchool.org primary-source verified 2026-27 tuition & profile database"
+  },
+  "panel1_ratio_gap": {
+    "overall": {
+      "segment": "All Matched Day Private Schools",
+      "n": 21717,
+      "priv_median": 9.7,
+      "priv_ci": [
+        9.6,
+        9.8
+      ],
+      "pub_median": 14.5,
+      "pub_ci": [
+        14.4,
+        14.5
+      ],
+      "median_diff": -5.0,
+      "diff_ci": [
+        -5.1,
+        -5.0
+      ],
+      "median_pct_diff": -34.9,
+      "pct_smaller_than_zoned_public": 81.7,
+      "pct_smaller_ci": [
+        81.18,
+        82.21
+      ],
+      "enr_weighted_priv_median": 11.8,
+      "enr_weighted_pub_median": 14.6,
+      "enr_weighted_diff_median": -3.2,
+      "wilcoxon_p": 0.0
+    },
+    "by_sector": [
+      {
+        "segment": "Learning Differences",
+        "n": 1595,
+        "priv_median": 5.7,
+        "priv_ci": [
+          5.5,
+          6.0
+        ],
+        "pub_median": 13.9,
+        "pub_ci": [
+          13.7,
+          14.1
+        ],
+        "median_diff": -8.1,
+        "diff_ci": [
+          -8.3,
+          -7.9
+        ],
+        "median_pct_diff": -59.7,
+        "pct_smaller_than_zoned_public": 98.5,
+        "pct_smaller_ci": [
+          97.77,
+          98.99
+        ],
+        "enr_weighted_priv_median": 6.1,
+        "enr_weighted_pub_median": 13.7,
+        "enr_weighted_diff_median": -7.5,
+        "wilcoxon_p": 3.728e-254
+      },
+      {
+        "segment": "Nonsectarian Independent",
+        "n": 5139,
+        "priv_median": 7.2,
+        "priv_ci": [
+          7.1,
+          7.4
+        ],
+        "pub_median": 15.0,
+        "pub_ci": [
+          14.8,
+          15.1
+        ],
+        "median_diff": -7.4,
+        "diff_ci": [
+          -7.6,
+          -7.2
+        ],
+        "median_pct_diff": -50.8,
+        "pct_smaller_than_zoned_public": 91.4,
+        "pct_smaller_ci": [
+          90.6,
+          92.14
+        ],
+        "enr_weighted_priv_median": 8.2,
+        "enr_weighted_pub_median": 14.8,
+        "enr_weighted_diff_median": -6.1,
+        "wilcoxon_p": 0.0
+      },
+      {
+        "segment": "Episcopal",
+        "n": 245,
+        "priv_median": 7.9,
+        "priv_ci": [
+          7.5,
+          8.1
+        ],
+        "pub_median": 14.3,
+        "pub_ci": [
+          13.9,
+          14.7
+        ],
+        "median_diff": -6.9,
+        "diff_ci": [
+          -7.3,
+          -6.2
+        ],
+        "median_pct_diff": -46.8,
+        "pct_smaller_than_zoned_public": 96.73,
+        "pct_smaller_ci": [
+          93.69,
+          98.34
+        ],
+        "enr_weighted_priv_median": 8.34,
+        "enr_weighted_pub_median": 14.53,
+        "enr_weighted_diff_median": -6.6,
+        "wilcoxon_p": 3.194e-38
+      },
+      {
+        "segment": "Jewish",
+        "n": 780,
+        "priv_median": 7.3,
+        "priv_ci": [
+          7.0,
+          7.6
+        ],
+        "pub_median": 11.9,
+        "pub_ci": [
+          11.9,
+          12.1
+        ],
+        "median_diff": -5.0,
+        "diff_ci": [
+          -5.4,
+          -4.6
+        ],
+        "median_pct_diff": -41.2,
+        "pct_smaller_than_zoned_public": 77.18,
+        "pct_smaller_ci": [
+          74.11,
+          79.99
+        ],
+        "enr_weighted_priv_median": 10.3,
+        "enr_weighted_pub_median": 11.9,
+        "enr_weighted_diff_median": -1.7,
+        "wilcoxon_p": 4.253e-58
+      },
+      {
+        "segment": "Other Religious",
+        "n": 507,
+        "priv_median": 8.1,
+        "priv_ci": [
+          7.8,
+          8.5
+        ],
+        "pub_median": 14.3,
+        "pub_ci": [
+          14.0,
+          14.9
+        ],
+        "median_diff": -6.4,
+        "diff_ci": [
+          -6.8,
+          -6.1
+        ],
+        "median_pct_diff": -44.8,
+        "pct_smaller_than_zoned_public": 91.52,
+        "pct_smaller_ci": [
+          88.77,
+          93.64
+        ],
+        "enr_weighted_priv_median": 9.5,
+        "enr_weighted_pub_median": 14.8,
+        "enr_weighted_diff_median": -4.8,
+        "wilcoxon_p": 1.273e-69
+      },
+      {
+        "segment": "Other Christian / Protestant",
+        "n": 7238,
+        "priv_median": 10.3,
+        "priv_ci": [
+          10.2,
+          10.4
+        ],
+        "pub_median": 14.7,
+        "pub_ci": [
+          14.6,
+          14.8
+        ],
+        "median_diff": -4.7,
+        "diff_ci": [
+          -4.8,
+          -4.5
+        ],
+        "median_pct_diff": -31.2,
+        "pct_smaller_than_zoned_public": 80.4,
+        "pct_smaller_ci": [
+          79.46,
+          81.29
+        ],
+        "enr_weighted_priv_median": 12.0,
+        "enr_weighted_pub_median": 15.3,
+        "enr_weighted_diff_median": -3.3,
+        "wilcoxon_p": 0.0
+      },
+      {
+        "segment": "Lutheran",
+        "n": 1131,
+        "priv_median": 11.5,
+        "priv_ci": [
+          11.2,
+          11.8
+        ],
+        "pub_median": 14.6,
+        "pub_ci": [
+          14.4,
+          14.8
+        ],
+        "median_diff": -3.1,
+        "diff_ci": [
+          -3.5,
+          -2.8
+        ],
+        "median_pct_diff": -21.7,
+        "pct_smaller_than_zoned_public": 76.48,
+        "pct_smaller_ci": [
+          73.92,
+          78.86
+        ],
+        "enr_weighted_priv_median": 13.5,
+        "enr_weighted_pub_median": 15.0,
+        "enr_weighted_diff_median": -1.8,
+        "wilcoxon_p": 4e-92
+      },
+      {
+        "segment": "Catholic",
+        "n": 5082,
+        "priv_median": 12.5,
+        "priv_ci": [
+          12.3,
+          12.6
+        ],
+        "pub_median": 14.2,
+        "pub_ci": [
+          14.1,
+          14.2
+        ],
+        "median_diff": -2.2,
+        "diff_ci": [
+          -2.4,
+          -2.0
+        ],
+        "median_pct_diff": -15.0,
+        "pct_smaller_than_zoned_public": 68.61,
+        "pct_smaller_ci": [
+          67.33,
+          69.88
+        ],
+        "enr_weighted_priv_median": 13.5,
+        "enr_weighted_pub_median": 14.3,
+        "enr_weighted_diff_median": -1.2,
+        "wilcoxon_p": 3.106e-220
+      }
+    ],
+    "by_grade_band": [
+      {
+        "segment": "Elementary / K-8",
+        "n": 10426,
+        "priv_median": 11.0,
+        "priv_ci": [
+          10.9,
+          11.1
+        ],
+        "pub_median": 14.4,
+        "pub_ci": [
+          14.3,
+          14.5
+        ],
+        "median_diff": -3.8,
+        "diff_ci": [
+          -4.0,
+          -3.7
+        ],
+        "median_pct_diff": -26.2,
+        "pct_smaller_than_zoned_public": 74.61,
+        "pct_smaller_ci": [
+          73.77,
+          75.44
+        ],
+        "enr_weighted_priv_median": 12.6,
+        "enr_weighted_pub_median": 14.6,
+        "enr_weighted_diff_median": -2.5,
+        "wilcoxon_p": 0.0
+      },
+      {
+        "segment": "K-12 / PreK-12",
+        "n": 6245,
+        "priv_median": 8.8,
+        "priv_ci": [
+          8.7,
+          8.9
+        ],
+        "pub_median": 14.7,
+        "pub_ci": [
+          14.6,
+          14.8
+        ],
+        "median_diff": -5.8,
+        "diff_ci": [
+          -5.9,
+          -5.6
+        ],
+        "median_pct_diff": -40.1,
+        "pct_smaller_than_zoned_public": 89.77,
+        "pct_smaller_ci": [
+          88.99,
+          90.5
+        ],
+        "enr_weighted_priv_median": 10.6,
+        "enr_weighted_pub_median": 14.7,
+        "enr_weighted_diff_median": -4.1,
+        "wilcoxon_p": 0.0
+      },
+      {
+        "segment": "High School (6-12 / 9-12)",
+        "n": 2194,
+        "priv_median": 9.7,
+        "priv_ci": [
+          9.3,
+          10.0
+        ],
+        "pub_median": 14.1,
+        "pub_ci": [
+          13.9,
+          14.2
+        ],
+        "median_diff": -4.8,
+        "diff_ci": [
+          -5.1,
+          -4.5
+        ],
+        "median_pct_diff": -33.4,
+        "pct_smaller_than_zoned_public": 81.63,
+        "pct_smaller_ci": [
+          79.96,
+          83.2
+        ],
+        "enr_weighted_priv_median": 12.6,
+        "enr_weighted_pub_median": 14.5,
+        "enr_weighted_diff_median": -2.1,
+        "wilcoxon_p": 3.221e-215
+      }
+    ],
+    "by_locale": [
+      {
+        "segment": "City",
+        "n": 7578,
+        "priv_median": 9.5,
+        "priv_ci": [
+          9.4,
+          9.7
+        ],
+        "pub_median": 14.9,
+        "pub_ci": [
+          14.8,
+          15.0
+        ],
+        "median_diff": -5.4,
+        "diff_ci": [
+          -5.5,
+          -5.2
+        ],
+        "median_pct_diff": -36.6,
+        "pct_smaller_than_zoned_public": 83.44,
+        "pct_smaller_ci": [
+          82.59,
+          84.26
+        ],
+        "enr_weighted_priv_median": 11.7,
+        "enr_weighted_pub_median": 14.7,
+        "enr_weighted_diff_median": -3.3,
+        "wilcoxon_p": 0.0
+      },
+      {
+        "segment": "Suburb",
+        "n": 7922,
+        "priv_median": 9.5,
+        "priv_ci": [
+          9.3,
+          9.6
+        ],
+        "pub_median": 14.8,
+        "pub_ci": [
+          14.6,
+          14.8
+        ],
+        "median_diff": -5.4,
+        "diff_ci": [
+          -5.6,
+          -5.3
+        ],
+        "median_pct_diff": -37.1,
+        "pct_smaller_than_zoned_public": 84.04,
+        "pct_smaller_ci": [
+          83.22,
+          84.83
+        ],
+        "enr_weighted_priv_median": 12.0,
+        "enr_weighted_pub_median": 14.8,
+        "enr_weighted_diff_median": -3.1,
+        "wilcoxon_p": 0.0
+      },
+      {
+        "segment": "Town",
+        "n": 1795,
+        "priv_median": 9.6,
+        "priv_ci": [
+          9.4,
+          9.8
+        ],
+        "pub_median": 14.4,
+        "pub_ci": [
+          14.2,
+          14.5
+        ],
+        "median_diff": -5.0,
+        "diff_ci": [
+          -5.2,
+          -4.7
+        ],
+        "median_pct_diff": -34.2,
+        "pct_smaller_than_zoned_public": 86.46,
+        "pct_smaller_ci": [
+          84.8,
+          87.97
+        ],
+        "enr_weighted_priv_median": 11.3,
+        "enr_weighted_pub_median": 14.4,
+        "enr_weighted_diff_median": -3.3,
+        "wilcoxon_p": 1.568e-223
+      },
+      {
+        "segment": "Rural",
+        "n": 4245,
+        "priv_median": 10.1,
+        "priv_ci": [
+          10.0,
+          10.3
+        ],
+        "pub_median": 13.7,
+        "pub_ci": [
+          13.6,
+          13.8
+        ],
+        "median_diff": -3.8,
+        "diff_ci": [
+          -4.0,
+          -3.6
+        ],
+        "median_pct_diff": -27.6,
+        "pct_smaller_than_zoned_public": 72.46,
+        "pct_smaller_ci": [
+          71.1,
+          73.78
+        ],
+        "enr_weighted_priv_median": 11.3,
+        "enr_weighted_pub_median": 14.0,
+        "enr_weighted_diff_median": -3.0,
+        "wilcoxon_p": 1.058e-171
+      }
+    ]
+  },
+  "panel2_spending_audit": {
+    "all_verified_2026_27_day_sticker_vs_public": {
+      "n": 6824,
+      "median_sticker_usd": 11000,
+      "median_zoned_public_fy24_usd": 17243,
+      "median_ratio_sticker_to_pub": 0.672,
+      "n_sticker_le_pub": 4871,
+      "pct_sticker_le_pub": 71.38,
+      "pct_sticker_le_pub_ci": [
+        70.3,
+        72.44
+      ]
+    },
+    "three_way_990_overall": {
+      "segment": "All Nonprofit Day Schools (990 + Tuition + Exact District)",
+      "n": 1845,
+      "median_sticker_usd": 17640,
+      "median_net_tuition_rev_2024_usd": 17023,
+      "median_990_spend_2024_usd": 20022,
+      "median_990_spend_ci": [
+        18850,
+        21339
+      ],
+      "median_zoned_pub_spend_fy24_usd": 17482,
+      "median_ratio_sticker_to_pub": 1.015,
+      "median_ratio_990_to_pub": 1.154,
+      "pct_sticker_le_pub": 48.94,
+      "pct_sticker_le_pub_ci": [
+        46.67,
+        51.22
+      ],
+      "pct_990_spend_le_pub": 43.96,
+      "pct_990_spend_le_pub_ci": [
+        41.71,
+        46.23
+      ],
+      "n_flipped_from_below_sticker_to_above_990": 166,
+      "pct_of_apparent_below_that_flip_above_on_990": 18.4,
+      "n_flipped_below_on_990": 74
+    },
+    "three_way_by_sector": [
+      {
+        "segment": "Catholic",
+        "n": 70,
+        "median_sticker_usd": 11780,
+        "median_net_tuition_rev_2024_usd": 9134,
+        "median_990_spend_2024_usd": 13786,
+        "median_990_spend_ci": [
+          12193,
+          16207
+        ],
+        "median_zoned_pub_spend_fy24_usd": 19926,
+        "median_ratio_sticker_to_pub": 0.6,
+        "median_ratio_990_to_pub": 0.757,
+        "pct_sticker_le_pub": 81.43,
+        "pct_sticker_le_pub_ci": [
+          70.77,
+          88.81
+        ],
+        "pct_990_spend_le_pub": 71.43,
+        "pct_990_spend_le_pub_ci": [
+          59.95,
+          80.68
+        ],
+        "n_flipped_from_below_sticker_to_above_990": 10,
+        "pct_of_apparent_below_that_flip_above_on_990": 17.5,
+        "n_flipped_below_on_990": 3
+      },
+      {
+        "segment": "Other Christian / Protestant",
+        "n": 624,
+        "median_sticker_usd": 9900,
+        "median_net_tuition_rev_2024_usd": 8465,
+        "median_990_spend_2024_usd": 10110,
+        "median_990_spend_ci": [
+          9657,
+          10483
+        ],
+        "median_zoned_pub_spend_fy24_usd": 14988,
+        "median_ratio_sticker_to_pub": 0.678,
+        "median_ratio_990_to_pub": 0.676,
+        "pct_sticker_le_pub": 80.13,
+        "pct_sticker_le_pub_ci": [
+          76.82,
+          83.07
+        ],
+        "pct_990_spend_le_pub": 78.37,
+        "pct_990_spend_le_pub_ci": [
+          74.97,
+          81.42
+        ],
+        "n_flipped_from_below_sticker_to_above_990": 44,
+        "pct_of_apparent_below_that_flip_above_on_990": 8.8,
+        "n_flipped_below_on_990": 33
+      },
+      {
+        "segment": "Jewish",
+        "n": 63,
+        "median_sticker_usd": 28510,
+        "median_net_tuition_rev_2024_usd": 22078,
+        "median_990_spend_2024_usd": 31738,
+        "median_990_spend_ci": [
+          27866,
+          36309
+        ],
+        "median_zoned_pub_spend_fy24_usd": 24330,
+        "median_ratio_sticker_to_pub": 1.358,
+        "median_ratio_990_to_pub": 1.649,
+        "pct_sticker_le_pub": 33.33,
+        "pct_sticker_le_pub_ci": [
+          22.95,
+          45.63
+        ],
+        "pct_990_spend_le_pub": 22.22,
+        "pct_990_spend_le_pub_ci": [
+          13.73,
+          33.91
+        ],
+        "n_flipped_from_below_sticker_to_above_990": 10,
+        "pct_of_apparent_below_that_flip_above_on_990": 47.6,
+        "n_flipped_below_on_990": 3
+      },
+      {
+        "segment": "Episcopal",
+        "n": 37,
+        "median_sticker_usd": 24830,
+        "median_net_tuition_rev_2024_usd": 23210,
+        "median_990_spend_2024_usd": 26830,
+        "median_990_spend_ci": [
+          18306,
+          38634
+        ],
+        "median_zoned_pub_spend_fy24_usd": 14518,
+        "median_ratio_sticker_to_pub": 1.44,
+        "median_ratio_990_to_pub": 1.631,
+        "pct_sticker_le_pub": 21.62,
+        "pct_sticker_le_pub_ci": [
+          11.39,
+          37.2
+        ],
+        "pct_990_spend_le_pub": 13.51,
+        "pct_990_spend_le_pub_ci": [
+          5.91,
+          27.98
+        ],
+        "n_flipped_from_below_sticker_to_above_990": 5,
+        "pct_of_apparent_below_that_flip_above_on_990": 62.5,
+        "n_flipped_below_on_990": 2
+      },
+      {
+        "segment": "Nonsectarian Independent",
+        "n": 891,
+        "median_sticker_usd": 26950,
+        "median_net_tuition_rev_2024_usd": 26352,
+        "median_990_spend_2024_usd": 30630,
+        "median_990_spend_ci": [
+          28865,
+          32537
+        ],
+        "median_zoned_pub_spend_fy24_usd": 19699,
+        "median_ratio_sticker_to_pub": 1.393,
+        "median_ratio_990_to_pub": 1.575,
+        "pct_sticker_le_pub": 30.53,
+        "pct_sticker_le_pub_ci": [
+          27.59,
+          33.63
+        ],
+        "pct_990_spend_le_pub": 24.02,
+        "pct_990_spend_le_pub_ci": [
+          21.33,
+          26.93
+        ],
+        "n_flipped_from_below_sticker_to_above_990": 88,
+        "pct_of_apparent_below_that_flip_above_on_990": 32.4,
+        "n_flipped_below_on_990": 30
+      },
+      {
+        "segment": "Learning Differences",
+        "n": 107,
+        "median_sticker_usd": 32000,
+        "median_net_tuition_rev_2024_usd": 29999,
+        "median_990_spend_2024_usd": 37646,
+        "median_990_spend_ci": [
+          32413,
+          40963
+        ],
+        "median_zoned_pub_spend_fy24_usd": 16217,
+        "median_ratio_sticker_to_pub": 2.048,
+        "median_ratio_990_to_pub": 2.138,
+        "pct_sticker_le_pub": 9.35,
+        "pct_sticker_le_pub_ci": [
+          5.16,
+          16.35
+        ],
+        "pct_990_spend_le_pub": 8.41,
+        "pct_990_spend_le_pub_ci": [
+          4.49,
+          15.22
+        ],
+        "n_flipped_from_below_sticker_to_above_990": 4,
+        "pct_of_apparent_below_that_flip_above_on_990": 40.0,
+        "n_flipped_below_on_990": 3
+      }
+    ],
+    "three_way_by_tuition_tier": [
+      {
+        "segment": "Under $15,000 sticker",
+        "n": 781,
+        "median_sticker_usd": 9500,
+        "median_net_tuition_rev_2024_usd": 8428,
+        "median_990_spend_2024_usd": 10155,
+        "median_990_spend_ci": [
+          9819,
+          10505
+        ],
+        "median_zoned_pub_spend_fy24_usd": 15140,
+        "median_ratio_sticker_to_pub": 0.616,
+        "median_ratio_990_to_pub": 0.654,
+        "pct_sticker_le_pub": 92.7,
+        "pct_sticker_le_pub_ci": [
+          90.66,
+          94.32
+        ],
+        "pct_990_spend_le_pub": 81.69,
+        "pct_990_spend_le_pub_ci": [
+          78.82,
+          84.25
+        ],
+        "n_flipped_from_below_sticker_to_above_990": 105,
+        "pct_of_apparent_below_that_flip_above_on_990": 14.5,
+        "n_flipped_below_on_990": 19
+      },
+      {
+        "segment": "$15,000\u2013$29,999 sticker",
+        "n": 541,
+        "median_sticker_usd": 20950,
+        "median_net_tuition_rev_2024_usd": 19177,
+        "median_990_spend_2024_usd": 23019,
+        "median_990_spend_ci": [
+          21927,
+          23846
+        ],
+        "median_zoned_pub_spend_fy24_usd": 17522,
+        "median_ratio_sticker_to_pub": 1.175,
+        "median_ratio_990_to_pub": 1.288,
+        "pct_sticker_le_pub": 31.42,
+        "pct_sticker_le_pub_ci": [
+          27.65,
+          35.45
+        ],
+        "pct_990_spend_le_pub": 29.02,
+        "pct_990_spend_le_pub_ci": [
+          25.35,
+          32.98
+        ],
+        "n_flipped_from_below_sticker_to_above_990": 57,
+        "pct_of_apparent_below_that_flip_above_on_990": 33.5,
+        "n_flipped_below_on_990": 44
+      },
+      {
+        "segment": "$30,000\u2013$44,999 sticker",
+        "n": 296,
+        "median_sticker_usd": 36445,
+        "median_net_tuition_rev_2024_usd": 33504,
+        "median_990_spend_2024_usd": 39027,
+        "median_990_spend_ci": [
+          38084,
+          40509
+        ],
+        "median_zoned_pub_spend_fy24_usd": 20072,
+        "median_ratio_sticker_to_pub": 1.812,
+        "median_ratio_990_to_pub": 1.954,
+        "pct_sticker_le_pub": 3.04,
+        "pct_sticker_le_pub_ci": [
+          1.61,
+          5.68
+        ],
+        "pct_990_spend_le_pub": 4.39,
+        "pct_990_spend_le_pub_ci": [
+          2.58,
+          7.37
+        ],
+        "n_flipped_from_below_sticker_to_above_990": 4,
+        "pct_of_apparent_below_that_flip_above_on_990": 44.4,
+        "n_flipped_below_on_990": 8
+      },
+      {
+        "segment": "$45,000+ sticker",
+        "n": 227,
+        "median_sticker_usd": 52950,
+        "median_net_tuition_rev_2024_usd": 49145,
+        "median_990_spend_2024_usd": 58101,
+        "median_990_spend_ci": [
+          55941,
+          60027
+        ],
+        "median_zoned_pub_spend_fy24_usd": 25643,
+        "median_ratio_sticker_to_pub": 2.071,
+        "median_ratio_990_to_pub": 2.264,
+        "pct_sticker_le_pub": 0.0,
+        "pct_sticker_le_pub_ci": [
+          0.0,
+          1.66
+        ],
+        "pct_990_spend_le_pub": 1.32,
+        "pct_990_spend_le_pub_ci": [
+          0.45,
+          3.81
+        ],
+        "n_flipped_from_below_sticker_to_above_990": 0,
+        "pct_of_apparent_below_that_flip_above_on_990": 0.0,
+        "n_flipped_below_on_990": 3
+      }
+    ],
+    "three_way_by_public_quartile": [
+      {
+        "segment": "Low-Spend Public Districts (<$14,124)",
+        "n": 461,
+        "median_sticker_usd": 12093,
+        "median_net_tuition_rev_2024_usd": 10690,
+        "median_990_spend_2024_usd": 12536,
+        "median_990_spend_ci": [
+          11787,
+          13674
+        ],
+        "median_zoned_pub_spend_fy24_usd": 12564,
+        "median_ratio_sticker_to_pub": 0.977,
+        "median_ratio_990_to_pub": 1.018,
+        "pct_sticker_le_pub": 52.06,
+        "pct_sticker_le_pub_ci": [
+          47.5,
+          56.59
+        ],
+        "pct_990_spend_le_pub": 49.02,
+        "pct_990_spend_le_pub_ci": [
+          44.49,
+          53.58
+        ],
+        "n_flipped_from_below_sticker_to_above_990": 43,
+        "pct_of_apparent_below_that_flip_above_on_990": 17.9,
+        "n_flipped_below_on_990": 29
+      },
+      {
+        "segment": "Lower-Mid Public Districts ($14,124\u2013$17,482)",
+        "n": 461,
+        "median_sticker_usd": 13700,
+        "median_net_tuition_rev_2024_usd": 13537,
+        "median_990_spend_2024_usd": 15390,
+        "median_990_spend_ci": [
+          13812,
+          17457
+        ],
+        "median_zoned_pub_spend_fy24_usd": 15541,
+        "median_ratio_sticker_to_pub": 0.887,
+        "median_ratio_990_to_pub": 0.995,
+        "pct_sticker_le_pub": 58.13,
+        "pct_sticker_le_pub_ci": [
+          53.58,
+          62.55
+        ],
+        "pct_990_spend_le_pub": 50.11,
+        "pct_990_spend_le_pub_ci": [
+          45.56,
+          54.65
+        ],
+        "n_flipped_from_below_sticker_to_above_990": 53,
+        "pct_of_apparent_below_that_flip_above_on_990": 19.8,
+        "n_flipped_below_on_990": 16
+      },
+      {
+        "segment": "Upper-Mid Public Districts ($17,482\u2013$22,477)",
+        "n": 460,
+        "median_sticker_usd": 19840,
+        "median_net_tuition_rev_2024_usd": 19244,
+        "median_990_spend_2024_usd": 23188,
+        "median_990_spend_ci": [
+          20144,
+          25215
+        ],
+        "median_zoned_pub_spend_fy24_usd": 19686,
+        "median_ratio_sticker_to_pub": 1.011,
+        "median_ratio_990_to_pub": 1.159,
+        "pct_sticker_le_pub": 49.35,
+        "pct_sticker_le_pub_ci": [
+          44.8,
+          53.9
+        ],
+        "pct_990_spend_le_pub": 44.35,
+        "pct_990_spend_le_pub_ci": [
+          39.87,
+          48.92
+        ],
+        "n_flipped_from_below_sticker_to_above_990": 37,
+        "pct_of_apparent_below_that_flip_above_on_990": 16.3,
+        "n_flipped_below_on_990": 14
+      },
+      {
+        "segment": "High-Spend Public Districts (>=$22,477)",
+        "n": 463,
+        "median_sticker_usd": 35300,
+        "median_net_tuition_rev_2024_usd": 33092,
+        "median_990_spend_2024_usd": 40650,
+        "median_990_spend_ci": [
+          37490,
+          43683
+        ],
+        "median_zoned_pub_spend_fy24_usd": 25797,
+        "median_ratio_sticker_to_pub": 1.292,
+        "median_ratio_990_to_pub": 1.456,
+        "pct_sticker_le_pub": 36.29,
+        "pct_sticker_le_pub_ci": [
+          32.03,
+          40.76
+        ],
+        "pct_990_spend_le_pub": 32.4,
+        "pct_990_spend_le_pub_ci": [
+          28.29,
+          36.79
+        ],
+        "n_flipped_from_below_sticker_to_above_990": 33,
+        "pct_of_apparent_below_that_flip_above_on_990": 19.6,
+        "n_flipped_below_on_990": 15
+      }
+    ]
+  },
+  "panel3_metro_charter_competition": {
+    "n_metros_total": 144,
+    "n_metros_ols": 140,
+    "spearman_charter_vs_private_share": {
+      "rho": -0.0666,
+      "p": 0.4278
+    },
+    "spearman_public_spend_vs_private_share": {
+      "rho": 0.1745,
+      "p": 0.0365
+    },
+    "spearman_public_ratio_vs_private_share": {
+      "rho": -0.0556,
+      "p": 0.5142
+    },
+    "metro_hc3_ols": {
+      "n": 140,
+      "k": 9,
+      "r2": 0.1422,
+      "adj_r2": 0.0898,
+      "coefs": {
+        "intercept": {
+          "beta": -102.19849,
+          "se_hc3": 30.06434,
+          "t": -3.399,
+          "p": 0.0009,
+          "ci_lo": -161.67293,
+          "ci_hi": -42.72405
+        },
+        "charter_share_10pp": {
+          "beta": -0.20815,
+          "se_hc3": 0.61389,
+          "t": -0.339,
+          "p": 0.7351,
+          "ci_lo": -1.42256,
+          "ci_hi": 1.00627
+        },
+        "log_public_spending": {
+          "beta": 8.47057,
+          "se_hc3": 2.7249,
+          "t": 3.109,
+          "p": 0.0023,
+          "ci_lo": 3.08007,
+          "ci_hi": 13.86107
+        },
+        "public_median_ratio": {
+          "beta": -0.0151,
+          "se_hc3": 0.22316,
+          "t": -0.068,
+          "p": 0.9461,
+          "ci_lo": -0.45657,
+          "ci_hi": 0.42636
+        },
+        "log_acs_income": {
+          "beta": 2.74628,
+          "se_hc3": 2.79968,
+          "t": 0.981,
+          "p": 0.3284,
+          "ci_lo": -2.79216,
+          "ci_hi": 8.28471
+        },
+        "universal_esa_state": {
+          "beta": 2.83668,
+          "se_hc3": 1.13945,
+          "t": 2.49,
+          "p": 0.014,
+          "ci_lo": 0.58257,
+          "ci_hi": 5.09079
+        },
+        "region_northeast": {
+          "beta": -2.87385,
+          "se_hc3": 1.74869,
+          "t": -1.643,
+          "p": 0.1027,
+          "ci_lo": -6.33317,
+          "ci_hi": 0.58547
+        },
+        "region_midwest": {
+          "beta": 1.17495,
+          "se_hc3": 0.97684,
+          "t": 1.203,
+          "p": 0.2312,
+          "ci_lo": -0.75747,
+          "ci_hi": 3.10738
+        },
+        "region_west": {
+          "beta": -1.82677,
+          "se_hc3": 1.35397,
+          "t": -1.349,
+          "p": 0.1796,
+          "ci_lo": -4.50525,
+          "ci_hi": 0.85171
+        }
+      }
+    },
+    "top_15_private_share_metros": [
+      {
+        "metro_slug": "wisconsin/milwaukee",
+        "city_name": "Milwaukee",
+        "state_code": "WI",
+        "census_region": "Midwest",
+        "universal_esa_state": 0,
+        "radius_miles": 18.0,
+        "public_schools": 325,
+        "charter_schools": 48,
+        "charter_share_of_public_pct": 14.77,
+        "public_districts": 46,
+        "public_enrollment": 159557,
+        "public_median_ratio": 14.9,
+        "primary_district_name": "Milwaukee School District",
+        "primary_district_spending_fy24": 20815,
+        "metro_weighted_spending_fy24": 17361,
+        "private_schools_in_radius": 182,
+        "private_enrollment_in_radius": 52235,
+        "private_share_pct": 24.7,
+        "acs_private_k12_share": 20.3,
+        "acs_median_income": 78218,
+        "verified_2026_27_day_n": 41,
+        "private_day_median_tuition_2026_27": 7875,
+        "private_median_ratio": 13.4,
+        "ratio_gap_priv_minus_pub": -1.5
+      },
+      {
+        "metro_slug": "louisiana/new-orleans",
+        "city_name": "New Orleans",
+        "state_code": "LA",
+        "census_region": "South",
+        "universal_esa_state": 1,
+        "radius_miles": 18.0,
+        "public_schools": 158,
+        "charter_schools": 78,
+        "charter_share_of_public_pct": 49.37,
+        "public_districts": 70,
+        "public_enrollment": 103727,
+        "public_median_ratio": 13.1,
+        "primary_district_name": "Orleans Parish School District",
+        "primary_district_spending_fy24": 50343,
+        "metro_weighted_spending_fy24": 16480,
+        "private_schools_in_radius": 93,
+        "private_enrollment_in_radius": 27687,
+        "private_share_pct": 21.1,
+        "acs_private_k12_share": 23.5,
+        "acs_median_income": 62655,
+        "verified_2026_27_day_n": 42,
+        "private_day_median_tuition_2026_27": 11825,
+        "private_median_ratio": 10.6,
+        "ratio_gap_priv_minus_pub": -2.5
+      },
+      {
+        "metro_slug": "ohio/cleveland",
+        "city_name": "Cleveland",
+        "state_code": "OH",
+        "census_region": "Midwest",
+        "universal_esa_state": 1,
+        "radius_miles": 18.0,
+        "public_schools": 383,
+        "charter_schools": 75,
+        "charter_share_of_public_pct": 19.58,
+        "public_districts": 118,
+        "public_enrollment": 171472,
+        "public_median_ratio": 16.0,
+        "primary_district_name": "Cleveland Municipal School District",
+        "primary_district_spending_fy24": 24642,
+        "metro_weighted_spending_fy24": 19925,
+        "private_schools_in_radius": 129,
+        "private_enrollment_in_radius": 42905,
+        "private_share_pct": 20.0,
+        "acs_private_k12_share": 19.2,
+        "acs_median_income": 70678,
+        "verified_2026_27_day_n": 52,
+        "private_day_median_tuition_2026_27": 7458,
+        "private_median_ratio": 13.1,
+        "ratio_gap_priv_minus_pub": -2.9
+      },
+      {
+        "metro_slug": "florida/miami",
+        "city_name": "Miami",
+        "state_code": "FL",
+        "census_region": "South",
+        "universal_esa_state": 1,
+        "radius_miles": 17.0,
+        "public_schools": 460,
+        "charter_schools": 145,
+        "charter_share_of_public_pct": 31.52,
+        "public_districts": 2,
+        "public_enrollment": 301136,
+        "public_median_ratio": 17.4,
+        "primary_district_name": "Dade County School District",
+        "primary_district_spending_fy24": 13931,
+        "metro_weighted_spending_fy24": 13902,
+        "private_schools_in_radius": 450,
+        "private_enrollment_in_radius": 74975,
+        "private_share_pct": 19.9,
+        "acs_private_k12_share": 14.9,
+        "acs_median_income": 71352,
+        "verified_2026_27_day_n": 54,
+        "private_day_median_tuition_2026_27": 16895,
+        "private_median_ratio": 10.3,
+        "ratio_gap_priv_minus_pub": -7.1
+      },
+      {
+        "metro_slug": "florida/fort-lauderdale",
+        "city_name": "Fort Lauderdale",
+        "state_code": "FL",
+        "census_region": "South",
+        "universal_esa_state": 1,
+        "radius_miles": 16.0,
+        "public_schools": 338,
+        "charter_schools": 94,
+        "charter_share_of_public_pct": 27.81,
+        "public_districts": 3,
+        "public_enrollment": 237520,
+        "public_median_ratio": 18.2,
+        "primary_district_name": "Broward County School District",
+        "primary_district_spending_fy24": 13412,
+        "metro_weighted_spending_fy24": 13530,
+        "private_schools_in_radius": 283,
+        "private_enrollment_in_radius": 58568,
+        "private_share_pct": 19.8,
+        "acs_private_k12_share": 16.2,
+        "acs_median_income": 76527,
+        "verified_2026_27_day_n": 45,
+        "private_day_median_tuition_2026_27": 12320,
+        "private_median_ratio": 9.9,
+        "ratio_gap_priv_minus_pub": -8.3
+      },
+      {
+        "metro_slug": "hawaii/honolulu",
+        "city_name": "Honolulu",
+        "state_code": "HI",
+        "census_region": "West",
+        "universal_esa_state": 0,
+        "radius_miles": 15.0,
+        "public_schools": 154,
+        "charter_schools": 15,
+        "charter_share_of_public_pct": 9.74,
+        "public_districts": 1,
+        "public_enrollment": 90777,
+        "public_median_ratio": 13.7,
+        "primary_district_name": "Hawaii Department of Education",
+        "primary_district_spending_fy24": 23878,
+        "metro_weighted_spending_fy24": 23878,
+        "private_schools_in_radius": 63,
+        "private_enrollment_in_radius": 22080,
+        "private_share_pct": 19.6,
+        "acs_private_k12_share": 22.3,
+        "acs_median_income": 106195,
+        "verified_2026_27_day_n": 29,
+        "private_day_median_tuition_2026_27": 14700,
+        "private_median_ratio": 10.6,
+        "ratio_gap_priv_minus_pub": -3.1
+      },
+      {
+        "metro_slug": "indiana/fort-wayne",
+        "city_name": "Fort Wayne",
+        "state_code": "IN",
+        "census_region": "Midwest",
+        "universal_esa_state": 1,
+        "radius_miles": 16.0,
+        "public_schools": 95,
+        "charter_schools": 4,
+        "charter_share_of_public_pct": 4.21,
+        "public_districts": 12,
+        "public_enrollment": 56986,
+        "public_median_ratio": 14.7,
+        "primary_district_name": "Fort Wayne Community Schools",
+        "primary_district_spending_fy24": 14349,
+        "metro_weighted_spending_fy24": 13134,
+        "private_schools_in_radius": 63,
+        "private_enrollment_in_radius": 13877,
+        "private_share_pct": 19.6,
+        "acs_private_k12_share": 21.7,
+        "acs_median_income": 71213,
+        "verified_2026_27_day_n": 12,
+        "private_day_median_tuition_2026_27": 8778,
+        "private_median_ratio": 13.0,
+        "ratio_gap_priv_minus_pub": -1.7
+      },
+      {
+        "metro_slug": "ohio/cincinnati",
+        "city_name": "Cincinnati",
+        "state_code": "OH",
+        "census_region": "Midwest",
+        "universal_esa_state": 1,
+        "radius_miles": 18.0,
+        "public_schools": 326,
+        "charter_schools": 25,
+        "charter_share_of_public_pct": 7.67,
+        "public_districts": 67,
+        "public_enrollment": 190991,
+        "public_median_ratio": 16.6,
+        "primary_district_name": "Cincinnati City School District",
+        "primary_district_spending_fy24": 20236,
+        "metro_weighted_spending_fy24": 15471,
+        "private_schools_in_radius": 166,
+        "private_enrollment_in_radius": 46413,
+        "private_share_pct": 19.6,
+        "acs_private_k12_share": 18.7,
+        "acs_median_income": 81120,
+        "verified_2026_27_day_n": 73,
+        "private_day_median_tuition_2026_27": 8295,
+        "private_median_ratio": 12.0,
+        "ratio_gap_priv_minus_pub": -4.6
+      },
+      {
+        "metro_slug": "wisconsin/green-bay",
+        "city_name": "Green Bay",
+        "state_code": "WI",
+        "census_region": "Midwest",
+        "universal_esa_state": 0,
+        "radius_miles": 18.0,
+        "public_schools": 87,
+        "charter_schools": 5,
+        "charter_share_of_public_pct": 5.75,
+        "public_districts": 12,
+        "public_enrollment": 45750,
+        "public_median_ratio": 13.3,
+        "primary_district_name": "Green Bay Area School District",
+        "primary_district_spending_fy24": 17389,
+        "metro_weighted_spending_fy24": 15282,
+        "private_schools_in_radius": 38,
+        "private_enrollment_in_radius": 10997,
+        "private_share_pct": 19.4,
+        "acs_private_k12_share": null,
+        "acs_median_income": 79267,
+        "verified_2026_27_day_n": 19,
+        "private_day_median_tuition_2026_27": 5875,
+        "private_median_ratio": 9.9,
+        "ratio_gap_priv_minus_pub": -3.4
+      },
+      {
+        "metro_slug": "florida/pensacola",
+        "city_name": "Pensacola",
+        "state_code": "FL",
+        "census_region": "South",
+        "universal_esa_state": 1,
+        "radius_miles": 16.0,
+        "public_schools": 65,
+        "charter_schools": 7,
+        "charter_share_of_public_pct": 10.77,
+        "public_districts": 2,
+        "public_enrollment": 45312,
+        "public_median_ratio": 16.1,
+        "primary_district_name": "Escambia County School District",
+        "primary_district_spending_fy24": 12721,
+        "metro_weighted_spending_fy24": 12135,
+        "private_schools_in_radius": 44,
+        "private_enrollment_in_radius": 10752,
+        "private_share_pct": 19.2,
+        "acs_private_k12_share": 19.3,
+        "acs_median_income": 75967,
+        "verified_2026_27_day_n": 16,
+        "private_day_median_tuition_2026_27": 9700,
+        "private_median_ratio": 10.6,
+        "ratio_gap_priv_minus_pub": -5.5
+      },
+      {
+        "metro_slug": "california/san-francisco",
+        "city_name": "San Francisco",
+        "state_code": "CA",
+        "census_region": "West",
+        "universal_esa_state": 0,
+        "radius_miles": 20.0,
+        "public_schools": 560,
+        "charter_schools": 74,
+        "charter_share_of_public_pct": 13.21,
+        "public_districts": 120,
+        "public_enrollment": 272326,
+        "public_median_ratio": 21.0,
+        "primary_district_name": "San Francisco Unified School District",
+        "primary_district_spending_fy24": 25173,
+        "metro_weighted_spending_fy24": 22493,
+        "private_schools_in_radius": 326,
+        "private_enrollment_in_radius": 64092,
+        "private_share_pct": 19.1,
+        "acs_private_k12_share": 17.8,
+        "acs_median_income": 131750,
+        "verified_2026_27_day_n": 168,
+        "private_day_median_tuition_2026_27": 29790,
+        "private_median_ratio": 8.0,
+        "ratio_gap_priv_minus_pub": -13.0
+      },
+      {
+        "metro_slug": "pennsylvania/lancaster",
+        "city_name": "Lancaster",
+        "state_code": "PA",
+        "census_region": "Northeast",
+        "universal_esa_state": 0,
+        "radius_miles": 18.0,
+        "public_schools": 118,
+        "charter_schools": 1,
+        "charter_share_of_public_pct": 0.85,
+        "public_districts": 21,
+        "public_enrollment": 65407,
+        "public_median_ratio": 12.9,
+        "primary_district_name": "Lancaster School District",
+        "primary_district_spending_fy24": 24706,
+        "metro_weighted_spending_fy24": 19034,
+        "private_schools_in_radius": 291,
+        "private_enrollment_in_radius": 15317,
+        "private_share_pct": 19.0,
+        "acs_private_k12_share": null,
+        "acs_median_income": 86959,
+        "verified_2026_27_day_n": 17,
+        "private_day_median_tuition_2026_27": 9100,
+        "private_median_ratio": 14.4,
+        "ratio_gap_priv_minus_pub": 1.5
+      },
+      {
+        "metro_slug": "tennessee/chattanooga",
+        "city_name": "Chattanooga",
+        "state_code": "TN",
+        "census_region": "South",
+        "universal_esa_state": 1,
+        "radius_miles": 16.0,
+        "public_schools": 105,
+        "charter_schools": 9,
+        "charter_share_of_public_pct": 8.57,
+        "public_districts": 5,
+        "public_enrollment": 58567,
+        "public_median_ratio": 12.1,
+        "primary_district_name": "Hamilton County School District",
+        "primary_district_spending_fy24": 16443,
+        "metro_weighted_spending_fy24": 16022,
+        "private_schools_in_radius": 42,
+        "private_enrollment_in_radius": 12895,
+        "private_share_pct": 18.0,
+        "acs_private_k12_share": 20.3,
+        "acs_median_income": 72161,
+        "verified_2026_27_day_n": 11,
+        "private_day_median_tuition_2026_27": 16610,
+        "private_median_ratio": 10.7,
+        "ratio_gap_priv_minus_pub": -1.4
+      },
+      {
+        "metro_slug": "missouri/st-louis",
+        "city_name": "St. Louis",
+        "state_code": "MO",
+        "census_region": "Midwest",
+        "universal_esa_state": 0,
+        "radius_miles": 18.0,
+        "public_schools": 446,
+        "charter_schools": 37,
+        "charter_share_of_public_pct": 8.3,
+        "public_districts": 72,
+        "public_enrollment": 198631,
+        "public_median_ratio": 13.5,
+        "primary_district_name": "St. Louis City School District",
+        "primary_district_spending_fy24": 23121,
+        "metro_weighted_spending_fy24": 16575,
+        "private_schools_in_radius": 206,
+        "private_enrollment_in_radius": 43042,
+        "private_share_pct": 17.8,
+        "acs_private_k12_share": 17.1,
+        "acs_median_income": 80196,
+        "verified_2026_27_day_n": 69,
+        "private_day_median_tuition_2026_27": 13600,
+        "private_median_ratio": 10.2,
+        "ratio_gap_priv_minus_pub": -3.3
+      },
+      {
+        "metro_slug": "tennessee/nashville",
+        "city_name": "Nashville",
+        "state_code": "TN",
+        "census_region": "South",
+        "universal_esa_state": 1,
+        "radius_miles": 20.0,
+        "public_schools": 272,
+        "charter_schools": 42,
+        "charter_share_of_public_pct": 15.44,
+        "public_districts": 9,
+        "public_enrollment": 156662,
+        "public_median_ratio": null,
+        "primary_district_name": "Metropolitan Nashville Public School District",
+        "primary_district_spending_fy24": 17314,
+        "metro_weighted_spending_fy24": 14826,
+        "private_schools_in_radius": 112,
+        "private_enrollment_in_radius": 33254,
+        "private_share_pct": 17.5,
+        "acs_private_k12_share": 17.7,
+        "acs_median_income": 85447,
+        "verified_2026_27_day_n": 39,
+        "private_day_median_tuition_2026_27": 18375,
+        "private_median_ratio": 8.4,
+        "ratio_gap_priv_minus_pub": null
+      }
+    ],
+    "top_15_charter_share_metros": [
+      {
+        "metro_slug": "louisiana/new-orleans",
+        "city_name": "New Orleans",
+        "state_code": "LA",
+        "census_region": "South",
+        "universal_esa_state": 1,
+        "radius_miles": 18.0,
+        "public_schools": 158,
+        "charter_schools": 78,
+        "charter_share_of_public_pct": 49.37,
+        "public_districts": 70,
+        "public_enrollment": 103727,
+        "public_median_ratio": 13.1,
+        "primary_district_name": "Orleans Parish School District",
+        "primary_district_spending_fy24": 50343,
+        "metro_weighted_spending_fy24": 16480,
+        "private_schools_in_radius": 93,
+        "private_enrollment_in_radius": 27687,
+        "private_share_pct": 21.1,
+        "acs_private_k12_share": 23.5,
+        "acs_median_income": 62655,
+        "verified_2026_27_day_n": 42,
+        "private_day_median_tuition_2026_27": 11825,
+        "private_median_ratio": 10.6,
+        "ratio_gap_priv_minus_pub": -2.5
+      },
+      {
+        "metro_slug": "texas/midland",
+        "city_name": "Midland",
+        "state_code": "TX",
+        "census_region": "South",
+        "universal_esa_state": 1,
+        "radius_miles": 18.0,
+        "public_schools": 57,
+        "charter_schools": 21,
+        "charter_share_of_public_pct": 36.84,
+        "public_districts": 8,
+        "public_enrollment": 42466,
+        "public_median_ratio": 19.7,
+        "primary_district_name": "Midland Independent School District",
+        "primary_district_spending_fy24": 12465,
+        "metro_weighted_spending_fy24": 12402,
+        "private_schools_in_radius": 17,
+        "private_enrollment_in_radius": 3245,
+        "private_share_pct": 7.1,
+        "acs_private_k12_share": null,
+        "acs_median_income": 92952,
+        "verified_2026_27_day_n": 6,
+        "private_day_median_tuition_2026_27": 13695,
+        "private_median_ratio": 8.5,
+        "ratio_gap_priv_minus_pub": -11.2
+      },
+      {
+        "metro_slug": "arizona/phoenix",
+        "city_name": "Phoenix",
+        "state_code": "AZ",
+        "census_region": "West",
+        "universal_esa_state": 1,
+        "radius_miles": 22.0,
+        "public_schools": 840,
+        "charter_schools": 296,
+        "charter_share_of_public_pct": 35.24,
+        "public_districts": 233,
+        "public_enrollment": 526564,
+        "public_median_ratio": 16.5,
+        "primary_district_name": "Phoenix Union High School District",
+        "primary_district_spending_fy24": 14043,
+        "metro_weighted_spending_fy24": 12004,
+        "private_schools_in_radius": 205,
+        "private_enrollment_in_radius": 39690,
+        "private_share_pct": 7.0,
+        "acs_private_k12_share": 9.4,
+        "acs_median_income": 85842,
+        "verified_2026_27_day_n": 48,
+        "private_day_median_tuition_2026_27": 18775,
+        "private_median_ratio": 10.6,
+        "ratio_gap_priv_minus_pub": -5.9
+      },
+      {
+        "metro_slug": "california/santa-rosa",
+        "city_name": "Santa Rosa",
+        "state_code": "CA",
+        "census_region": "West",
+        "universal_esa_state": 0,
+        "radius_miles": 18.0,
+        "public_schools": 148,
+        "charter_schools": 52,
+        "charter_share_of_public_pct": 35.14,
+        "public_districts": 55,
+        "public_enrollment": 62319,
+        "public_median_ratio": 21.0,
+        "primary_district_name": "Cotati-Rohnert Park Unified School District",
+        "primary_district_spending_fy24": 17144,
+        "metro_weighted_spending_fy24": 21858,
+        "private_schools_in_radius": 44,
+        "private_enrollment_in_radius": 5174,
+        "private_share_pct": 7.7,
+        "acs_private_k12_share": null,
+        "acs_median_income": 104674,
+        "verified_2026_27_day_n": 12,
+        "private_day_median_tuition_2026_27": 13210,
+        "private_median_ratio": 9.3,
+        "ratio_gap_priv_minus_pub": -11.7
+      },
+      {
+        "metro_slug": "arizona/tucson",
+        "city_name": "Tucson",
+        "state_code": "AZ",
+        "census_region": "West",
+        "universal_esa_state": 1,
+        "radius_miles": 16.0,
+        "public_schools": 222,
+        "charter_schools": 77,
+        "charter_share_of_public_pct": 34.68,
+        "public_districts": 45,
+        "public_enrollment": 103802,
+        "public_median_ratio": 14.4,
+        "primary_district_name": "Tucson Unified District",
+        "primary_district_spending_fy24": 13666,
+        "metro_weighted_spending_fy24": 12218,
+        "private_schools_in_radius": 56,
+        "private_enrollment_in_radius": 9773,
+        "private_share_pct": 8.6,
+        "acs_private_k12_share": 12.2,
+        "acs_median_income": 70315,
+        "verified_2026_27_day_n": 20,
+        "private_day_median_tuition_2026_27": 10875,
+        "private_median_ratio": 10.6,
+        "ratio_gap_priv_minus_pub": -3.8
+      },
+      {
+        "metro_slug": "florida/panama-city",
+        "city_name": "Panama City",
+        "state_code": "FL",
+        "census_region": "South",
+        "universal_esa_state": 1,
+        "radius_miles": 18.0,
+        "public_schools": 41,
+        "charter_schools": 13,
+        "charter_share_of_public_pct": 31.71,
+        "public_districts": 2,
+        "public_enrollment": 26159,
+        "public_median_ratio": 16.6,
+        "primary_district_name": "Bay County School District",
+        "primary_district_spending_fy24": 11843,
+        "metro_weighted_spending_fy24": 11843,
+        "private_schools_in_radius": 13,
+        "private_enrollment_in_radius": 1301,
+        "private_share_pct": 4.7,
+        "acs_private_k12_share": null,
+        "acs_median_income": 71514,
+        "verified_2026_27_day_n": 4,
+        "private_day_median_tuition_2026_27": null,
+        "private_median_ratio": 7.8,
+        "ratio_gap_priv_minus_pub": -8.8
+      },
+      {
+        "metro_slug": "florida/miami",
+        "city_name": "Miami",
+        "state_code": "FL",
+        "census_region": "South",
+        "universal_esa_state": 1,
+        "radius_miles": 17.0,
+        "public_schools": 460,
+        "charter_schools": 145,
+        "charter_share_of_public_pct": 31.52,
+        "public_districts": 2,
+        "public_enrollment": 301136,
+        "public_median_ratio": 17.4,
+        "primary_district_name": "Dade County School District",
+        "primary_district_spending_fy24": 13931,
+        "metro_weighted_spending_fy24": 13902,
+        "private_schools_in_radius": 450,
+        "private_enrollment_in_radius": 74975,
+        "private_share_pct": 19.9,
+        "acs_private_k12_share": 14.9,
+        "acs_median_income": 71352,
+        "verified_2026_27_day_n": 54,
+        "private_day_median_tuition_2026_27": 16895,
+        "private_median_ratio": 10.3,
+        "ratio_gap_priv_minus_pub": -7.1
+      },
+      {
+        "metro_slug": "texas/san-antonio",
+        "city_name": "San Antonio",
+        "state_code": "TX",
+        "census_region": "South",
+        "universal_esa_state": 1,
+        "radius_miles": 18.0,
+        "public_schools": 507,
+        "charter_schools": 156,
+        "charter_share_of_public_pct": 30.77,
+        "public_districts": 43,
+        "public_enrollment": 344612,
+        "public_median_ratio": 14.7,
+        "primary_district_name": "San Antonio Independent School District",
+        "primary_district_spending_fy24": 15140,
+        "metro_weighted_spending_fy24": 13251,
+        "private_schools_in_radius": 95,
+        "private_enrollment_in_radius": 19052,
+        "private_share_pct": 5.2,
+        "acs_private_k12_share": 10.5,
+        "acs_median_income": 76213,
+        "verified_2026_27_day_n": 29,
+        "private_day_median_tuition_2026_27": 12280,
+        "private_median_ratio": 8.9,
+        "ratio_gap_priv_minus_pub": -5.8
+      },
+      {
+        "metro_slug": "arkansas/little-rock",
+        "city_name": "Little Rock",
+        "state_code": "AR",
+        "census_region": "South",
+        "universal_esa_state": 1,
+        "radius_miles": 16.0,
+        "public_schools": 130,
+        "charter_schools": 38,
+        "charter_share_of_public_pct": 29.23,
+        "public_districts": 21,
+        "public_enrollment": 69036,
+        "public_median_ratio": 15.3,
+        "primary_district_name": "Little Rock School District",
+        "primary_district_spending_fy24": 17548,
+        "metro_weighted_spending_fy24": 15302,
+        "private_schools_in_radius": 39,
+        "private_enrollment_in_radius": 11532,
+        "private_share_pct": 14.3,
+        "acs_private_k12_share": 14.1,
+        "acs_median_income": 67154,
+        "verified_2026_27_day_n": 14,
+        "private_day_median_tuition_2026_27": 11562,
+        "private_median_ratio": 10.3,
+        "ratio_gap_priv_minus_pub": -5.0
+      },
+      {
+        "metro_slug": "minnesota/minneapolis",
+        "city_name": "Minneapolis",
+        "state_code": "MN",
+        "census_region": "Midwest",
+        "universal_esa_state": 0,
+        "radius_miles": 20.0,
+        "public_schools": 746,
+        "charter_schools": 213,
+        "charter_share_of_public_pct": 28.55,
+        "public_districts": 154,
+        "public_enrollment": 407247,
+        "public_median_ratio": 14.7,
+        "primary_district_name": "Minneapolis Public School District",
+        "primary_district_spending_fy24": 24469,
+        "metro_weighted_spending_fy24": 17688,
+        "private_schools_in_radius": 181,
+        "private_enrollment_in_radius": 43638,
+        "private_share_pct": 9.7,
+        "acs_private_k12_share": 11.4,
+        "acs_median_income": 99833,
+        "verified_2026_27_day_n": 71,
+        "private_day_median_tuition_2026_27": 9015,
+        "private_median_ratio": 11.4,
+        "ratio_gap_priv_minus_pub": -3.3
+      },
+      {
+        "metro_slug": "florida/gainesville",
+        "city_name": "Gainesville",
+        "state_code": "FL",
+        "census_region": "South",
+        "universal_esa_state": 1,
+        "radius_miles": 18.0,
+        "public_schools": 57,
+        "charter_schools": 16,
+        "charter_share_of_public_pct": 28.07,
+        "public_districts": 5,
+        "public_enrollment": 28046,
+        "public_median_ratio": 16.6,
+        "primary_district_name": "Alachua County School District",
+        "primary_district_spending_fy24": 11908,
+        "metro_weighted_spending_fy24": 11962,
+        "private_schools_in_radius": 26,
+        "private_enrollment_in_radius": 4536,
+        "private_share_pct": 13.9,
+        "acs_private_k12_share": null,
+        "acs_median_income": 61468,
+        "verified_2026_27_day_n": 8,
+        "private_day_median_tuition_2026_27": 11877,
+        "private_median_ratio": 10.7,
+        "ratio_gap_priv_minus_pub": -5.9
+      },
+      {
+        "metro_slug": "florida/fort-lauderdale",
+        "city_name": "Fort Lauderdale",
+        "state_code": "FL",
+        "census_region": "South",
+        "universal_esa_state": 1,
+        "radius_miles": 16.0,
+        "public_schools": 338,
+        "charter_schools": 94,
+        "charter_share_of_public_pct": 27.81,
+        "public_districts": 3,
+        "public_enrollment": 237520,
+        "public_median_ratio": 18.2,
+        "primary_district_name": "Broward County School District",
+        "primary_district_spending_fy24": 13412,
+        "metro_weighted_spending_fy24": 13530,
+        "private_schools_in_radius": 283,
+        "private_enrollment_in_radius": 58568,
+        "private_share_pct": 19.8,
+        "acs_private_k12_share": 16.2,
+        "acs_median_income": 76527,
+        "verified_2026_27_day_n": 45,
+        "private_day_median_tuition_2026_27": 12320,
+        "private_median_ratio": 9.9,
+        "ratio_gap_priv_minus_pub": -8.3
+      },
+      {
+        "metro_slug": "new-mexico/albuquerque",
+        "city_name": "Albuquerque",
+        "state_code": "NM",
+        "census_region": "West",
+        "universal_esa_state": 0,
+        "radius_miles": 16.0,
+        "public_schools": 204,
+        "charter_schools": 55,
+        "charter_share_of_public_pct": 26.96,
+        "public_districts": 28,
+        "public_enrollment": 93987,
+        "public_median_ratio": null,
+        "primary_district_name": "Albuquerque Public Schools",
+        "primary_district_spending_fy24": 17449,
+        "metro_weighted_spending_fy24": 17132,
+        "private_schools_in_radius": 59,
+        "private_enrollment_in_radius": 10096,
+        "private_share_pct": 9.7,
+        "acs_private_k12_share": 12.3,
+        "acs_median_income": 70783,
+        "verified_2026_27_day_n": 13,
+        "private_day_median_tuition_2026_27": 8250,
+        "private_median_ratio": 9.3,
+        "ratio_gap_priv_minus_pub": null
+      },
+      {
+        "metro_slug": "florida/west-palm-beach",
+        "city_name": "West Palm Beach",
+        "state_code": "FL",
+        "census_region": "South",
+        "universal_esa_state": 1,
+        "radius_miles": 16.0,
+        "public_schools": 153,
+        "charter_schools": 40,
+        "charter_share_of_public_pct": 26.14,
+        "public_districts": 1,
+        "public_enrollment": 136682,
+        "public_median_ratio": 15.3,
+        "primary_district_name": "Palm Beach County School District",
+        "primary_district_spending_fy24": 15224,
+        "metro_weighted_spending_fy24": 15224,
+        "private_schools_in_radius": 78,
+        "private_enrollment_in_radius": 16566,
+        "private_share_pct": 10.8,
+        "acs_private_k12_share": 16.2,
+        "acs_median_income": 76527,
+        "verified_2026_27_day_n": 15,
+        "private_day_median_tuition_2026_27": 23500,
+        "private_median_ratio": 8.9,
+        "ratio_gap_priv_minus_pub": -6.4
+      },
+      {
+        "metro_slug": "tennessee/memphis",
+        "city_name": "Memphis",
+        "state_code": "TN",
+        "census_region": "South",
+        "universal_esa_state": 1,
+        "radius_miles": 18.0,
+        "public_schools": 267,
+        "charter_schools": 65,
+        "charter_share_of_public_pct": 24.34,
+        "public_districts": 10,
+        "public_enrollment": 150883,
+        "public_median_ratio": 15.8,
+        "primary_district_name": "Shelby County School District",
+        "primary_district_spending_fy24": 14576,
+        "metro_weighted_spending_fy24": 13722,
+        "private_schools_in_radius": 77,
+        "private_enrollment_in_radius": 19141,
+        "private_share_pct": 11.3,
+        "acs_private_k12_share": 14.3,
+        "acs_median_income": 66401,
+        "verified_2026_27_day_n": 17,
+        "private_day_median_tuition_2026_27": 17880,
+        "private_median_ratio": 8.1,
+        "ratio_gap_priv_minus_pub": -7.7
+      }
+    ],
+    "largest_metros_comparison": [
+      {
+        "metro_slug": "wisconsin/milwaukee",
+        "city_name": "Milwaukee",
+        "state_code": "WI",
+        "census_region": "Midwest",
+        "universal_esa_state": 0,
+        "radius_miles": 18.0,
+        "public_schools": 325,
+        "charter_schools": 48,
+        "charter_share_of_public_pct": 14.77,
+        "public_districts": 46,
+        "public_enrollment": 159557,
+        "public_median_ratio": 14.9,
+        "primary_district_name": "Milwaukee School District",
+        "primary_district_spending_fy24": 20815,
+        "metro_weighted_spending_fy24": 17361,
+        "private_schools_in_radius": 182,
+        "private_enrollment_in_radius": 52235,
+        "private_share_pct": 24.7,
+        "acs_private_k12_share": 20.3,
+        "acs_median_income": 78218,
+        "verified_2026_27_day_n": 41,
+        "private_day_median_tuition_2026_27": 7875,
+        "private_median_ratio": 13.4,
+        "ratio_gap_priv_minus_pub": -1.5
+      },
+      {
+        "metro_slug": "ohio/cleveland",
+        "city_name": "Cleveland",
+        "state_code": "OH",
+        "census_region": "Midwest",
+        "universal_esa_state": 1,
+        "radius_miles": 18.0,
+        "public_schools": 383,
+        "charter_schools": 75,
+        "charter_share_of_public_pct": 19.58,
+        "public_districts": 118,
+        "public_enrollment": 171472,
+        "public_median_ratio": 16.0,
+        "primary_district_name": "Cleveland Municipal School District",
+        "primary_district_spending_fy24": 24642,
+        "metro_weighted_spending_fy24": 19925,
+        "private_schools_in_radius": 129,
+        "private_enrollment_in_radius": 42905,
+        "private_share_pct": 20.0,
+        "acs_private_k12_share": 19.2,
+        "acs_median_income": 70678,
+        "verified_2026_27_day_n": 52,
+        "private_day_median_tuition_2026_27": 7458,
+        "private_median_ratio": 13.1,
+        "ratio_gap_priv_minus_pub": -2.9
+      },
+      {
+        "metro_slug": "florida/miami",
+        "city_name": "Miami",
+        "state_code": "FL",
+        "census_region": "South",
+        "universal_esa_state": 1,
+        "radius_miles": 17.0,
+        "public_schools": 460,
+        "charter_schools": 145,
+        "charter_share_of_public_pct": 31.52,
+        "public_districts": 2,
+        "public_enrollment": 301136,
+        "public_median_ratio": 17.4,
+        "primary_district_name": "Dade County School District",
+        "primary_district_spending_fy24": 13931,
+        "metro_weighted_spending_fy24": 13902,
+        "private_schools_in_radius": 450,
+        "private_enrollment_in_radius": 74975,
+        "private_share_pct": 19.9,
+        "acs_private_k12_share": 14.9,
+        "acs_median_income": 71352,
+        "verified_2026_27_day_n": 54,
+        "private_day_median_tuition_2026_27": 16895,
+        "private_median_ratio": 10.3,
+        "ratio_gap_priv_minus_pub": -7.1
+      },
+      {
+        "metro_slug": "florida/fort-lauderdale",
+        "city_name": "Fort Lauderdale",
+        "state_code": "FL",
+        "census_region": "South",
+        "universal_esa_state": 1,
+        "radius_miles": 16.0,
+        "public_schools": 338,
+        "charter_schools": 94,
+        "charter_share_of_public_pct": 27.81,
+        "public_districts": 3,
+        "public_enrollment": 237520,
+        "public_median_ratio": 18.2,
+        "primary_district_name": "Broward County School District",
+        "primary_district_spending_fy24": 13412,
+        "metro_weighted_spending_fy24": 13530,
+        "private_schools_in_radius": 283,
+        "private_enrollment_in_radius": 58568,
+        "private_share_pct": 19.8,
+        "acs_private_k12_share": 16.2,
+        "acs_median_income": 76527,
+        "verified_2026_27_day_n": 45,
+        "private_day_median_tuition_2026_27": 12320,
+        "private_median_ratio": 9.9,
+        "ratio_gap_priv_minus_pub": -8.3
+      },
+      {
+        "metro_slug": "ohio/cincinnati",
+        "city_name": "Cincinnati",
+        "state_code": "OH",
+        "census_region": "Midwest",
+        "universal_esa_state": 1,
+        "radius_miles": 18.0,
+        "public_schools": 326,
+        "charter_schools": 25,
+        "charter_share_of_public_pct": 7.67,
+        "public_districts": 67,
+        "public_enrollment": 190991,
+        "public_median_ratio": 16.6,
+        "primary_district_name": "Cincinnati City School District",
+        "primary_district_spending_fy24": 20236,
+        "metro_weighted_spending_fy24": 15471,
+        "private_schools_in_radius": 166,
+        "private_enrollment_in_radius": 46413,
+        "private_share_pct": 19.6,
+        "acs_private_k12_share": 18.7,
+        "acs_median_income": 81120,
+        "verified_2026_27_day_n": 73,
+        "private_day_median_tuition_2026_27": 8295,
+        "private_median_ratio": 12.0,
+        "ratio_gap_priv_minus_pub": -4.6
+      },
+      {
+        "metro_slug": "california/san-francisco",
+        "city_name": "San Francisco",
+        "state_code": "CA",
+        "census_region": "West",
+        "universal_esa_state": 0,
+        "radius_miles": 20.0,
+        "public_schools": 560,
+        "charter_schools": 74,
+        "charter_share_of_public_pct": 13.21,
+        "public_districts": 120,
+        "public_enrollment": 272326,
+        "public_median_ratio": 21.0,
+        "primary_district_name": "San Francisco Unified School District",
+        "primary_district_spending_fy24": 25173,
+        "metro_weighted_spending_fy24": 22493,
+        "private_schools_in_radius": 326,
+        "private_enrollment_in_radius": 64092,
+        "private_share_pct": 19.1,
+        "acs_private_k12_share": 17.8,
+        "acs_median_income": 131750,
+        "verified_2026_27_day_n": 168,
+        "private_day_median_tuition_2026_27": 29790,
+        "private_median_ratio": 8.0,
+        "ratio_gap_priv_minus_pub": -13.0
+      },
+      {
+        "metro_slug": "missouri/st-louis",
+        "city_name": "St. Louis",
+        "state_code": "MO",
+        "census_region": "Midwest",
+        "universal_esa_state": 0,
+        "radius_miles": 18.0,
+        "public_schools": 446,
+        "charter_schools": 37,
+        "charter_share_of_public_pct": 8.3,
+        "public_districts": 72,
+        "public_enrollment": 198631,
+        "public_median_ratio": 13.5,
+        "primary_district_name": "St. Louis City School District",
+        "primary_district_spending_fy24": 23121,
+        "metro_weighted_spending_fy24": 16575,
+        "private_schools_in_radius": 206,
+        "private_enrollment_in_radius": 43042,
+        "private_share_pct": 17.8,
+        "acs_private_k12_share": 17.1,
+        "acs_median_income": 80196,
+        "verified_2026_27_day_n": 69,
+        "private_day_median_tuition_2026_27": 13600,
+        "private_median_ratio": 10.2,
+        "ratio_gap_priv_minus_pub": -3.3
+      },
+      {
+        "metro_slug": "tennessee/nashville",
+        "city_name": "Nashville",
+        "state_code": "TN",
+        "census_region": "South",
+        "universal_esa_state": 1,
+        "radius_miles": 20.0,
+        "public_schools": 272,
+        "charter_schools": 42,
+        "charter_share_of_public_pct": 15.44,
+        "public_districts": 9,
+        "public_enrollment": 156662,
+        "public_median_ratio": null,
+        "primary_district_name": "Metropolitan Nashville Public School District",
+        "primary_district_spending_fy24": 17314,
+        "metro_weighted_spending_fy24": 14826,
+        "private_schools_in_radius": 112,
+        "private_enrollment_in_radius": 33254,
+        "private_share_pct": 17.5,
+        "acs_private_k12_share": 17.7,
+        "acs_median_income": 85447,
+        "verified_2026_27_day_n": 39,
+        "private_day_median_tuition_2026_27": 18375,
+        "private_median_ratio": 8.4,
+        "ratio_gap_priv_minus_pub": null
+      },
+      {
+        "metro_slug": "pennsylvania/philadelphia",
+        "city_name": "Philadelphia",
+        "state_code": "PA",
+        "census_region": "Northeast",
+        "universal_esa_state": 0,
+        "radius_miles": 20.0,
+        "public_schools": 833,
+        "charter_schools": 94,
+        "charter_share_of_public_pct": 11.28,
+        "public_districts": 220,
+        "public_enrollment": 512618,
+        "public_median_ratio": 12.2,
+        "primary_district_name": "Philadelphia City School District",
+        "primary_district_spending_fy24": 19525,
+        "metro_weighted_spending_fy24": 22527,
+        "private_schools_in_radius": 480,
+        "private_enrollment_in_radius": 97896,
+        "private_share_pct": 16.0,
+        "acs_private_k12_share": 16.3,
+        "acs_median_income": 91289,
+        "verified_2026_27_day_n": 128,
+        "private_day_median_tuition_2026_27": 11678,
+        "private_median_ratio": 9.4,
+        "ratio_gap_priv_minus_pub": -2.8
+      },
+      {
+        "metro_slug": "florida/orlando",
+        "city_name": "Orlando",
+        "state_code": "FL",
+        "census_region": "South",
+        "universal_esa_state": 1,
+        "radius_miles": 18.0,
+        "public_schools": 320,
+        "charter_schools": 58,
+        "charter_share_of_public_pct": 18.12,
+        "public_districts": 4,
+        "public_enrollment": 279288,
+        "public_median_ratio": 16.0,
+        "primary_district_name": "Orange County School District",
+        "primary_district_spending_fy24": 12678,
+        "metro_weighted_spending_fy24": 12150,
+        "private_schools_in_radius": 281,
+        "private_enrollment_in_radius": 51448,
+        "private_share_pct": 15.6,
+        "acs_private_k12_share": 16.3,
+        "acs_median_income": 78533,
+        "verified_2026_27_day_n": 60,
+        "private_day_median_tuition_2026_27": 11934,
+        "private_median_ratio": 10.4,
+        "ratio_gap_priv_minus_pub": -5.6
+      },
+      {
+        "metro_slug": "florida/jacksonville",
+        "city_name": "Jacksonville",
+        "state_code": "FL",
+        "census_region": "South",
+        "universal_esa_state": 1,
+        "radius_miles": 18.0,
+        "public_schools": 215,
+        "charter_schools": 49,
+        "charter_share_of_public_pct": 22.79,
+        "public_districts": 7,
+        "public_enrollment": 158809,
+        "public_median_ratio": 17.7,
+        "primary_district_name": "Duval County School District",
+        "primary_district_spending_fy24": 12290,
+        "metro_weighted_spending_fy24": 11885,
+        "private_schools_in_radius": 147,
+        "private_enrollment_in_radius": 29200,
+        "private_share_pct": 15.5,
+        "acs_private_k12_share": 16.6,
+        "acs_median_income": 79643,
+        "verified_2026_27_day_n": 37,
+        "private_day_median_tuition_2026_27": 11500,
+        "private_median_ratio": 10.4,
+        "ratio_gap_priv_minus_pub": -7.3
+      },
+      {
+        "metro_slug": "washington/seattle",
+        "city_name": "Seattle",
+        "state_code": "WA",
+        "census_region": "West",
+        "universal_esa_state": 0,
+        "radius_miles": 18.0,
+        "public_schools": 435,
+        "charter_schools": 6,
+        "charter_share_of_public_pct": 1.38,
+        "public_districts": 32,
+        "public_enrollment": 254057,
+        "public_median_ratio": 16.4,
+        "primary_district_name": "Seattle Public Schools",
+        "primary_district_spending_fy24": 22227,
+        "metro_weighted_spending_fy24": 19591,
+        "private_schools_in_radius": 267,
+        "private_enrollment_in_radius": 46720,
+        "private_share_pct": 15.5,
+        "acs_private_k12_share": 14.3,
+        "acs_median_income": 110680,
+        "verified_2026_27_day_n": 111,
+        "private_day_median_tuition_2026_27": 25465,
+        "private_median_ratio": 9.2,
+        "ratio_gap_priv_minus_pub": -7.2
+      },
+      {
+        "metro_slug": "california/san-jose",
+        "city_name": "San Jose",
+        "state_code": "CA",
+        "census_region": "West",
+        "universal_esa_state": 0,
+        "radius_miles": 18.0,
+        "public_schools": 399,
+        "charter_schools": 61,
+        "charter_share_of_public_pct": 15.29,
+        "public_districts": 81,
+        "public_enrollment": 246500,
+        "public_median_ratio": 21.2,
+        "primary_district_name": "San Jose Unified School District",
+        "primary_district_spending_fy24": 19727,
+        "metro_weighted_spending_fy24": 21095,
+        "private_schools_in_radius": 214,
+        "private_enrollment_in_radius": 43922,
+        "private_share_pct": 15.1,
+        "acs_private_k12_share": 15.3,
+        "acs_median_income": 162111,
+        "verified_2026_27_day_n": 80,
+        "private_day_median_tuition_2026_27": 28460,
+        "private_median_ratio": 9.1,
+        "ratio_gap_priv_minus_pub": -12.1
+      },
+      {
+        "metro_slug": "new-york/new-york",
+        "city_name": "New York",
+        "state_code": "NY",
+        "census_region": "Northeast",
+        "universal_esa_state": 0,
+        "radius_miles": 18.0,
+        "public_schools": 2628,
+        "charter_schools": 328,
+        "charter_share_of_public_pct": 12.48,
+        "public_districts": 450,
+        "public_enrollment": 1407474,
+        "public_median_ratio": 11.3,
+        "primary_district_name": "New York City Department of Education",
+        "primary_district_spending_fy24": 35796,
+        "metro_weighted_spending_fy24": 32496,
+        "private_schools_in_radius": 932,
+        "private_enrollment_in_radius": 242701,
+        "private_share_pct": 14.7,
+        "acs_private_k12_share": 19.2,
+        "acs_median_income": 95220,
+        "verified_2026_27_day_n": 226,
+        "private_day_median_tuition_2026_27": 15125,
+        "private_median_ratio": 8.3,
+        "ratio_gap_priv_minus_pub": -3.0
+      },
+      {
+        "metro_slug": "maryland/baltimore",
+        "city_name": "Baltimore",
+        "state_code": "MD",
+        "census_region": "South",
+        "universal_esa_state": 0,
+        "radius_miles": 18.0,
+        "public_schools": 437,
+        "charter_schools": 33,
+        "charter_share_of_public_pct": 7.55,
+        "public_districts": 6,
+        "public_enrollment": 277554,
+        "public_median_ratio": 14.3,
+        "primary_district_name": "Baltimore City Public Schools",
+        "primary_district_spending_fy24": 24053,
+        "metro_weighted_spending_fy24": 20629,
+        "private_schools_in_radius": 213,
+        "private_enrollment_in_radius": 47312,
+        "private_share_pct": 14.6,
+        "acs_private_k12_share": 16.1,
+        "acs_median_income": 99470,
+        "verified_2026_27_day_n": 68,
+        "private_day_median_tuition_2026_27": 16625,
+        "private_median_ratio": 8.8,
+        "ratio_gap_priv_minus_pub": -5.5
+      },
+      {
+        "metro_slug": "illinois/chicago",
+        "city_name": "Chicago",
+        "state_code": "IL",
+        "census_region": "Midwest",
+        "universal_esa_state": 0,
+        "radius_miles": 22.0,
+        "public_schools": 1213,
+        "charter_schools": 117,
+        "charter_share_of_public_pct": 9.65,
+        "public_districts": 159,
+        "public_enrollment": 632043,
+        "public_median_ratio": 12.6,
+        "primary_district_name": "Chicago Public School District 299",
+        "primary_district_spending_fy24": 24330,
+        "metro_weighted_spending_fy24": 24181,
+        "private_schools_in_radius": 477,
+        "private_enrollment_in_radius": 102737,
+        "private_share_pct": 14.0,
+        "acs_private_k12_share": 14.1,
+        "acs_median_income": 87834,
+        "verified_2026_27_day_n": 138,
+        "private_day_median_tuition_2026_27": 11604,
+        "private_median_ratio": 10.7,
+        "ratio_gap_priv_minus_pub": -1.9
+      },
+      {
+        "metro_slug": "florida/tampa",
+        "city_name": "Tampa",
+        "state_code": "FL",
+        "census_region": "South",
+        "universal_esa_state": 1,
+        "radius_miles": 20.0,
+        "public_schools": 363,
+        "charter_schools": 66,
+        "charter_share_of_public_pct": 18.18,
+        "public_districts": 4,
+        "public_enrollment": 275651,
+        "public_median_ratio": 15.8,
+        "primary_district_name": "Hillsborough County School District",
+        "primary_district_spending_fy24": 11431,
+        "metro_weighted_spending_fy24": 11776,
+        "private_schools_in_radius": 213,
+        "private_enrollment_in_radius": 44017,
+        "private_share_pct": 13.8,
+        "acs_private_k12_share": 12.6,
+        "acs_median_income": 71790,
+        "verified_2026_27_day_n": 66,
+        "private_day_median_tuition_2026_27": 14595,
+        "private_median_ratio": 10.5,
+        "ratio_gap_priv_minus_pub": -5.3
+      },
+      {
+        "metro_slug": "district-of-columbia/washington",
+        "city_name": "Washington",
+        "state_code": "DC",
+        "census_region": "South",
+        "universal_esa_state": 0,
+        "radius_miles": 20.0,
+        "public_schools": 838,
+        "charter_schools": 134,
+        "charter_share_of_public_pct": 15.99,
+        "public_districts": 67,
+        "public_enrollment": 566840,
+        "public_median_ratio": 12.7,
+        "primary_district_name": "District of Columbia Public Schools",
+        "primary_district_spending_fy24": 31529,
+        "metro_weighted_spending_fy24": 21877,
+        "private_schools_in_radius": 410,
+        "private_enrollment_in_radius": 88988,
+        "private_share_pct": 13.6,
+        "acs_private_k12_share": 16.4,
+        "acs_median_income": 122246,
+        "verified_2026_27_day_n": 156,
+        "private_day_median_tuition_2026_27": 23342,
+        "private_median_ratio": 8.0,
+        "ratio_gap_priv_minus_pub": -4.7
+      },
+      {
+        "metro_slug": "pennsylvania/pittsburgh",
+        "city_name": "Pittsburgh",
+        "state_code": "PA",
+        "census_region": "Northeast",
+        "universal_esa_state": 0,
+        "radius_miles": 18.0,
+        "public_schools": 315,
+        "charter_schools": 25,
+        "charter_share_of_public_pct": 7.94,
+        "public_districts": 79,
+        "public_enrollment": 168821,
+        "public_median_ratio": 13.0,
+        "primary_district_name": "Pittsburgh School District",
+        "primary_district_spending_fy24": 25747,
+        "metro_weighted_spending_fy24": 19949,
+        "private_schools_in_radius": 157,
+        "private_enrollment_in_radius": 26121,
+        "private_share_pct": 13.4,
+        "acs_private_k12_share": 12.4,
+        "acs_median_income": 75762,
+        "verified_2026_27_day_n": 35,
+        "private_day_median_tuition_2026_27": 14500,
+        "private_median_ratio": 8.5,
+        "ratio_gap_priv_minus_pub": -4.5
+      },
+      {
+        "metro_slug": "massachusetts/boston",
+        "city_name": "Boston",
+        "state_code": "MA",
+        "census_region": "Northeast",
+        "universal_esa_state": 0,
+        "radius_miles": 20.0,
+        "public_schools": 672,
+        "charter_schools": 30,
+        "charter_share_of_public_pct": 4.46,
+        "public_districts": 111,
+        "public_enrollment": 354579,
+        "public_median_ratio": 11.3,
+        "primary_district_name": "Boston School District",
+        "primary_district_spending_fy24": 39929,
+        "metro_weighted_spending_fy24": 26332,
+        "private_schools_in_radius": 272,
+        "private_enrollment_in_radius": 53705,
+        "private_share_pct": 13.2,
+        "acs_private_k12_share": 15.8,
+        "acs_median_income": 111042,
+        "verified_2026_27_day_n": 114,
+        "private_day_median_tuition_2026_27": 31894,
+        "private_median_ratio": 6.2,
+        "ratio_gap_priv_minus_pub": -5.1
+      }
+    ]
+  },
+  "panel4_tiebout_school_tuition_ols": {
+    "n": 6259,
+    "n_clusters_districts": 2491,
+    "r2": 0.7113,
+    "adj_r2": 0.7085,
+    "state_fe_count": 49,
+    "coefs": {
+      "intercept": {
+        "beta": 3.1255,
+        "se_cr1": 0.5065,
+        "se_hc3": 0.3521,
+        "t_cr1": 6.17,
+        "p_cr1": 0.0,
+        "stars": "***",
+        "ci95_beta": [
+          2.1324,
+          4.1187
+        ],
+        "pct_effect": 1903.1,
+        "pct_ci95": [
+          743.5,
+          6048.0
+        ]
+      },
+      "log_zoned_public_spend": {
+        "beta": 0.4668,
+        "se_cr1": 0.0518,
+        "se_hc3": 0.0353,
+        "t_cr1": 9.01,
+        "p_cr1": 0.0,
+        "stars": "***",
+        "ci95_beta": [
+          0.3652,
+          0.5684
+        ],
+        "pct_effect": 59.3,
+        "pct_ci95": [
+          44.1,
+          76.5
+        ]
+      },
+      "zoned_public_ratio": {
+        "beta": -0.0026,
+        "se_cr1": 0.0048,
+        "se_hc3": 0.0033,
+        "t_cr1": -0.54,
+        "p_cr1": 0.591694,
+        "stars": "",
+        "ci95_beta": [
+          -0.0119,
+          0.0068
+        ],
+        "pct_effect": -0.3,
+        "pct_ci95": [
+          -1.2,
+          0.7
+        ]
+      },
+      "log_1p_charter_5mi": {
+        "beta": 0.0183,
+        "se_cr1": 0.0096,
+        "se_hc3": 0.0056,
+        "t_cr1": 1.9,
+        "p_cr1": 0.057471,
+        "stars": "",
+        "ci95_beta": [
+          -0.0006,
+          0.0371
+        ],
+        "pct_effect": 1.8,
+        "pct_ci95": [
+          -0.1,
+          3.8
+        ]
+      },
+      "priv_ratio_le_8": {
+        "beta": 0.361,
+        "se_cr1": 0.022,
+        "se_hc3": 0.0142,
+        "t_cr1": 16.45,
+        "p_cr1": 0.0,
+        "stars": "***",
+        "ci95_beta": [
+          0.318,
+          0.4041
+        ],
+        "pct_effect": 43.4,
+        "pct_ci95": [
+          37.4,
+          49.8
+        ]
+      },
+      "nonsectarian": {
+        "beta": 0.5759,
+        "se_cr1": 0.0191,
+        "se_hc3": 0.016,
+        "t_cr1": 30.22,
+        "p_cr1": 0.0,
+        "stars": "***",
+        "ci95_beta": [
+          0.5385,
+          0.6132
+        ],
+        "pct_effect": 77.8,
+        "pct_ci95": [
+          71.3,
+          84.6
+        ]
+      },
+      "catholic": {
+        "beta": -0.2356,
+        "se_cr1": 0.0204,
+        "se_hc3": 0.0141,
+        "t_cr1": -11.53,
+        "p_cr1": 0.0,
+        "stars": "***",
+        "ci95_beta": [
+          -0.2757,
+          -0.1955
+        ],
+        "pct_effect": -21.0,
+        "pct_ci95": [
+          -24.1,
+          -17.8
+        ]
+      },
+      "is_ld": {
+        "beta": 0.9564,
+        "se_cr1": 0.0396,
+        "se_hc3": 0.0358,
+        "t_cr1": 24.17,
+        "p_cr1": 0.0,
+        "stars": "***",
+        "ci95_beta": [
+          0.8788,
+          1.034
+        ],
+        "pct_effect": 160.0,
+        "pct_ci95": [
+          140.8,
+          181.2
+        ]
+      },
+      "is_hs": {
+        "beta": 0.3769,
+        "se_cr1": 0.0162,
+        "se_hc3": 0.0147,
+        "t_cr1": 23.27,
+        "p_cr1": 0.0,
+        "stars": "***",
+        "ci95_beta": [
+          0.3451,
+          0.4086
+        ],
+        "pct_effect": 45.7,
+        "pct_ci95": [
+          41.2,
+          50.5
+        ]
+      },
+      "is_k12": {
+        "beta": -0.0317,
+        "se_cr1": 0.0151,
+        "se_hc3": 0.0146,
+        "t_cr1": -2.1,
+        "p_cr1": 0.036227,
+        "stars": "*",
+        "ci95_beta": [
+          -0.0614,
+          -0.002
+        ],
+        "pct_effect": -3.1,
+        "pct_ci95": [
+          -6.0,
+          -0.2
+        ]
+      },
+      "log_enr": {
+        "beta": 0.2958,
+        "se_cr1": 0.0087,
+        "se_hc3": 0.0067,
+        "t_cr1": 33.92,
+        "p_cr1": 0.0,
+        "stars": "***",
+        "ci95_beta": [
+          0.2787,
+          0.3129
+        ],
+        "pct_effect": 34.4,
+        "pct_ci95": [
+          32.1,
+          36.7
+        ]
+      },
+      "locale_city": {
+        "beta": 0.1683,
+        "se_cr1": 0.019,
+        "se_hc3": 0.0148,
+        "t_cr1": 8.84,
+        "p_cr1": 0.0,
+        "stars": "***",
+        "ci95_beta": [
+          0.131,
+          0.2056
+        ],
+        "pct_effect": 18.3,
+        "pct_ci95": [
+          14.0,
+          22.8
+        ]
+      },
+      "locale_suburb": {
+        "beta": 0.1629,
+        "se_cr1": 0.0161,
+        "se_hc3": 0.0138,
+        "t_cr1": 10.09,
+        "p_cr1": 0.0,
+        "stars": "***",
+        "ci95_beta": [
+          0.1312,
+          0.1945
+        ],
+        "pct_effect": 17.7,
+        "pct_ci95": [
+          14.0,
+          21.5
+        ]
+      }
+    }
+  },
+  "panel5_geocode_qa": {
+    "total_active_schools": 25501,
+    "unmatched_polygon_count": 118,
+    "unmatched_indexable_count": 1,
+    "reasons": {
+      "missing_coordinates": 118
+    },
+    "qa_csv_path": "C:\\Users\\Dan\\Documents\\PrivateSchool-ML-Arsenal\\public_context_2025_26\\unmatched_119_geocode_qa.csv"
+  }
+}

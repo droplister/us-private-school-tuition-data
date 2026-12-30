@@ -1,0 +1,16 @@
+dimension,segment,n_schools,median_sticker_usd,median_net_tuition_rev_2024_usd,median_990_spend_2024_usd,median_zoned_pub_spend_fy24_usd,median_ratio_sticker_to_pub,median_ratio_990_to_pub,pct_sticker_le_pub,pct_990_spend_le_pub,pct_of_apparent_below_that_flip_above_on_990
+national,All Nonprofit Day Schools (990 + Tuition + Exact District),1845,17640,17023,20022,17482,1.015,1.154,48.94,43.96,18.4
+sector,Catholic,70,11780,9134,13786,19926,0.6,0.757,81.43,71.43,17.5
+sector,Other Christian / Protestant,624,9900,8465,10110,14988,0.678,0.676,80.13,78.37,8.8
+sector,Jewish,63,28510,22078,31738,24330,1.358,1.649,33.33,22.22,47.6
+sector,Episcopal,37,24830,23210,26830,14518,1.44,1.631,21.62,13.51,62.5
+sector,Nonsectarian Independent,891,26950,26352,30630,19699,1.393,1.575,30.53,24.02,32.4
+sector,Learning Differences,107,32000,29999,37646,16217,2.048,2.138,9.35,8.41,40.0
+tuition_tier,"Under $15,000 sticker",781,9500,8428,10155,15140,0.616,0.654,92.7,81.69,14.5
+tuition_tier,"$15,000–$29,999 sticker",541,20950,19177,23019,17522,1.175,1.288,31.42,29.02,33.5
+tuition_tier,"$30,000–$44,999 sticker",296,36445,33504,39027,20072,1.812,1.954,3.04,4.39,44.4
+tuition_tier,"$45,000+ sticker",227,52950,49145,58101,25643,2.071,2.264,0.0,1.32,0.0
+public_district_quartile,"Low-Spend Public Districts (<$14,124)",461,12093,10690,12536,12564,0.977,1.018,52.06,49.02,17.9
+public_district_quartile,"Lower-Mid Public Districts ($14,124–$17,482)",461,13700,13537,15390,15541,0.887,0.995,58.13,50.11,19.8
+public_district_quartile,"Upper-Mid Public Districts ($17,482–$22,477)",460,19840,19244,23188,19686,1.011,1.159,49.35,44.35,16.3
+public_district_quartile,"High-Spend Public Districts (>=$22,477)",463,35300,33092,40650,25797,1.292,1.456,36.29,32.4,19.6

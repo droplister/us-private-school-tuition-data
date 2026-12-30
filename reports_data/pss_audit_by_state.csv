@@ -1,0 +1,52 @@
+state_code,state_name,total_corrections,replaced_count,removed_count,unique_schools_corrected
+AK,Alaska,28,18,10,18
+AL,Alabama,174,150,24,117
+AR,Arkansas,89,74,15,56
+AZ,Arizona,202,148,54,126
+CA,California,1936,1521,415,1149
+CO,Colorado,179,133,46,109
+CT,Connecticut,219,150,69,136
+DC,District of Columbia,57,37,20,29
+DE,Delaware,43,31,12,31
+FL,Florida,1293,1054,239,846
+GA,Georgia,408,322,86,270
+HI,Hawaii,66,57,9,40
+IA,Iowa,135,96,39,80
+ID,Idaho,57,39,18,42
+IL,Illinois,572,436,136,388
+IN,Indiana,300,221,79,199
+KS,Kansas,94,81,13,68
+KY,Kentucky,151,112,39,101
+LA,Louisiana,189,146,43,133
+MA,Massachusetts,434,309,125,275
+MD,Maryland,377,282,95,231
+ME,Maine,69,49,20,48
+MI,Michigan,343,250,93,225
+MN,Minnesota,257,196,61,178
+MO,Missouri,276,225,51,200
+MS,Mississippi,110,93,17,73
+MT,Montana,53,38,15,34
+NC,North Carolina,436,350,86,274
+ND,North Dakota,29,22,7,14
+NE,Nebraska,106,83,23,66
+NH,New Hampshire,97,66,31,55
+NJ,New Jersey,431,317,114,268
+NM,New Mexico,83,68,15,53
+NV,Nevada,48,44,4,36
+NY,New York,725,542,183,479
+OH,Ohio,649,517,132,405
+OK,Oklahoma,98,78,20,63
+OR,Oregon,209,159,50,128
+PA,Pennsylvania,670,509,161,423
+RI,Rhode Island,60,41,19,37
+SC,South Carolina,173,131,42,111
+SD,South Dakota,50,37,13,34
+TN,Tennessee,305,232,73,188
+TX,Texas,849,650,199,563
+UT,Utah,98,67,31,58
+VA,Virginia,501,393,108,301
+VT,Vermont,66,44,22,43
+WA,Washington,392,288,104,233
+WI,Wisconsin,425,306,119,293
+WV,West Virginia,64,48,16,42
+WY,Wyoming,14,12,2,10

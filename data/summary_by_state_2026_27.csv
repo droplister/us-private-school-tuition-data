@@ -1,0 +1,52 @@
+state_code,state_name,total_listed_schools,total_profiled_schools,verified_2026_27_day_n,day_median_usd,day_p25_usd,day_p75_usd,day_mean_usd,verified_2026_27_boarding_n,boarding_median_usd,acs_2024_median_household_income_usd,day_median_pct_of_state_income,public_schools_ccd_2025_26,charter_schools_ccd_2025_26,public_median_ratio,public_per_pupil_spending_fy24_usd,private_k12_share_pct,privateschool_state_url
+AK,Alaska,31,25,10,9500,6875,12979,10170,0,,89336,10.6,461,32,14.4,20703,3.0,https://privateschool.org/schools/alaska
+AL,Alabama,278,217,98,8247,6354,11494,9883,2,45712,62027,13.3,1367,26,16.7,13578,7.7,https://privateschool.org/schools/alabama
+AR,Arkansas,125,103,35,9994,8250,11692,10450,2,28525,58773,17.0,1060,101,14.2,13506,5.0,https://privateschool.org/schools/arkansas
+AZ,Arizona,281,231,87,13728,8650,20050,16022,3,60000,77315,17.8,1889,542,16.4,11924,5.6,https://privateschool.org/schools/arizona
+CA,California,2327,1805,859,16358,10155,33715,23443,21,79300,96334,17.0,8989,1259,21.5,19896,8.7,https://privateschool.org/schools/california
+CO,Colorado,241,200,92,12501,8438,29860,18713,3,75225,92470,13.5,1762,257,15.1,15683,5.2,https://privateschool.org/schools/colorado
+CT,Connecticut,258,234,107,25500,8334,53450,31565,20,79700,93760,27.2,974,23,11.8,24837,9.1,https://privateschool.org/schools/connecticut
+DC,District of Columbia,55,50,31,44247,21990,55173,39288,0,,106287,41.6,235,124,10.6,31529,16.7,https://privateschool.org/schools/district-of-columbia
+DE,Delaware,80,59,29,12825,8740,22200,16896,1,78500,82855,15.5,204,24,13.7,22147,9.5,https://privateschool.org/schools/delaware
+FL,Florida,2057,1534,543,11650,9400,16565,14633,1,60577,71711,16.2,3658,740,16.8,12686,13.5,https://privateschool.org/schools/florida
+GA,Georgia,598,470,200,13988,9058,22832,16944,2,61005,74664,18.7,2282,99,13.5,15763,7.7,https://privateschool.org/schools/georgia
+HI,Hawaii,99,85,44,16800,10950,23718,18896,3,74000,98317,17.1,296,40,13.7,23878,15.9,https://privateschool.org/schools/hawaii
+IA,Iowa,190,165,36,10114,8930,10849,10619,1,42000,73147,13.8,1307,10,13.5,13605,9.1,https://privateschool.org/schools/iowa
+ID,Idaho,104,82,41,7425,5700,8600,9166,3,52200,74636,9.9,686,86,16.8,11076,6.7,https://privateschool.org/schools/idaho
+IL,Illinois,925,786,317,8275,6490,14800,12513,3,79775,81702,10.1,3853,128,12.9,21118,9.6,https://privateschool.org/schools/illinois
+IN,Indiana,616,395,153,8900,7700,12075,10834,2,65358,70051,12.7,1890,136,14.8,13474,10.0,https://privateschool.org/schools/indiana
+KS,Kansas,180,161,42,7108,5082,10684,9140,1,26000,72639,9.8,1348,7,12.5,14924,7.4,https://privateschool.org/schools/kansas
+KY,Kentucky,263,209,109,9005,7000,12300,10854,1,11700,62417,14.4,1219,0,15.0,14585,8.5,https://privateschool.org/schools/kentucky
+LA,Louisiana,318,283,127,7900,6338,12120,9743,0,,60023,13.2,1227,143,13.2,15570,13.3,https://privateschool.org/schools/louisiana
+MA,Massachusetts,475,431,231,23170,10233,49642,30685,31,82000,101341,22.9,1728,72,11.7,24428,9.9,https://privateschool.org/schools/massachusetts
+MD,Maryland,484,385,211,16850,10425,29134,21470,6,66538,101652,16.6,1311,49,14.0,20213,11.6,https://privateschool.org/schools/maryland
+ME,Maine,119,92,33,16000,7850,26900,21458,9,64500,71773,22.3,553,11,10.9,19835,8.0,https://privateschool.org/schools/maine
+MI,Michigan,595,489,196,8200,6081,11412,10375,2,69500,71149,11.5,2894,373,16.2,16256,8.0,https://privateschool.org/schools/michigan
+MN,Minnesota,396,338,155,6716,4975,11080,10143,4,52675,87556,7.7,1880,306,14.2,16287,8.3,https://privateschool.org/schools/minnesota
+MO,Missouri,512,398,133,9000,7010,18300,13588,3,56400,68920,13.1,2283,80,12.4,13698,9.9,https://privateschool.org/schools/missouri
+MS,Mississippi,182,149,54,7126,5988,8216,7834,0,,54915,13.0,852,10,14.2,12309,9.1,https://privateschool.org/schools/mississippi
+MT,Montana,101,68,23,9626,7160,12478,10307,1,20030,69922,13.8,826,0,11.9,13950,6.7,https://privateschool.org/schools/montana
+NC,North Carolina,633,517,238,11072,7944,17729,14189,6,45172,69904,15.8,2598,221,14.9,12985,8.0,https://privateschool.org/schools/north-carolina
+ND,North Dakota,50,33,12,8464,7988,9702,9194,0,,75949,11.1,517,0,10.6,16456,8.1,https://privateschool.org/schools/north-dakota
+NE,Nebraska,176,155,50,5750,4238,8428,7063,0,,74985,7.7,1017,0,12.7,15558,10.1,https://privateschool.org/schools/nebraska
+NH,New Hampshire,123,103,47,14250,8225,35282,21312,13,80800,95628,14.9,502,47,10.9,23135,10.8,https://privateschool.org/schools/new-hampshire
+NJ,New Jersey,685,522,175,16300,8558,30280,22289,5,81950,101050,16.1,2373,84,11.1,26475,11.0,https://privateschool.org/schools/new-jersey
+NM,New Mexico,125,100,29,8484,6980,17643,13006,0,,62125,13.7,826,101,,17703,5.5,https://privateschool.org/schools/new-mexico
+NV,Nevada,91,68,21,13000,9110,18800,15377,0,,75561,17.2,666,98,17.1,14807,4.6,https://privateschool.org/schools/nevada
+NY,New York,1263,909,368,13400,6946,39015,25097,14,80148,84578,15.8,4584,347,10.9,31858,12.5,https://privateschool.org/schools/new-york
+OH,Ohio,1028,674,291,8408,6800,12483,11922,4,65448,69680,12.1,3458,349,16.8,16412,11.8,https://privateschool.org/schools/ohio
+OK,Oklahoma,146,133,45,9860,8500,14370,11961,0,,63603,15.5,1774,78,15.1,12126,4.8,https://privateschool.org/schools/oklahoma
+OR,Oregon,291,240,117,11200,8550,17550,14390,3,76210,80426,13.9,1253,130,17.3,16871,8.2,https://privateschool.org/schools/oregon
+PA,Pennsylvania,1843,827,320,9840,6994,17992,15683,11,75000,76081,12.9,2823,173,12.8,19184,12.8,https://privateschool.org/schools/pennsylvania
+RI,Rhode Island,83,74,31,17500,7798,33475,23504,2,80615,86372,20.3,298,42,12.9,22017,10.8,https://privateschool.org/schools/rhode-island
+SC,South Carolina,275,217,108,9574,6938,14778,11839,1,31995,66818,14.3,1211,111,13.6,14993,6.9,https://privateschool.org/schools/south-carolina
+SD,South Dakota,72,59,16,6675,5665,8552,6934,1,14352,72421,9.2,642,0,12.5,12796,10.0,https://privateschool.org/schools/south-dakota
+TN,Tennessee,431,331,115,13625,9460,19998,16637,6,67340,67097,20.3,1839,118,,12928,9.5,https://privateschool.org/schools/tennessee
+TX,Texas,1111,937,397,13320,9000,22800,16509,5,65480,76292,17.5,8363,1095,14.4,12701,4.5,https://privateschool.org/schools/texas
+UT,Utah,133,89,25,9500,7875,14990,13801,1,75700,91750,10.4,1000,146,20.8,11346,2.3,https://privateschool.org/schools/utah
+VA,Virginia,585,473,207,14900,10078,24755,18864,16,67650,90974,16.4,1873,7,13.6,17107,8.4,https://privateschool.org/schools/virginia
+VT,Vermont,96,76,39,21775,13940,26282,25971,10,77248,78024,27.9,286,0,10.4,24252,9.1,https://privateschool.org/schools/vermont
+WA,Washington,500,411,242,14795,10012,25491,19195,3,56700,94952,15.6,2082,16,16.5,18287,8.5,https://privateschool.org/schools/washington
+WI,Wisconsin,783,605,200,6150,4441,8849,7519,1,18500,75670,8.1,2061,220,12.9,15903,15.1,https://privateschool.org/schools/wisconsin
+WV,West Virginia,105,78,27,6600,6000,8700,7772,1,57000,57917,11.4,618,7,13.1,15493,4.4,https://privateschool.org/schools/west-virginia
+WY,Wyoming,29,23,9,7000,6205,7125,11626,0,,74815,9.4,313,8,10.9,20527,1.9,https://privateschool.org/schools/wyoming

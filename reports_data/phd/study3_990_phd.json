@@ -1,0 +1,348 @@
+{
+  "balanced_panel_2020_2024": {
+    "n_schools": 2507,
+    "cpi_deflator_source": "BLS CPI-U Annual Averages (2020=258.811 -> 2024=313.689, +21.2% cumulative inflation)",
+    "yearly_margins_and_deficits": [
+      {
+        "tax_year": 2020,
+        "n_balanced_schools": 2507,
+        "median_operating_margin_pct": 2.4,
+        "margin_ci95": [
+          1.9,
+          2.9
+        ],
+        "pct_running_deficit": 38.81,
+        "deficit_ci95": [
+          36.92,
+          40.73
+        ]
+      },
+      {
+        "tax_year": 2021,
+        "n_balanced_schools": 2507,
+        "median_operating_margin_pct": 10.3,
+        "margin_ci95": [
+          9.8,
+          11.0
+        ],
+        "pct_running_deficit": 17.91,
+        "deficit_ci95": [
+          16.46,
+          19.46
+        ]
+      },
+      {
+        "tax_year": 2022,
+        "n_balanced_schools": 2507,
+        "median_operating_margin_pct": 8.9,
+        "margin_ci95": [
+          8.2,
+          9.6
+        ],
+        "pct_running_deficit": 22.7,
+        "deficit_ci95": [
+          21.1,
+          24.38
+        ]
+      },
+      {
+        "tax_year": 2023,
+        "n_balanced_schools": 2507,
+        "median_operating_margin_pct": 4.4,
+        "margin_ci95": [
+          3.8,
+          5.0
+        ],
+        "pct_running_deficit": 33.15,
+        "deficit_ci95": [
+          31.33,
+          35.01
+        ]
+      },
+      {
+        "tax_year": 2024,
+        "n_balanced_schools": 2507,
+        "median_operating_margin_pct": 2.8,
+        "margin_ci95": [
+          2.4,
+          3.4
+        ],
+        "pct_running_deficit": 39.21,
+        "deficit_ci95": [
+          37.32,
+          41.14
+        ]
+      }
+    ],
+    "real_4yr_expense_growth_pct": {
+      "n": 2507,
+      "median": 8.2,
+      "ci_lo": 7.4,
+      "ci_hi": 9.2,
+      "p25": -2.0,
+      "p75": 25.3,
+      "mean": 16.4
+    },
+    "real_4yr_tuition_rev_growth_pct": {
+      "n": 2475,
+      "median": 7.3,
+      "ci_lo": 6.4,
+      "ci_hi": 8.7,
+      "p25": -3.9,
+      "p75": 27.3,
+      "mean": 16.7
+    }
+  },
+  "cross_sectional_robustness": {
+    "day_all_latest_2022_24": {
+      "n": 1873,
+      "median_spend_ps": 20168,
+      "median_rev_ps": 17130,
+      "median_subsidy_ps": 2514,
+      "subsidy_ci95": [
+        2365,
+        2753
+      ],
+      "pct_spend_gt_rev": 88.79,
+      "pct_spend_gt_rev_ci95": [
+        87.28,
+        90.14
+      ]
+    },
+    "day_winsorized_1_99": {
+      "n": 1835,
+      "median_spend_ps": 19899,
+      "median_rev_ps": 16702,
+      "median_subsidy_ps": 2514,
+      "subsidy_ci95": [
+        2363,
+        2753
+      ],
+      "pct_spend_gt_rev": 89.59,
+      "pct_spend_gt_rev_ci95": [
+        88.11,
+        90.91
+      ]
+    },
+    "day_strict_tax_year_2024_only": {
+      "n": 1428,
+      "median_spend_ps": 23359,
+      "median_rev_ps": 19418,
+      "median_subsidy_ps": 2814,
+      "subsidy_ci95": [
+        2494,
+        3071
+      ],
+      "pct_spend_gt_rev": 89.71,
+      "pct_spend_gt_rev_ci95": [
+        88.02,
+        91.18
+      ]
+    },
+    "boarding_all_latest_2022_24": {
+      "n": 154,
+      "median_spend_ps": 85240,
+      "median_rev_ps": 65666,
+      "median_subsidy_ps": 17275,
+      "subsidy_ci95": [
+        14660,
+        20873
+      ],
+      "pct_spend_gt_rev": 98.05,
+      "pct_spend_gt_rev_ci95": [
+        94.43,
+        99.34
+      ]
+    },
+    "boarding_winsorized_1_99": {
+      "n": 150,
+      "median_spend_ps": 85240,
+      "median_rev_ps": 65666,
+      "median_subsidy_ps": 17275,
+      "subsidy_ci95": [
+        14658,
+        21338
+      ],
+      "pct_spend_gt_rev": 99.33,
+      "pct_spend_gt_rev_ci95": [
+        96.32,
+        99.88
+      ]
+    }
+  },
+  "endowment_concentration_and_capital": {
+    "n_endowed_schools": 1107,
+    "total_endowment_billions_usd": 35.34,
+    "gini_total_endowment": 0.8009,
+    "gini_endowment_per_student": 0.748,
+    "top_1pct_schools_n": 11,
+    "top_1pct_share_of_wealth_pct": 25.8,
+    "top_5pct_share_of_wealth_pct": 53.2,
+    "top_10pct_share_of_wealth_pct": 68.4,
+    "bottom_50pct_share_of_wealth_pct": 2.5,
+    "median_runway_years_day": 0.39,
+    "median_runway_years_boarding": 1.34,
+    "median_land_bldg_per_student_day": 14718,
+    "median_land_bldg_per_student_boarding": 88784
+  },
+  "high_tuition_high_aid_regression": {
+    "discount_rate_pp_model": {
+      "n": 990,
+      "r2": 0.2396,
+      "adj_r2": 0.1983,
+      "coefs": {
+        "log_price": {
+          "beta": 3.1145,
+          "se_cr1": 1.0629,
+          "se_hc3": 1.1047,
+          "t_cr1": 2.93,
+          "p_cr1": 0.005304,
+          "stars": "**",
+          "ci95_beta": [
+            0.9737,
+            5.2554
+          ]
+        },
+        "log_endow_ps": {
+          "beta": 0.3843,
+          "se_cr1": 0.0885,
+          "se_hc3": 0.0967,
+          "t_cr1": 4.34,
+          "p_cr1": 7.8e-05,
+          "stars": "***",
+          "ci95_beta": [
+            0.2062,
+            0.5625
+          ]
+        },
+        "is_boarding": {
+          "beta": 0.3635,
+          "se_cr1": 1.2757,
+          "se_hc3": 1.1393,
+          "t_cr1": 0.28,
+          "p_cr1": 0.776992,
+          "stars": "",
+          "ci95_beta": [
+            -2.2059,
+            2.9329
+          ]
+        },
+        "nonsectarian": {
+          "beta": -5.3375,
+          "se_cr1": 0.978,
+          "se_hc3": 0.9037,
+          "t_cr1": -5.46,
+          "p_cr1": 2e-06,
+          "stars": "***",
+          "ci95_beta": [
+            -7.3073,
+            -3.3677
+          ]
+        },
+        "catholic": {
+          "beta": -0.6222,
+          "se_cr1": 3.0113,
+          "se_hc3": 3.0447,
+          "t_cr1": -0.21,
+          "p_cr1": 0.837234,
+          "stars": "",
+          "ci95_beta": [
+            -6.6872,
+            5.4428
+          ]
+        },
+        "log_enr": {
+          "beta": -3.2238,
+          "se_cr1": 0.5249,
+          "se_hc3": 0.4706,
+          "t_cr1": -6.14,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            -4.2811,
+            -2.1666
+          ]
+        }
+      }
+    },
+    "pct_students_aided_pp_model": {
+      "n": 942,
+      "r2": 0.2031,
+      "adj_r2": 0.1574,
+      "coefs": {
+        "log_price": {
+          "beta": 2.9659,
+          "se_cr1": 1.8663,
+          "se_hc3": 2.0031,
+          "t_cr1": 1.59,
+          "p_cr1": 0.119009,
+          "stars": "",
+          "ci95_beta": [
+            -0.7929,
+            6.7248
+          ]
+        },
+        "log_endow_ps": {
+          "beta": 0.5061,
+          "se_cr1": 0.1271,
+          "se_hc3": 0.1876,
+          "t_cr1": 3.98,
+          "p_cr1": 0.000246,
+          "stars": "***",
+          "ci95_beta": [
+            0.2502,
+            0.7621
+          ]
+        },
+        "is_boarding": {
+          "beta": 7.1389,
+          "se_cr1": 2.3181,
+          "se_hc3": 2.3356,
+          "t_cr1": 3.08,
+          "p_cr1": 0.003527,
+          "stars": "**",
+          "ci95_beta": [
+            2.4701,
+            11.8078
+          ]
+        },
+        "nonsectarian": {
+          "beta": -10.3426,
+          "se_cr1": 1.8941,
+          "se_hc3": 1.862,
+          "t_cr1": -5.46,
+          "p_cr1": 2e-06,
+          "stars": "***",
+          "ci95_beta": [
+            -14.1575,
+            -6.5277
+          ]
+        },
+        "catholic": {
+          "beta": 1.451,
+          "se_cr1": 5.084,
+          "se_hc3": 5.52,
+          "t_cr1": 0.29,
+          "p_cr1": 0.776641,
+          "stars": "",
+          "ci95_beta": [
+            -8.7886,
+            11.6907
+          ]
+        },
+        "log_enr": {
+          "beta": -7.1985,
+          "se_cr1": 0.8917,
+          "se_hc3": 0.9069,
+          "t_cr1": -8.07,
+          "p_cr1": 0.0,
+          "stars": "***",
+          "ci95_beta": [
+            -8.9945,
+            -5.4026
+          ]
+        }
+      }
+    }
+  }
+}
