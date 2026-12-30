@@ -3,7 +3,16 @@ message: "If you use this dataset or companion models, please cite PrivateSchool
 title: "U.S. Private School Tuition Dataset (2026–27) and Local Verification Models"
 version: "1.0.0"
 date-released: "2026-12-29"
+doi: "10.5281/zenodo.25777404"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25777404"
+    description: "Version 1.0.0 archived 2026-27 snapshot on Zenodo"
+  - type: doi
+    value: "10.5281/zenodo.25777403"
+    description: "Concept DOI resolving to latest archived release on Zenodo"
 license: CC-BY-4.0
+repository-code: "https://github.com/droplister/us-private-school-tuition-data"
 url: "https://privateschool.org/reports/private-school-tuition-2026-27"
 authors:
   - name: "PrivateSchool.org"

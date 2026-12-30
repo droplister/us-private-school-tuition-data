@@ -1,5 +1,6 @@
 # PrivateSchool.org — Open U.S. Private School Tuition Dataset & Local 8 GB GPU ML Pipeline
 
+[![DOI](https://zenodo.org/badge/github/1517539297.svg)](https://doi.org/10.5281/zenodo.25777403)
 [![License: CC BY 4.0 (Data)](https://img.shields.io/badge/Data%20License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![License: MIT (Code)](https://img.shields.io/badge/Code%20License-MIT-blue.svg)](LICENSE-CODE-MIT.txt)
 [![Live Reports](https://img.shields.io/badge/Research-PrivateSchool.org-00663F.svg)](https://privateschool.org/reports)
@@ -99,6 +100,7 @@ Rather than burning cloud API tokens on repetitive extraction, verification, and
 
 ## 4. Citation & License
 
+- **Permanent Archival DOI (Zenodo):** [`10.5281/zenodo.25777404`](https://doi.org/10.5281/zenodo.25777404) (`v1.0.0` snapshot) · Concept DOI (always latest): [`10.5281/zenodo.25777403`](https://doi.org/10.5281/zenodo.25777403)
 - **Data (`data/*.csv`):** [CC BY 4.0](LICENSE-DATA-CC-BY-4.0.txt) — Attribution to **PrivateSchool.org** (`https://privateschool.org/reports/private-school-tuition-2026-27`).
 - **Code & Examples:** [MIT License](LICENSE-CODE-MIT.txt).
 - **Models:** Apache-2.0 (`Qwen3-4B` derivatives) / MIT (`SigLIP 2` linear head).
@@ -108,7 +110,9 @@ Rather than burning cloud API tokens on repetitive extraction, verification, and
   author       = {PrivateSchool.org},
   title        = {U.S. Private School Tuition Dataset (2026-27)},
   year         = {2026},
-  publisher    = {PrivateSchool.org},
+  version      = {1.0.0},
+  publisher    = {Zenodo / PrivateSchool.org},
+  doi          = {10.5281/zenodo.25777404},
   url          = {https://privateschool.org/reports/private-school-tuition-2026-27}
 }
 ```
