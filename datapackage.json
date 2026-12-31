@@ -1,0 +1,1111 @@
+{
+  "profile": "tabular-data-package",
+  "name": "us-private-school-tuition-2026-27",
+  "title": "U.S. Private School Tuition Dataset (2026-27)",
+  "version": "1.0.1",
+  "id": "https://doi.org/10.5281/zenodo.25779835",
+  "homepage": "https://privateschool.org/reports/private-school-tuition",
+  "description": "Primary-source verified 2026-27 (n=7,150) and 2025-26 (n=422) day and boarding tuition for 7,572 U.S. private K-12 schools, linked to federal NCES Private School Survey (PPIN) IDs and 100% exact polygon-zoned public school districts (NCES CCD SY 2025-26 ratios and U.S. Census Bureau FY 2024 F-33 per-pupil spending), plus state, metro, ESA/voucher, IRS Form 990, and NCES PSS audit tables.",
+  "keywords": [
+    "education",
+    "private-schools",
+    "tuition",
+    "nces",
+    "k-12",
+    "school-choice",
+    "esa",
+    "vouchers",
+    "public-districts",
+    "united-states"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Dan Anderson (PrivateSchool.org)",
+      "role": "author",
+      "path": "https://privateschool.org"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Published school tuition schedules and PDFs (7,572 U.S. private schools)",
+      "path": "https://privateschool.org/methods"
+    },
+    {
+      "title": "NCES Private School Universe Survey (PSS)",
+      "path": "https://nces.ed.gov/surveys/pss/"
+    },
+    {
+      "title": "NCES Common Core of Data (CCD) & EDGE School District Boundaries",
+      "path": "https://nces.ed.gov/ccd/"
+    },
+    {
+      "title": "U.S. Census Bureau Annual Survey of School System Finances (F-33) & ACS 2024",
+      "path": "https://www.census.gov/programs-surveys/school-finances.html"
+    }
+  ],
+  "resources": [
+    {
+      "name": "schools_tuition_2026_27",
+      "path": "data/schools_tuition_2026_27.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 2169038,
+      "hash": "sha256:aa2e5308511443afc6d5971af2ef778b1939b33620b1cf44413452bc92790c46",
+      "rows": 7572,
+      "description": "Primary-source verified 2026-27 (n=7,150) and 2025-26 (n=422) day and boarding tuition for 7,572 U.S. private K-12 schools linked to federal NCES PPIN IDs and 100% polygon-zoned public school districts (NCES CCD ratios and Census F-33 per-pupil spending).",
+      "schema": {
+        "fields": [
+          {
+            "name": "ppin",
+            "type": "string"
+          },
+          {
+            "name": "school_name",
+            "type": "string"
+          },
+          {
+            "name": "city",
+            "type": "string"
+          },
+          {
+            "name": "state_code",
+            "type": "string"
+          },
+          {
+            "name": "metro_name",
+            "type": "string"
+          },
+          {
+            "name": "zip",
+            "type": "string"
+          },
+          {
+            "name": "locale",
+            "type": "string"
+          },
+          {
+            "name": "school_type",
+            "type": "string"
+          },
+          {
+            "name": "is_boarding",
+            "type": "integer"
+          },
+          {
+            "name": "is_day",
+            "type": "integer"
+          },
+          {
+            "name": "is_learning_diff",
+            "type": "integer"
+          },
+          {
+            "name": "religious_affiliation",
+            "type": "string"
+          },
+          {
+            "name": "gender_policy",
+            "type": "string"
+          },
+          {
+            "name": "grade_low",
+            "type": "string"
+          },
+          {
+            "name": "grade_high",
+            "type": "integer"
+          },
+          {
+            "name": "grade_band",
+            "type": "string"
+          },
+          {
+            "name": "enrollment",
+            "type": "integer"
+          },
+          {
+            "name": "student_teacher_ratio",
+            "type": "number"
+          },
+          {
+            "name": "tuition_year",
+            "type": "string"
+          },
+          {
+            "name": "tuition_model",
+            "type": "string"
+          },
+          {
+            "name": "tuition_day_usd",
+            "type": "integer"
+          },
+          {
+            "name": "tuition_boarding_usd",
+            "type": "integer"
+          },
+          {
+            "name": "tuition_five_day_usd",
+            "type": "integer"
+          },
+          {
+            "name": "checked_at",
+            "type": "string"
+          },
+          {
+            "name": "zoned_public_leaid",
+            "type": "string"
+          },
+          {
+            "name": "zoned_public_district_name",
+            "type": "string"
+          },
+          {
+            "name": "zoned_district_median_ratio",
+            "type": "number"
+          },
+          {
+            "name": "zoned_district_fy24_per_pupil_spending",
+            "type": "integer"
+          },
+          {
+            "name": "privateschool_url",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "summary_by_state_2026_27",
+      "path": "data/summary_by_state_2026_27.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 7143,
+      "hash": "sha256:337851bc999219b35f54b794a3085c58cc1b4680f64bd118522d4a8ca5c6eee0",
+      "rows": 51,
+      "description": "50 states + DC tuition quartiles, Census ACS 2024 median household income ratios, NCES CCD public/charter counts, and FY 2024 public per-pupil spending.",
+      "schema": {
+        "fields": [
+          {
+            "name": "state_code",
+            "type": "string"
+          },
+          {
+            "name": "state_name",
+            "type": "string"
+          },
+          {
+            "name": "total_listed_schools",
+            "type": "integer"
+          },
+          {
+            "name": "total_profiled_schools",
+            "type": "integer"
+          },
+          {
+            "name": "verified_2026_27_day_n",
+            "type": "integer"
+          },
+          {
+            "name": "day_median_usd",
+            "type": "integer"
+          },
+          {
+            "name": "day_p25_usd",
+            "type": "integer"
+          },
+          {
+            "name": "day_p75_usd",
+            "type": "integer"
+          },
+          {
+            "name": "day_mean_usd",
+            "type": "integer"
+          },
+          {
+            "name": "verified_2026_27_boarding_n",
+            "type": "integer"
+          },
+          {
+            "name": "boarding_median_usd",
+            "type": "integer"
+          },
+          {
+            "name": "acs_2024_median_household_income_usd",
+            "type": "integer"
+          },
+          {
+            "name": "day_median_pct_of_state_income",
+            "type": "string"
+          },
+          {
+            "name": "public_schools_ccd_2025_26",
+            "type": "integer"
+          },
+          {
+            "name": "charter_schools_ccd_2025_26",
+            "type": "integer"
+          },
+          {
+            "name": "public_median_ratio",
+            "type": "number"
+          },
+          {
+            "name": "public_per_pupil_spending_fy24_usd",
+            "type": "integer"
+          },
+          {
+            "name": "private_k12_share_pct",
+            "type": "number"
+          },
+          {
+            "name": "privateschool_state_url",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "summary_by_metro_2026_27",
+      "path": "data/summary_by_metro_2026_27.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 7677,
+      "hash": "sha256:a4da3b99cc8baa9b0361ebcb7f1f68c1ed0035d758c655404839188cfb0c48ef",
+      "rows": 115,
+      "description": "115 U.S. metro areas (n >= 10 verified schools) paired with official metro-radius public and charter school benchmarks.",
+      "schema": {
+        "fields": [
+          {
+            "name": "metro_name",
+            "type": "string"
+          },
+          {
+            "name": "verified_2026_27_day_n",
+            "type": "integer"
+          },
+          {
+            "name": "day_median_usd",
+            "type": "integer"
+          },
+          {
+            "name": "day_p25_usd",
+            "type": "integer"
+          },
+          {
+            "name": "day_p75_usd",
+            "type": "integer"
+          },
+          {
+            "name": "day_mean_usd",
+            "type": "integer"
+          },
+          {
+            "name": "public_schools_ccd_2025_26",
+            "type": "integer"
+          },
+          {
+            "name": "charter_schools_ccd_2025_26",
+            "type": "integer"
+          },
+          {
+            "name": "public_median_ratio",
+            "type": "number"
+          },
+          {
+            "name": "metro_weighted_public_spending_fy24_usd",
+            "type": "integer"
+          },
+          {
+            "name": "private_k12_share_pct",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "summary_by_school_type_2026_27",
+      "path": "data/summary_by_school_type_2026_27.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 1362,
+      "hash": "sha256:e1117fa0fa56e2d43938fdedb5dc658050e276a13b024c803b1dc470004ecbef",
+      "rows": 21,
+      "description": "National 2026-27 tuition benchmarks by day/boarding, grade span, learning-differences specialty, and religious affiliation.",
+      "schema": {
+        "fields": [
+          {
+            "name": "dimension",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "verified_2026_27_n",
+            "type": "integer"
+          },
+          {
+            "name": "median_usd",
+            "type": "integer"
+          },
+          {
+            "name": "p25_usd",
+            "type": "integer"
+          },
+          {
+            "name": "p75_usd",
+            "type": "integer"
+          },
+          {
+            "name": "mean_usd",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "esa_voucher_coverage_2026_27",
+      "path": "reports_data/esa_voucher_coverage_2026_27.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 7660,
+      "hash": "sha256:5dc96a671e33ed9b7a955b1c9d0dcaa6e5fff21c62b07c2aa4607e13e824e767",
+      "rows": 34,
+      "description": "State ESA and voucher award amounts compared against verified 2026-27 private day tuition across participating states.",
+      "schema": {
+        "fields": [
+          {
+            "name": "program_id",
+            "type": "string"
+          },
+          {
+            "name": "state_code",
+            "type": "string"
+          },
+          {
+            "name": "state_name",
+            "type": "string"
+          },
+          {
+            "name": "program_name",
+            "type": "string"
+          },
+          {
+            "name": "is_universal",
+            "type": "integer"
+          },
+          {
+            "name": "is_special_needs",
+            "type": "integer"
+          },
+          {
+            "name": "funding_status",
+            "type": "string"
+          },
+          {
+            "name": "academic_year",
+            "type": "string"
+          },
+          {
+            "name": "max_award_usd",
+            "type": "integer"
+          },
+          {
+            "name": "disability_award_usd",
+            "type": "integer"
+          },
+          {
+            "name": "state_verified_2026_27_schools",
+            "type": "string"
+          },
+          {
+            "name": "state_median_day_tuition_usd",
+            "type": "string"
+          },
+          {
+            "name": "state_p25_day_tuition_usd",
+            "type": "string"
+          },
+          {
+            "name": "state_p75_day_tuition_usd",
+            "type": "string"
+          },
+          {
+            "name": "award_pct_of_state_median_tuition",
+            "type": "string"
+          },
+          {
+            "name": "out_of_pocket_gap_at_median_usd",
+            "type": "integer"
+          },
+          {
+            "name": "pct_state_schools_fully_covered",
+            "type": "string"
+          },
+          {
+            "name": "confirmed_participating_schools",
+            "type": "integer"
+          },
+          {
+            "name": "participating_with_2026_27_tuition",
+            "type": "integer"
+          },
+          {
+            "name": "participating_median_day_tuition_usd",
+            "type": "integer"
+          },
+          {
+            "name": "pct_participating_schools_fully_covered",
+            "type": "number"
+          },
+          {
+            "name": "official_url",
+            "type": "string"
+          },
+          {
+            "name": "award_rule",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "study2_esa_coverage_by_grade",
+      "path": "reports_data/study2_esa_coverage_by_grade.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 881,
+      "hash": "sha256:c99c9b1302df971911aa51ede3a0c9b11d06b36dd6a8af4025add950219057b2",
+      "rows": 9,
+      "description": "State ESA/voucher coverage rates broken out by elementary, middle, and high school grade bands.",
+      "schema": {
+        "fields": [
+          {
+            "name": "scenario",
+            "type": "string"
+          },
+          {
+            "name": "grade_band",
+            "type": "string"
+          },
+          {
+            "name": "n_schools",
+            "type": "integer"
+          },
+          {
+            "name": "n_fully_covered",
+            "type": "integer"
+          },
+          {
+            "name": "pct_fully_covered",
+            "type": "number"
+          },
+          {
+            "name": "ci95_lo",
+            "type": "number"
+          },
+          {
+            "name": "ci95_hi",
+            "type": "number"
+          },
+          {
+            "name": "median_tuition_usd",
+            "type": "integer"
+          },
+          {
+            "name": "median_award_usd",
+            "type": "integer"
+          },
+          {
+            "name": "median_coverage_ratio_pct",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "irs_990_spending_vs_tuition_summary",
+      "path": "reports_data/irs_990_spending_vs_tuition_summary.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 645,
+      "hash": "sha256:b74197ca5040174b90000f6ab02d759c0226e26c22c1f8262864dcde598a4ec0",
+      "rows": 6,
+      "description": "IRS Form 990 operating expenditure per student vs. published sticker tuition across nonprofit independent schools.",
+      "schema": {
+        "fields": [
+          {
+            "name": "segment",
+            "type": "string"
+          },
+          {
+            "name": "n_schools",
+            "type": "integer"
+          },
+          {
+            "name": "median_sticker_usd",
+            "type": "integer"
+          },
+          {
+            "name": "median_990_tuition_rev_per_student_usd",
+            "type": "integer"
+          },
+          {
+            "name": "median_990_total_spend_per_student_usd",
+            "type": "integer"
+          },
+          {
+            "name": "median_philanthropic_subsidy_per_student_usd",
+            "type": "string"
+          },
+          {
+            "name": "pct_spending_more_than_collected_tuition",
+            "type": "number"
+          },
+          {
+            "name": "pct_spending_more_than_sticker",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "irs_990_financial_aid_discounts",
+      "path": "reports_data/irs_990_financial_aid_discounts.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 631,
+      "hash": "sha256:3020dbf3fdbafbd7c4b29623a781c33603cf4e3676288b36b95c20fbf227355d",
+      "rows": 6,
+      "description": "IRS Form 990 Schedule I/Part IX tuition discount rates across nonprofit private schools.",
+      "schema": {
+        "fields": [
+          {
+            "name": "segment",
+            "type": "string"
+          },
+          {
+            "name": "n_schools",
+            "type": "integer"
+          },
+          {
+            "name": "median_sticker_usd",
+            "type": "integer"
+          },
+          {
+            "name": "median_aid_per_enrolled_student_usd",
+            "type": "string"
+          },
+          {
+            "name": "median_effective_discount_pct",
+            "type": "number"
+          },
+          {
+            "name": "implied_median_net_tuition_usd",
+            "type": "integer"
+          },
+          {
+            "name": "median_pct_students_receiving_aid",
+            "type": "string"
+          },
+          {
+            "name": "median_award_per_recipient_usd",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "pss_30yr_survival_1993_to_2024",
+      "path": "reports_data/pss_30yr_survival_1993_to_2024.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 582,
+      "hash": "sha256:bb238b57eb155cd7564b2aebbd1e5a1acf1ffaaa6428938108cac7f883ef8cc7",
+      "rows": 13,
+      "description": "30-year national private school counts and weighted enrollment series from NCES Private School Survey (1993-2024).",
+      "schema": {
+        "fields": [
+          {
+            "name": "dimension",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "schools_open_1993_94",
+            "type": "integer"
+          },
+          {
+            "name": "still_open_30yr_later",
+            "type": "integer"
+          },
+          {
+            "name": "survival_rate_pct",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "pss_audit_by_field",
+      "path": "reports_data/pss_audit_by_field.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 694,
+      "hash": "sha256:5682ce88cf1544dff00711c3d0acb308b25cfafb70f8ae57dd42219c63e2c840",
+      "rows": 26,
+      "description": "Field-level audit comparing federal NCES PSS 2021-22 records against live 2026-27 school websites.",
+      "schema": {
+        "fields": [
+          {
+            "name": "field",
+            "type": "string"
+          },
+          {
+            "name": "total_corrections",
+            "type": "integer"
+          },
+          {
+            "name": "replaced_count",
+            "type": "integer"
+          },
+          {
+            "name": "removed_count",
+            "type": "integer"
+          },
+          {
+            "name": "unique_schools",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "pss_audit_by_state",
+      "path": "reports_data/pss_audit_by_state.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 1504,
+      "hash": "sha256:c113503fce2efc51b5bfb5165b847ab8be13ba1caa70b7ec6b91bed49fec240e",
+      "rows": 51,
+      "description": "State-level audit of NCES PSS coverage, closures, and enrollment changes.",
+      "schema": {
+        "fields": [
+          {
+            "name": "state_code",
+            "type": "string"
+          },
+          {
+            "name": "state_name",
+            "type": "string"
+          },
+          {
+            "name": "total_corrections",
+            "type": "integer"
+          },
+          {
+            "name": "replaced_count",
+            "type": "integer"
+          },
+          {
+            "name": "removed_count",
+            "type": "integer"
+          },
+          {
+            "name": "unique_schools_corrected",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "tuition_selection_bias_audit",
+      "path": "reports_data/tuition_selection_bias_audit.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 504,
+      "hash": "sha256:1219becba226d6c005c1ab86fe1fb8dc936a7bc0b3137d8becc03c9b5e9e4f26",
+      "rows": 8,
+      "description": "Selection-bias audit comparing schools that publish tuition online vs. non-publishing schools.",
+      "schema": {
+        "fields": [
+          {
+            "name": "segment",
+            "type": "string"
+          },
+          {
+            "name": "profiled_schools",
+            "type": "integer"
+          },
+          {
+            "name": "published_tuition_n",
+            "type": "integer"
+          },
+          {
+            "name": "publication_rate_pct",
+            "type": "number"
+          },
+          {
+            "name": "median_enr_publishing",
+            "type": "integer"
+          },
+          {
+            "name": "median_enr_hidden",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "study5_state_public_private_2026_27",
+      "path": "reports_data/study5_state_public_private_2026_27.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 4750,
+      "hash": "sha256:f94928d12e47d46a13960162c3aeeeadd1d98cd58672cc41f59e1c419ac0dfe1",
+      "rows": 51,
+      "description": "State-level public vs. private student-teacher ratio and spending comparisons.",
+      "schema": {
+        "fields": [
+          {
+            "name": "state_code",
+            "type": "string"
+          },
+          {
+            "name": "state_name",
+            "type": "string"
+          },
+          {
+            "name": "census_region",
+            "type": "string"
+          },
+          {
+            "name": "universal_esa_state",
+            "type": "string"
+          },
+          {
+            "name": "public_schools",
+            "type": "integer"
+          },
+          {
+            "name": "charter_schools",
+            "type": "integer"
+          },
+          {
+            "name": "charter_share_of_public_pct",
+            "type": "number"
+          },
+          {
+            "name": "public_districts",
+            "type": "integer"
+          },
+          {
+            "name": "public_enrollment",
+            "type": "integer"
+          },
+          {
+            "name": "public_median_ratio",
+            "type": "number"
+          },
+          {
+            "name": "public_per_pupil_spending_fy24",
+            "type": "integer"
+          },
+          {
+            "name": "private_schools",
+            "type": "integer"
+          },
+          {
+            "name": "private_enrollment",
+            "type": "integer"
+          },
+          {
+            "name": "private_share_pct",
+            "type": "number"
+          },
+          {
+            "name": "acs_median_income",
+            "type": "integer"
+          },
+          {
+            "name": "day_tuition_below_public_spend_pct",
+            "type": "number"
+          },
+          {
+            "name": "day_tuition_compared_n",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "study5_metro_public_private_2026_27",
+      "path": "reports_data/study5_metro_public_private_2026_27.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 23041,
+      "hash": "sha256:a655bcdd19f9d7919849aaa79e7f6f24d212c36dc242fd3aa3e8f2bb51fef6a9",
+      "rows": 144,
+      "description": "144-metro public vs. private student-teacher ratio and charter-share benchmarks.",
+      "schema": {
+        "fields": [
+          {
+            "name": "metro_slug",
+            "type": "string"
+          },
+          {
+            "name": "city_name",
+            "type": "string"
+          },
+          {
+            "name": "state_code",
+            "type": "string"
+          },
+          {
+            "name": "census_region",
+            "type": "string"
+          },
+          {
+            "name": "universal_esa_state",
+            "type": "string"
+          },
+          {
+            "name": "radius_miles",
+            "type": "number"
+          },
+          {
+            "name": "public_schools",
+            "type": "integer"
+          },
+          {
+            "name": "charter_schools",
+            "type": "integer"
+          },
+          {
+            "name": "charter_share_of_public_pct",
+            "type": "number"
+          },
+          {
+            "name": "public_districts",
+            "type": "integer"
+          },
+          {
+            "name": "public_enrollment",
+            "type": "integer"
+          },
+          {
+            "name": "public_median_ratio",
+            "type": "number"
+          },
+          {
+            "name": "primary_district_name",
+            "type": "string"
+          },
+          {
+            "name": "primary_district_spending_fy24",
+            "type": "integer"
+          },
+          {
+            "name": "metro_weighted_spending_fy24",
+            "type": "integer"
+          },
+          {
+            "name": "private_schools_in_radius",
+            "type": "integer"
+          },
+          {
+            "name": "private_enrollment_in_radius",
+            "type": "integer"
+          },
+          {
+            "name": "private_share_pct",
+            "type": "number"
+          },
+          {
+            "name": "acs_private_k12_share",
+            "type": "number"
+          },
+          {
+            "name": "acs_median_income",
+            "type": "integer"
+          },
+          {
+            "name": "verified_2026_27_day_n",
+            "type": "integer"
+          },
+          {
+            "name": "private_day_median_tuition_2026_27",
+            "type": "integer"
+          },
+          {
+            "name": "private_median_ratio",
+            "type": "number"
+          },
+          {
+            "name": "ratio_gap_priv_minus_pub",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "study5_ratio_gap_by_segment",
+      "path": "reports_data/study5_ratio_gap_by_segment.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 1238,
+      "hash": "sha256:59e99d0b020b7b7eaae4007e1cb1062cfa09e3774d42c9acf3b2a301c90d4112",
+      "rows": 16,
+      "description": "Paired student-teacher ratio gaps across 21,717 private schools and their exact polygon-zoned public school districts.",
+      "schema": {
+        "fields": [
+          {
+            "name": "dimension",
+            "type": "string"
+          },
+          {
+            "name": "segment",
+            "type": "string"
+          },
+          {
+            "name": "n_schools",
+            "type": "integer"
+          },
+          {
+            "name": "private_median_ratio",
+            "type": "number"
+          },
+          {
+            "name": "zoned_public_median_ratio",
+            "type": "number"
+          },
+          {
+            "name": "median_gap_students_per_teacher",
+            "type": "number"
+          },
+          {
+            "name": "median_pct_diff",
+            "type": "number"
+          },
+          {
+            "name": "pct_smaller_than_zoned_public",
+            "type": "number"
+          },
+          {
+            "name": "enr_weighted_priv_median",
+            "type": "number"
+          },
+          {
+            "name": "enr_weighted_pub_median",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "study5_three_way_spending_990_vs_public",
+      "path": "reports_data/study5_three_way_spending_990_vs_public.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 1766,
+      "hash": "sha256:2b0a141e2ba5a1947cdd20dfa0b69be04b069269a17a65f664f32e0adfc0d43e",
+      "rows": 15,
+      "description": "Three-way comparison of sticker tuition, IRS Form 990 per-pupil spending, and zoned public district F-33 spending across 1,845 nonprofits.",
+      "schema": {
+        "fields": [
+          {
+            "name": "dimension",
+            "type": "string"
+          },
+          {
+            "name": "segment",
+            "type": "string"
+          },
+          {
+            "name": "n_schools",
+            "type": "integer"
+          },
+          {
+            "name": "median_sticker_usd",
+            "type": "integer"
+          },
+          {
+            "name": "median_net_tuition_rev_2024_usd",
+            "type": "integer"
+          },
+          {
+            "name": "median_990_spend_2024_usd",
+            "type": "integer"
+          },
+          {
+            "name": "median_zoned_pub_spend_fy24_usd",
+            "type": "integer"
+          },
+          {
+            "name": "median_ratio_sticker_to_pub",
+            "type": "number"
+          },
+          {
+            "name": "median_ratio_990_to_pub",
+            "type": "number"
+          },
+          {
+            "name": "pct_sticker_le_pub",
+            "type": "number"
+          },
+          {
+            "name": "pct_990_spend_le_pub",
+            "type": "number"
+          },
+          {
+            "name": "pct_of_apparent_below_that_flip_above_on_990",
+            "type": "number"
+          }
+        ]
+      }
+    }
+  ]
+}
